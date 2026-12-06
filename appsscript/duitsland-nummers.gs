@@ -122,7 +122,9 @@ function escapeRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
 var grenzenCache = null;
 function grenzen() {
   if (grenzenCache) return grenzenCache;
+  var start = Date.now();
   var res = UrlFetchApp.fetch(DEELSTATEN_URL, { muteHttpExceptions: true });
+  console.log('Deelstaatgrenzen opgehaald: HTTP ' + res.getResponseCode() + ', ' + (Date.now() - start) + ' ms');
   if (res.getResponseCode() !== 200) throw new Error('Deelstaatgrenzen niet op te halen (HTTP ' + res.getResponseCode() + ')');
   grenzenCache = JSON.parse(res.getContentText()).features.map(function (f) {
     var g = f.geometry;
@@ -200,7 +202,21 @@ function verwerk(sheets, schrijf) {
   var opslag = PropertiesService.getDocumentProperties();
   var resultaten = [];
 
-  sheets.map(leesTab).filter(Boolean).forEach(function (t) {
+  sheets.forEach(function (sheet) {
+    var stap = 'lezen', start = Date.now();
+    try {
+      verwerkTab(sheet, code, opslag, schrijf, resultaten, function (s) { stap = s; });
+    } catch (e) {
+      resultaten.push({ tab: sheet.getName(), nieuw: 0, conflicten: ['FOUT bij ' + stap + ': ' + (e && e.message ? e.message : e)] });
+      console.error('Tabblad ' + sheet.getName() + ', stap ' + stap + ': ' + (e && e.stack ? e.stack : e));
+    }
+    console.log('Tabblad ' + sheet.getName() + ': ' + (Date.now() - start) + ' ms');
+  });
+  return resultaten;
+}
+
+function verwerkTab(sheet, code, opslag, schrijf, resultaten, zetStap) {
+  [sheet].map(leesTab).filter(Boolean).forEach(function (t) {
     var tab = t.sheet.getName();
     var dienst = code !== null ? code : TAB_CODES[tab];
     if (!dienst) { resultaten.push({ tab: tab, nieuw: 0, conflicten: ['geen code voor dit tabblad in TAB_CODES'] }); return; }
@@ -237,7 +253,9 @@ function verwerk(sheets, schrijf) {
         var oud = (m = x.l.match(/^POST-(\d+)$/)) ? +m[1] : null;
         if ((m = x.p.match(reLoc))) { staat = m[1]; n = +m[2]; }
         else {
+          zetStap('deelstaat bepalen (rij ' + x.rij + ')');
           staat = vasteStaat || deelstaatVan(x.coord);
+          zetStap('nummeren');
           if (!staat) return overslaan(x.coord ? 'coördinaten liggen niet in Duitsland' : 'geen coördinaten in kolom K');
           if (oud !== null && !bezet[staat + '-' + oud] && !gezien[staat + '-' + oud]) n = oud;
         }
@@ -269,6 +287,7 @@ function verwerk(sheets, schrijf) {
     });
 
     if (schrijf && nieuw > 0) {
+      zetStap('schrijven');
       var sheet = t.sheet;
       if (sheet.getMaxColumns() < KOLOM_NUMMER) sheet.insertColumnsAfter(sheet.getMaxColumns(), KOLOM_NUMMER - sheet.getMaxColumns());
       if (!String(sheet.getRange(t.kop + 1, KOLOM_NUMMER).getValue()).trim()) sheet.getRange(t.kop + 1, KOLOM_NUMMER).setValue(KOP_NUMMER);
@@ -280,5 +299,4 @@ function verwerk(sheets, schrijf) {
     if (schrijf) opslag.setProperty(sleutel, JSON.stringify(stand));
     resultaten.push({ tab: tab, nieuw: nieuw, conflicten: conflicten });
   });
-  return resultaten;
 }
