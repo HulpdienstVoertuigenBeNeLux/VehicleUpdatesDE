@@ -61,7 +61,14 @@ function installeer() {
   });
   ScriptApp.newTrigger('bijEdit').forSpreadsheet(ss).onEdit().create();
   ScriptApp.newTrigger('nummersAlles').timeBased().everyMinutes(15).create();
-  SpreadsheetApp.getUi().alert('Geïnstalleerd.\n\n' + samenvatting(nummersAlles()));
+  melding('Geïnstalleerd.\n\n' + samenvatting(nummersAlles()));
+}
+
+// Uitkomst in het uitvoeringslogboek én als pop-up in de spreadsheet (die verschijnt in het tabblad van de sheet,
+// niet in de Apps Script-editor)
+function melding(tekst) {
+  console.log(tekst);
+  try { SpreadsheetApp.getActive().toast(tekst.slice(0, 250), 'HVBNL-nummers', 15); } catch (e) {}
 }
 
 function sheetCode() {
@@ -92,11 +99,11 @@ function nummersAlles() {
 }
 
 function menuBijwerken() {
-  SpreadsheetApp.getUi().alert(samenvatting(nummersAlles()));
+  melding(samenvatting(nummersAlles()));
 }
 
 function menuControle() {
-  SpreadsheetApp.getUi().alert('Controle, er is niets gewijzigd:\n\n' + samenvatting(verwerk(dataTabs(), false)));
+  melding('Controle, er is niets gewijzigd:\n\n' + samenvatting(verwerk(dataTabs(), false)));
 }
 
 function samenvatting(resultaten) {
