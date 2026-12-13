@@ -14,10 +14,6 @@ Omzetten Callsign -> ADS-B-roepnaam:
   "Christoph Europa 5" -> CHXE5
   anders: zonder spaties in hoofdletters als dat een geldige roepnaam is (PBB16, BPO103, NHC01, HUMMEL1)
 Waarden als "Variierend" of "Christoph Ortenau" (geen nummer) worden overgeslagen.
-
-Onderhoud: staat in kolom I (Internal Notes) "Onderhoud tot 15-03-2027" / "Wartung bis 15.03.2027" /
-"Maintenance until 2027-03-15", dan krijgt de registratie "onderhoud_tot": "2027-03-15". Het weekoverzicht van de
-tracker zet hem dan tot die datum onder "In onderhoud" in plaats van "niet gezien".
 """
 import datetime
 import os
@@ -32,25 +28,6 @@ TAB = "Hubschraubers"
 ROEP_RE = re.compile(r"^[A-Z]{2,7}\d{0,4}$")          # ADS-B-callsign: max 8 tekens, letters + cijfers
 CHX_RE = re.compile(r"^christoph\s*(europa\s*)?(\d{1,3})$", re.I)
 NIET = {"VARIIEREND", "ONBEKEND", "UNBEKANNT", "GEEN"}
-ONDERHOUD_RE = re.compile(r"(onderhoud|wartung|maintenance|revisie|revision)\D{0,20}?"
-                          r"(\d{4})-(\d{1,2})-(\d{1,2})|(onderhoud|wartung|maintenance|revisie|revision)\D{0,20}?"
-                          r"(\d{1,2})[.\-/](\d{1,2})[.\-/](\d{2,4})", re.I)
-
-
-def onderhoud_tot(tekst):
-    """'Onderhoud tot 15-03-2027' -> '2027-03-15' (of '' als er geen datum in staat)."""
-    m = ONDERHOUD_RE.search(str(tekst or ""))
-    if not m:
-        return ""
-    try:
-        if m.group(2):
-            j, mnd, d = int(m.group(2)), int(m.group(3)), int(m.group(4))
-        else:
-            d, mnd, j = int(m.group(6)), int(m.group(7)), int(m.group(8))
-            j += 2000 if j < 100 else 0
-        return datetime.date(j, mnd, d).isoformat()
-    except ValueError:
-        return ""
 
 
 def adsb(callsign):
@@ -92,9 +69,6 @@ def main():
             info = registraties.setdefault(reg, {"naam": r["roepnummer"], "roepnamen": [], "dienst": r["dienst"],
                                                  "nummer": r["nummer"], "locatie": r["locatie"], "post": post})
             info["roepnamen"] = sorted(set(info["roepnamen"]) | set(adsb(r["roepnummer"])))
-            tot = onderhoud_tot(r.get("intern"))
-            if tot:
-                info["onderhoud_tot"] = tot
         for cs in adsb(r["roepnummer"]):
             details.setdefault(cs, {"naam": r["roepnummer"], "reg": r["kenteken"], "dienst": r["dienst"],
                                     "nummer": r["nummer"], "locatie": r["locatie"], "post": post})
