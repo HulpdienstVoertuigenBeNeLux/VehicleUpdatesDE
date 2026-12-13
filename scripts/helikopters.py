@@ -2,7 +2,10 @@
 
 Schrijft data/helikopters.json met de ADS-B-roepnamen van alle helikopters (voertuigrijen in Hubschraubers):
   {"bijgewerkt": "...", "roepnamen": ["CHX05", "CHX5", "PBB16", ...],
-   "details": {"PBB16": {"naam": "PBB16", "reg": "D-HBBY", "dienst": "Polizei", "nummer": "HUB-BB-3/1", "locatie": "Brandenburg"}}}
+   "details": {"PBB16": {"naam": "PBB16", "reg": "D-HBBY", "dienst": "Polizei", "nummer": "HUB-BB-3/1", "locatie": "Brandenburg"}},
+   "registraties": {"D-HBBY": {"naam": "PBB16", "roepnamen": ["PBB16"], "dienst": "Polizei", "nummer": "HUB-BB-3/1", "locatie": "Brandenburg"}}}
+"registraties" bevat ALLE helikopters met een registratie (ook "Variierend" zonder vaste roepnaam): zo ziet de tracker
+een nieuw toestel (registratie staat er niet in) en een toestel met een ander callsign (roepnaam niet in "roepnamen").
 De tracker op rijkeboer haalt dit bestand elk uur op (raw.githubusercontent) en volgt die roepnamen, naast zijn eigen
 roepnamen.json. Zo hoeft niemand de lijst met de hand bij te houden.
 
@@ -51,10 +54,15 @@ def main():
     if not compleet:
         print("Niet alle sheets gelezen; helikopterlijst niet bijgewerkt.")
         return
-    details = {}
+    details, registraties = {}, {}
     for r in rijen:
         if r["tab"] != TAB or r["soort"] != "voertuig":
             continue
+        reg = re.sub(r"\s+", "", r["kenteken"]).upper()
+        if reg and reg not in NIET:
+            info = registraties.setdefault(reg, {"naam": r["roepnummer"], "roepnamen": [], "dienst": r["dienst"],
+                                                 "nummer": r["nummer"], "locatie": r["locatie"]})
+            info["roepnamen"] = sorted(set(info["roepnamen"]) | set(adsb(r["roepnummer"])))
         for cs in adsb(r["roepnummer"]):
             details.setdefault(cs, {"naam": r["roepnummer"], "reg": r["kenteken"], "dienst": r["dienst"],
                                     "nummer": r["nummer"], "locatie": r["locatie"]})
@@ -62,11 +70,11 @@ def main():
         print(f"Maar {len(details)} roepnamen gevonden; helikopterlijst niet bijgewerkt.")
         return
     oud = ds.lees_json(UIT, {})
-    if oud.get("details") == details:
+    if oud.get("details") == details and oud.get("registraties") == registraties:
         print(f"Helikopterlijst ongewijzigd ({len(details)} roepnamen).")
         return
     ds.schrijf_json(UIT, {"bijgewerkt": datetime.datetime.now().strftime("%Y-%m-%d %H:%M"),
-                          "roepnamen": sorted(details), "details": details})
+                          "roepnamen": sorted(details), "details": details, "registraties": registraties})
     print(f"Helikopterlijst bijgewerkt: {len(details)} roepnamen.")
 
 
