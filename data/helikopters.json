@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13 15:38",
+ "bijgewerkt": "2026-12-13 15:43",
  "details": {
   "BPO103": {
    "dienst": "Bundespolizei",
@@ -1547,6 +1547,2104 @@
    "naam": "SRP4",
    "nummer": "HUB-RP-8/2",
    "reg": "D-HRPD"
+  }
+ },
+ "registraties": {
+  "77+01": {
+   "dienst": "Küstenwache",
+   "locatie": "Niederstetten",
+   "naam": "Variierend",
+   "nummer": "HUB-BW-127/1",
+   "roepnamen": []
+  },
+  "77+02": {
+   "dienst": "Küstenwache",
+   "locatie": "Nörvenich",
+   "naam": "Variierend",
+   "nummer": "HUB-NW-126/1",
+   "roepnamen": []
+  },
+  "77+03": {
+   "dienst": "Küstenwache",
+   "locatie": "Nörvenich",
+   "naam": "Variierend",
+   "nummer": "HUB-NW-126/2",
+   "roepnamen": []
+  },
+  "77+04": {
+   "dienst": "Küstenwache",
+   "locatie": "Holzdorf",
+   "naam": "Variierend",
+   "nummer": "HUB-BB-125/1",
+   "roepnamen": []
+  },
+  "77+05": {
+   "dienst": "Küstenwache",
+   "locatie": "Nörvenich",
+   "naam": "Variierend",
+   "nummer": "HUB-NW-126/3",
+   "roepnamen": []
+  },
+  "77+06": {
+   "dienst": "Küstenwache",
+   "locatie": "Niederstetten",
+   "naam": "Variierend",
+   "nummer": "HUB-BW-127/2",
+   "roepnamen": []
+  },
+  "77+07": {
+   "dienst": "Küstenwache",
+   "locatie": "Holzdorf",
+   "naam": "Variierend",
+   "nummer": "HUB-BB-125/2",
+   "roepnamen": []
+  },
+  "77+08": {
+   "dienst": "Küstenwache",
+   "locatie": "Holzdorf",
+   "naam": "Variierend",
+   "nummer": "HUB-BB-125/3",
+   "roepnamen": []
+  },
+  "77+09": {
+   "dienst": "Küstenwache",
+   "locatie": "Nörvenich",
+   "naam": "Variierend",
+   "nummer": "HUB-NW-126/4",
+   "roepnamen": []
+  },
+  "79+51": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/1",
+   "roepnamen": []
+  },
+  "79+52": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/2",
+   "roepnamen": []
+  },
+  "79+53": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/3",
+   "roepnamen": []
+  },
+  "79+54": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/4",
+   "roepnamen": []
+  },
+  "79+55": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/5",
+   "roepnamen": []
+  },
+  "79+56": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/6",
+   "roepnamen": []
+  },
+  "79+57": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/7",
+   "roepnamen": []
+  },
+  "79+58": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/8",
+   "roepnamen": []
+  },
+  "79+59": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/9",
+   "roepnamen": []
+  },
+  "79+60": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/10",
+   "roepnamen": []
+  },
+  "79+61": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/11",
+   "roepnamen": []
+  },
+  "79+62": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/12",
+   "roepnamen": []
+  },
+  "79+63": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/13",
+   "roepnamen": []
+  },
+  "79+64": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/14",
+   "roepnamen": []
+  },
+  "79+65": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/15",
+   "roepnamen": []
+  },
+  "79+66": {
+   "dienst": "Küstenwache",
+   "locatie": "Nordholz",
+   "naam": "Variierend",
+   "nummer": "HUB-NI-102/16",
+   "roepnamen": []
+  },
+  "79+67": {
+   "dienst": "Küstenwache",
+   "locatie": "Helgoland",
+   "naam": "Variierend",
+   "nummer": "HUB-SH-103/1",
+   "roepnamen": []
+  },
+  "79+68": {
+   "dienst": "Küstenwache",
+   "locatie": "Warnemünde",
+   "naam": "Variierend",
+   "nummer": "HUB-MV-104/1",
+   "roepnamen": []
+  },
+  "D-HAOE": {
+   "dienst": "Luftrettung",
+   "locatie": "Norden",
+   "naam": "NHC69",
+   "nummer": "HUB-NI-106/4",
+   "roepnamen": [
+    "NHC69"
+   ]
+  },
+  "D-HARE": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO311",
+   "nummer": "HUB-NW-96/21",
+   "roepnamen": [
+    "BPO311"
+   ]
+  },
+  "D-HBBY": {
+   "dienst": "Polizei",
+   "locatie": "Brandenburg",
+   "naam": "PBB16",
+   "nummer": "HUB-BB-3/1",
+   "roepnamen": [
+    "PBB16"
+   ]
+  },
+  "D-HBBZ": {
+   "dienst": "Polizei",
+   "locatie": "Brandenburg",
+   "naam": "PBB17",
+   "nummer": "HUB-BB-3/2",
+   "roepnamen": [
+    "PBB17"
+   ]
+  },
+  "D-HBPA": {
+   "dienst": "Polizei",
+   "locatie": "Roth",
+   "naam": "EDL1",
+   "nummer": "HUB-BY-18/1",
+   "roepnamen": [
+    "EDL1"
+   ]
+  },
+  "D-HBPB": {
+   "dienst": "Polizei",
+   "locatie": "München",
+   "naam": "EDL2",
+   "nummer": "HUB-BY-17/1",
+   "roepnamen": [
+    "EDL2"
+   ]
+  },
+  "D-HBPC": {
+   "dienst": "Polizei",
+   "locatie": "München",
+   "naam": "EDL3",
+   "nummer": "HUB-BY-17/2",
+   "roepnamen": [
+    "EDL3"
+   ]
+  },
+  "D-HBPG": {
+   "dienst": "Polizei",
+   "locatie": "Rastade",
+   "naam": "PPH99",
+   "nummer": "HUB-NI-7/1",
+   "roepnamen": [
+    "PPH99"
+   ]
+  },
+  "D-HBPH": {
+   "dienst": "Polizei",
+   "locatie": "München",
+   "naam": "EDL8",
+   "nummer": "HUB-BY-17/4",
+   "roepnamen": [
+    "EDL8"
+   ]
+  },
+  "D-HBWU": {
+   "dienst": "Polizei",
+   "locatie": "Stuttgart",
+   "naam": "PBW11",
+   "nummer": "HUB-BW-14/1",
+   "roepnamen": [
+    "PBW11"
+   ]
+  },
+  "D-HBWV": {
+   "dienst": "Polizei",
+   "locatie": "Stuttgart",
+   "naam": "PBW12",
+   "nummer": "HUB-BW-14/2",
+   "roepnamen": [
+    "PBW12"
+   ]
+  },
+  "D-HBWW": {
+   "dienst": "Polizei",
+   "locatie": "Rheinmünster",
+   "naam": "PBW13",
+   "nummer": "HUB-BW-15/1",
+   "roepnamen": [
+    "PBW13"
+   ]
+  },
+  "D-HBWX": {
+   "dienst": "Polizei",
+   "locatie": "Rheinmünster",
+   "naam": "PBW14",
+   "nummer": "HUB-BW-15/2",
+   "roepnamen": [
+    "PBW14"
+   ]
+  },
+  "D-HBWY": {
+   "dienst": "Polizei",
+   "locatie": "Stuttgart",
+   "naam": "PBW15",
+   "nummer": "HUB-BW-14/4",
+   "roepnamen": [
+    "PBW15"
+   ]
+  },
+  "D-HBWZ": {
+   "dienst": "Polizei",
+   "locatie": "Stuttgart",
+   "naam": "PBW16",
+   "nummer": "HUB-BW-14/3",
+   "roepnamen": [
+    "PBW16"
+   ]
+  },
+  "D-HDEC": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Neustrelitz",
+   "naam": "Christoph 48",
+   "nummer": "HUB-MV-68/1",
+   "roepnamen": [
+    "CHX48"
+   ]
+  },
+  "D-HDMA": {
+   "dienst": "Luftrettung",
+   "locatie": "Ludwigshafen am Rhein",
+   "naam": "Christoph 5",
+   "nummer": "HUB-RP-25/1",
+   "roepnamen": [
+    "CHX05",
+    "CHX5"
+   ]
+  },
+  "D-HDOM": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Köln",
+   "naam": "Christoph 75",
+   "nummer": "HUB-NW-87/1",
+   "roepnamen": [
+    "CHX75"
+   ]
+  },
+  "D-HDRF": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Bad Berka",
+   "naam": "Christoph 81",
+   "nummer": "HUB-TH-89/1",
+   "roepnamen": [
+    "CHX81"
+   ]
+  },
+  "D-HDSJ": {
+   "dienst": "Luftrettung",
+   "locatie": "Norden",
+   "naam": "NHC06",
+   "nummer": "HUB-NI-106/2",
+   "roepnamen": [
+    "NHC06"
+   ]
+  },
+  "D-HDSK": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Karlsruhe",
+   "naam": "Christoph 43",
+   "nummer": "HUB-BW-63/1",
+   "roepnamen": [
+    "CHX43"
+   ]
+  },
+  "D-HDSQ": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Bremen",
+   "naam": "Christoph 55",
+   "nummer": "HUB-HB-75/1",
+   "roepnamen": [
+    "CHX55"
+   ]
+  },
+  "D-HDST": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Mannheim",
+   "naam": "Christoph 53",
+   "nummer": "HUB-BW-73/1",
+   "roepnamen": [
+    "CHX53"
+   ]
+  },
+  "D-HDSU": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Halle (Saale)",
+   "naam": "Christoph 84",
+   "nummer": "HUB-ST-112/1",
+   "roepnamen": [
+    "CHX84"
+   ]
+  },
+  "D-HDSW": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Stuttgart",
+   "naam": "Christoph 51",
+   "nummer": "HUB-BW-71/1",
+   "roepnamen": [
+    "CHX51"
+   ]
+  },
+  "D-HDSZ": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Weiden",
+   "naam": "Christoph 80",
+   "nummer": "HUB-BY-2/1",
+   "roepnamen": [
+    "CHX80"
+   ]
+  },
+  "D-HEGA": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Ahrensfelde-Blumberg",
+   "naam": "BPO515",
+   "nummer": "HUB-BB-92/7",
+   "roepnamen": [
+    "BPO515"
+   ]
+  },
+  "D-HEGC": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO315",
+   "nummer": "HUB-NW-96/24",
+   "roepnamen": [
+    "BPO315"
+   ]
+  },
+  "D-HEGD": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO103",
+   "nummer": "HUB-NW-96/1",
+   "roepnamen": [
+    "BPO103"
+   ]
+  },
+  "D-HEGH": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO302",
+   "nummer": "HUB-NW-96/17",
+   "roepnamen": [
+    "BPO302"
+   ]
+  },
+  "D-HEGI": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuldatal",
+   "naam": "BPO416",
+   "nummer": "HUB-HE-93/5",
+   "roepnamen": [
+    "BPO416"
+   ]
+  },
+  "D-HEGK": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO111",
+   "nummer": "HUB-NW-96/5",
+   "roepnamen": [
+    "BPO111"
+   ]
+  },
+  "D-HEGL": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO116",
+   "nummer": "HUB-NW-96/9",
+   "roepnamen": [
+    "BPO116"
+   ]
+  },
+  "D-HEGM": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Oberschliesßheim",
+   "naam": "BPO215",
+   "nummer": "HUB-BY-94/4",
+   "roepnamen": [
+    "BPO215"
+   ]
+  },
+  "D-HEGO": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO316",
+   "nummer": "HUB-NW-96/25",
+   "roepnamen": [
+    "BPO316"
+   ]
+  },
+  "D-HEGP": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuhlendorf",
+   "naam": "BPO843",
+   "nummer": "HUB-SH-91/8",
+   "roepnamen": [
+    "BPO843"
+   ]
+  },
+  "D-HEGQ": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuhlendorf",
+   "naam": "BPO869",
+   "nummer": "HUB-SH-91/12",
+   "roepnamen": [
+    "BPO869"
+   ]
+  },
+  "D-HEGR": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuhlendorf",
+   "naam": "BPO866",
+   "nummer": "HUB-SH-91/10",
+   "roepnamen": [
+    "BPO866"
+   ]
+  },
+  "D-HEGS": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Gifhorn",
+   "naam": "BPO611",
+   "nummer": "HUB-NI-95/2",
+   "roepnamen": [
+    "BPO611"
+   ]
+  },
+  "D-HEGT": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Gifhorn",
+   "naam": "BPO603",
+   "nummer": "HUB-NI-95/1",
+   "roepnamen": [
+    "BPO603"
+   ]
+  },
+  "D-HEGW": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Ahrensfelde-Blumberg",
+   "naam": "BPO510",
+   "nummer": "HUB-BB-92/4",
+   "roepnamen": [
+    "BPO510"
+   ]
+  },
+  "D-HEGX": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO121",
+   "nummer": "HUB-NW-96/12",
+   "roepnamen": [
+    "BPO121"
+   ]
+  },
+  "D-HEGY": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Oberschliesßheim",
+   "naam": "BPO213",
+   "nummer": "HUB-BY-94/3",
+   "roepnamen": [
+    "BPO213"
+   ]
+  },
+  "D-HEGZ": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuhlendorf",
+   "naam": "BPO814",
+   "nummer": "HUB-SH-91/5",
+   "roepnamen": [
+    "BPO814"
+   ]
+  },
+  "D-HFLG": {
+   "dienst": "Luftrettung",
+   "locatie": "Johanniter Reichelsheim",
+   "naam": "Christoph 91",
+   "nummer": "HUB-HE-119/1",
+   "roepnamen": [
+    "CHX91"
+   ]
+  },
+  "D-HFOG": {
+   "dienst": "Luftrettung",
+   "locatie": "Johanniter Nürburgring",
+   "naam": "Christoph 94",
+   "nummer": "HUB-RP-121/1",
+   "roepnamen": [
+    "CHX94"
+   ]
+  },
+  "D-HGWD": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Schkeuditz",
+   "naam": "Christoph 63",
+   "nummer": "HUB-SN-79/1",
+   "roepnamen": [
+    "CHX63"
+   ]
+  },
+  "D-HHBG": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Wittlich",
+   "naam": "Christoph 10",
+   "nummer": "HUB-RP-30/1",
+   "roepnamen": [
+    "CHX10"
+   ]
+  },
+  "D-HHEA": {
+   "dienst": "Polizei",
+   "locatie": "Egelsbach",
+   "naam": "IBIS1",
+   "nummer": "HUB-HE-16/1",
+   "roepnamen": [
+    "IBIS1"
+   ]
+  },
+  "D-HHEB": {
+   "dienst": "Polizei",
+   "locatie": "Egelsbach",
+   "naam": "IBIS2",
+   "nummer": "HUB-HE-16/2",
+   "roepnamen": [
+    "IBIS2"
+   ]
+  },
+  "D-HHEC": {
+   "dienst": "Polizei",
+   "locatie": "Egelsbach",
+   "naam": "IBIS3",
+   "nummer": "HUB-HE-16/3",
+   "roepnamen": [
+    "IBIS3"
+   ]
+  },
+  "D-HJLB": {
+   "dienst": "Luftrettung",
+   "locatie": "Johanniter Gießen",
+   "naam": "Christoph 90",
+   "nummer": "HUB-HE-118/1",
+   "roepnamen": [
+    "CHX90"
+   ]
+  },
+  "D-HJLC": {
+   "dienst": "Luftrettung",
+   "locatie": "Johanniter Rostock",
+   "naam": "Christoph 92",
+   "nummer": "HUB-MV-120/1",
+   "roepnamen": [
+    "CHX92"
+   ]
+  },
+  "D-HJMD": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Bremen",
+   "naam": "Christoph 6",
+   "nummer": "HUB-HB-26/1",
+   "roepnamen": [
+    "CHX06",
+    "CHX6"
+   ]
+  },
+  "D-HKGD": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Koblenz",
+   "naam": "Christoph 23",
+   "nummer": "HUB-RP-43/1",
+   "roepnamen": [
+    "CHX23"
+   ]
+  },
+  "D-HKUE": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Bayreuth",
+   "naam": "Christoph 20",
+   "nummer": "HUB-BY-40/1",
+   "roepnamen": [
+    "CHX20"
+   ]
+  },
+  "D-HLCK": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Perleberg",
+   "naam": "Christoph 39",
+   "nummer": "HUB-BB-59/1",
+   "roepnamen": [
+    "CHX39"
+   ]
+  },
+  "D-HLDM": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Dinkelsbühl-Sinbronn",
+   "naam": "Christoph 65",
+   "nummer": "HUB-BY-81/1",
+   "roepnamen": [
+    "CHX65"
+   ]
+  },
+  "D-HLFR": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Wolfenbüttel",
+   "naam": "Christoph 30",
+   "nummer": "HUB-NI-50/1",
+   "roepnamen": [
+    "CHX30"
+   ]
+  },
+  "D-HLFS": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO312",
+   "nummer": "HUB-NW-96/22",
+   "roepnamen": [
+    "BPO312"
+   ]
+  },
+  "D-HLGB": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Uelzen",
+   "naam": "Christoph 19",
+   "nummer": "HUB-NI-39/1",
+   "roepnamen": [
+    "CHX19"
+   ]
+  },
+  "D-HLRZ": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Ahrensfelde-Blumberg",
+   "naam": "BPO513",
+   "nummer": "HUB-BB-92/6",
+   "roepnamen": [
+    "BPO513"
+   ]
+  },
+  "D-HLTA": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuldatal",
+   "naam": "BPO408",
+   "nummer": "HUB-HE-93/3",
+   "roepnamen": [
+    "BPO408"
+   ]
+  },
+  "D-HLTD": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuldatal",
+   "naam": "BPO405",
+   "nummer": "HUB-HE-93/1",
+   "roepnamen": [
+    "BPO405"
+   ]
+  },
+  "D-HLTE": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Ahrensfelde-Blumberg",
+   "naam": "BPO509",
+   "nummer": "HUB-BB-92/3",
+   "roepnamen": [
+    "BPO509"
+   ]
+  },
+  "D-HLTF": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO126",
+   "nummer": "HUB-NW-96/14",
+   "roepnamen": [
+    "BPO126"
+   ]
+  },
+  "D-HLTG": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Ahrensfelde-Blumberg",
+   "naam": "BPO512",
+   "nummer": "HUB-BB-92/5",
+   "roepnamen": [
+    "BPO512"
+   ]
+  },
+  "D-HLTH": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO110",
+   "nummer": "HUB-NW-96/4",
+   "roepnamen": [
+    "BPO110"
+   ]
+  },
+  "D-HLTI": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO304",
+   "nummer": "HUB-NW-96/18",
+   "roepnamen": [
+    "BPO304"
+   ]
+  },
+  "D-HLTJ": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO322",
+   "nummer": "HUB-NW-96/26",
+   "roepnamen": [
+    "BPO322"
+   ]
+  },
+  "D-HLTK": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO114",
+   "nummer": "HUB-NW-96/7",
+   "roepnamen": [
+    "BPO114"
+   ]
+  },
+  "D-HLTL": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO112",
+   "nummer": "HUB-NW-96/6",
+   "roepnamen": [
+    "BPO112"
+   ]
+  },
+  "D-HLTN": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Oberschliesßheim",
+   "naam": "BPO226",
+   "nummer": "HUB-BY-94/6",
+   "roepnamen": [
+    "BPO226"
+   ]
+  },
+  "D-HLTO": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Oberschliesßheim",
+   "naam": "BPO231",
+   "nummer": "HUB-BY-94/7",
+   "roepnamen": [
+    "BPO231"
+   ]
+  },
+  "D-HLTP": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Oberschliesßheim",
+   "naam": "BPO201",
+   "nummer": "HUB-BY-94/1",
+   "roepnamen": [
+    "BPO201"
+   ]
+  },
+  "D-HLTQ": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuhlendorf",
+   "naam": "BPO803",
+   "nummer": "HUB-SH-91/1",
+   "roepnamen": [
+    "BPO803"
+   ]
+  },
+  "D-HLTR": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuhlendorf",
+   "naam": "BPO804",
+   "nummer": "HUB-SH-91/2",
+   "roepnamen": [
+    "BPO804"
+   ]
+  },
+  "D-HLTS": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuhlendorf",
+   "naam": "BPO868",
+   "nummer": "HUB-SH-91/11",
+   "roepnamen": [
+    "BPO868"
+   ]
+  },
+  "D-HMNV": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuhlendorf",
+   "naam": "BPO805",
+   "nummer": "HUB-SH-91/3",
+   "roepnamen": [
+    "BPO805"
+   ]
+  },
+  "D-HMVA": {
+   "dienst": "Polizei",
+   "locatie": "Laage",
+   "naam": "PMV1",
+   "nummer": "HUB-MV-5/1",
+   "roepnamen": [
+    "BPO236",
+    "PMV1"
+   ]
+  },
+  "D-HMVP": {
+   "dienst": "Polizei",
+   "locatie": "Laage",
+   "naam": "PMV2",
+   "nummer": "HUB-MV-5/2",
+   "roepnamen": [
+    "PMV2"
+   ]
+  },
+  "D-HNHD": {
+   "dienst": "Luftrettung",
+   "locatie": "Norden",
+   "naam": "NHC03",
+   "nummer": "HUB-NI-106/1",
+   "roepnamen": [
+    "NHC03"
+   ]
+  },
+  "D-HNHF": {
+   "dienst": "Luftrettung",
+   "locatie": "Sankt Peter-Ording",
+   "naam": "NHC01",
+   "nummer": "HUB-SH-108/1",
+   "roepnamen": [
+    "NHC01"
+   ]
+  },
+  "D-HNHI": {
+   "dienst": "Luftrettung",
+   "locatie": "Güttin (auf Rügen)",
+   "naam": "NHC02",
+   "nummer": "HUB-MV-107/1",
+   "roepnamen": [
+    "NHC02"
+   ]
+  },
+  "D-HNWR": {
+   "dienst": "Polizei",
+   "locatie": "Düsseldorf",
+   "naam": "Hummel1",
+   "nummer": "HUB-NW-12/1",
+   "roepnamen": [
+    "HUMMEL1"
+   ]
+  },
+  "D-HNWS": {
+   "dienst": "Polizei",
+   "locatie": "Dortmund",
+   "naam": "Hummel3",
+   "nummer": "HUB-NW-13/2",
+   "roepnamen": [
+    "HUMMEL3"
+   ]
+  },
+  "D-HNWT": {
+   "dienst": "Polizei",
+   "locatie": "Dortmund",
+   "naam": "Hummel2",
+   "nummer": "HUB-NW-13/1",
+   "roepnamen": [
+    "HUMMEL2"
+   ]
+  },
+  "D-HNWU": {
+   "dienst": "Polizei",
+   "locatie": "Düsseldorf",
+   "naam": "Hummel4",
+   "nummer": "HUB-NW-12/2",
+   "roepnamen": [
+    "HUMMEL4"
+   ]
+  },
+  "D-HNWV": {
+   "dienst": "Polizei",
+   "locatie": "Düsseldorf",
+   "naam": "Hummel5",
+   "nummer": "HUB-NW-12/3",
+   "roepnamen": [
+    "HUMMEL5"
+   ]
+  },
+  "D-HNWW": {
+   "dienst": "Polizei",
+   "locatie": "Düsseldorf",
+   "naam": "Hummel6",
+   "nummer": "HUB-NW-12/4",
+   "roepnamen": [
+    "HUMMEL6"
+   ]
+  },
+  "D-HOAF": {
+   "dienst": "Luftrettung",
+   "locatie": "Sande",
+   "naam": "NHC47",
+   "nummer": "HUB-NI-109/1",
+   "roepnamen": [
+    "NHC47"
+   ]
+  },
+  "D-HOAG": {
+   "dienst": "Luftrettung",
+   "locatie": "Norden",
+   "naam": "NHC44",
+   "nummer": "HUB-NI-106/3",
+   "roepnamen": [
+    "NHC44"
+   ]
+  },
+  "D-HOEM": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Schkeuditz",
+   "naam": "Christoph 61",
+   "nummer": "HUB-SN-77/1",
+   "roepnamen": [
+    "CHX61"
+   ]
+  },
+  "D-HONE": {
+   "dienst": "Polizei",
+   "locatie": "Hamburg",
+   "naam": "LIB1",
+   "nummer": "HUB-HH-4/1",
+   "roepnamen": [
+    "LIB1"
+   ]
+  },
+  "D-HPBD": {
+   "dienst": "Polizei",
+   "locatie": "Roth",
+   "naam": "EDL4",
+   "nummer": "HUB-BY-18/2",
+   "roepnamen": [
+    "EDL4"
+   ]
+  },
+  "D-HPBE": {
+   "dienst": "Polizei",
+   "locatie": "Roth",
+   "naam": "EDL5",
+   "nummer": "HUB-BY-18/3",
+   "roepnamen": [
+    "EDL5"
+   ]
+  },
+  "D-HPBF": {
+   "dienst": "Polizei",
+   "locatie": "München",
+   "naam": "EDL6",
+   "nummer": "HUB-BY-17/3",
+   "roepnamen": [
+    "EDL6"
+   ]
+  },
+  "D-HPBG": {
+   "dienst": "Polizei",
+   "locatie": "Roth",
+   "naam": "EDL7",
+   "nummer": "HUB-BY-18/4",
+   "roepnamen": [
+    "EDL7"
+   ]
+  },
+  "D-HPNA": {
+   "dienst": "Polizei",
+   "locatie": "Hannover",
+   "naam": "PPH91",
+   "nummer": "HUB-NI-6/1",
+   "roepnamen": [
+    "PPH91"
+   ]
+  },
+  "D-HPNE": {
+   "dienst": "Polizei",
+   "locatie": "Hannover",
+   "naam": "PPH97",
+   "nummer": "HUB-NI-6/3",
+   "roepnamen": [
+    "PPH97"
+   ]
+  },
+  "D-HPNF": {
+   "dienst": "Polizei",
+   "locatie": "Hannover",
+   "naam": "PPH98",
+   "nummer": "HUB-NI-6/2",
+   "roepnamen": [
+    "PPH98"
+   ]
+  },
+  "D-HRAC": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Siegen",
+   "naam": "Christoph 25",
+   "nummer": "HUB-NW-45/1",
+   "roepnamen": [
+    "CHX25"
+   ]
+  },
+  "D-HRPC": {
+   "dienst": "Polizei",
+   "locatie": "Koblenz-Winningen",
+   "naam": "SRP3",
+   "nummer": "HUB-RP-8/1",
+   "roepnamen": [
+    "SRP3"
+   ]
+  },
+  "D-HRPD": {
+   "dienst": "Polizei",
+   "locatie": "Koblenz-Winningen",
+   "naam": "SRP4",
+   "nummer": "HUB-RP-8/2",
+   "roepnamen": [
+    "SRP4"
+   ]
+  },
+  "D-HRTB": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Magdeburg",
+   "naam": "Christoph 36",
+   "nummer": "HUB-ST-56/1",
+   "roepnamen": [
+    "CHX36"
+   ]
+  },
+  "D-HRTC": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Nordhausen",
+   "naam": "Christoph 37",
+   "nummer": "HUB-TH-57/1",
+   "roepnamen": [
+    "CHX37"
+   ]
+  },
+  "D-HRTD": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Berlin",
+   "naam": "Christoph 31",
+   "nummer": "HUB-BE-51/1",
+   "roepnamen": [
+    "CHX31"
+   ]
+  },
+  "D-HRTE": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Bad Saarow",
+   "naam": "Christoph 49",
+   "nummer": "HUB-BB-69/1",
+   "roepnamen": [
+    "CHX49"
+   ]
+  },
+  "D-HRTF": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Angermünde",
+   "naam": "Christoph 64",
+   "nummer": "HUB-BB-80/1",
+   "roepnamen": [
+    "CHX64"
+   ]
+  },
+  "D-HRTG": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Dresden",
+   "naam": "Christoph 38",
+   "nummer": "HUB-SN-58/1",
+   "roepnamen": [
+    "CHX38"
+   ]
+  },
+  "D-HRTH": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Suhl",
+   "naam": "Christoph 60",
+   "nummer": "HUB-TH-76/1",
+   "roepnamen": [
+    "CHX60"
+   ]
+  },
+  "D-HRTJ": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Göttingen",
+   "naam": "Christoph 44",
+   "nummer": "HUB-NI-64/1",
+   "roepnamen": [
+    "CHX44"
+   ]
+  },
+  "D-HSAA": {
+   "dienst": "Polizei",
+   "locatie": "Magdeburg",
+   "naam": "PIK91",
+   "nummer": "HUB-ST-10/1",
+   "roepnamen": [
+    "PIK91"
+   ]
+  },
+  "D-HSAB": {
+   "dienst": "Polizei",
+   "locatie": "Magdeburg",
+   "naam": "PIK92",
+   "nummer": "HUB-ST-10/2",
+   "roepnamen": [
+    "PIK92"
+   ]
+  },
+  "D-HSAN": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Lünen",
+   "naam": "Christoph 8",
+   "nummer": "HUB-NW-28/1",
+   "roepnamen": [
+    "CHX08",
+    "CHX8"
+   ]
+  },
+  "D-HSHB": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO119",
+   "nummer": "HUB-NW-96/10",
+   "roepnamen": [
+    "BPO119"
+   ]
+  },
+  "D-HSHC": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO353",
+   "nummer": "HUB-NW-96/32",
+   "roepnamen": [
+    "BPO353"
+   ]
+  },
+  "D-HSHD": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO331",
+   "nummer": "HUB-NW-96/29",
+   "roepnamen": [
+    "BPO331"
+   ]
+  },
+  "D-HSHE": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO332",
+   "nummer": "HUB-NW-96/30",
+   "roepnamen": [
+    "BPO332"
+   ]
+  },
+  "D-HSHF": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO326",
+   "nummer": "HUB-NW-96/27",
+   "roepnamen": [
+    "BPO326"
+   ]
+  },
+  "D-HSHG": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO303",
+   "nummer": "HUB-NW-96/19",
+   "roepnamen": [
+    "BPO303"
+   ]
+  },
+  "D-HSHI": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO314",
+   "nummer": "HUB-NW-96/23",
+   "roepnamen": [
+    "BPO314"
+   ]
+  },
+  "D-HSHK": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO107",
+   "nummer": "HUB-NW-96/3",
+   "roepnamen": [
+    "BPO107"
+   ]
+  },
+  "D-HSHP": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Fulda",
+   "naam": "Christoph 28",
+   "nummer": "HUB-HE-48/1",
+   "roepnamen": [
+    "CHX28"
+   ]
+  },
+  "D-HSHS": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO330",
+   "nummer": "HUB-NW-96/28",
+   "roepnamen": [
+    "BPO330"
+   ]
+  },
+  "D-HSNC": {
+   "dienst": "Polizei",
+   "locatie": "Dresden",
+   "naam": "PHS3",
+   "nummer": "HUB-SN-9/3",
+   "roepnamen": [
+    "PHS3"
+   ]
+  },
+  "D-HSND": {
+   "dienst": "Polizei",
+   "locatie": "Dresden",
+   "naam": "PHS2",
+   "nummer": "HUB-SN-9/2",
+   "roepnamen": [
+    "PHS2"
+   ]
+  },
+  "D-HSNE": {
+   "dienst": "Polizei",
+   "locatie": "Dresden",
+   "naam": "PHS1",
+   "nummer": "HUB-SN-9/1",
+   "roepnamen": [
+    "PHS1"
+   ]
+  },
+  "D-HSNF": {
+   "dienst": "Polizei",
+   "locatie": "Dresden",
+   "naam": "PHS4",
+   "nummer": "HUB-SN-9/4",
+   "roepnamen": [
+    "PHS4"
+   ]
+  },
+  "D-HSWG": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Jena",
+   "naam": "Christoph 70",
+   "nummer": "HUB-TH-84/1",
+   "roepnamen": [
+    "CHX70"
+   ]
+  },
+  "D-HTHC": {
+   "dienst": "Polizei",
+   "locatie": "Erfurt",
+   "naam": "HBT1",
+   "nummer": "HUB-TH-11/1",
+   "roepnamen": [
+    "HBT1"
+   ]
+  },
+  "D-HTHD": {
+   "dienst": "Polizei",
+   "locatie": "Erfurt",
+   "naam": "HBT2",
+   "nummer": "HUB-TH-11/2",
+   "roepnamen": [
+    "HBT2"
+   ]
+  },
+  "D-HTWO": {
+   "dienst": "Polizei",
+   "locatie": "Hamburg",
+   "naam": "LIB2",
+   "nummer": "HUB-HH-4/2",
+   "roepnamen": [
+    "LIB2"
+   ]
+  },
+  "D-HUTH": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Senftenberg",
+   "naam": "Christoph 33",
+   "nummer": "HUB-BB-53/1",
+   "roepnamen": [
+    "CHX33"
+   ]
+  },
+  "D-HVBA": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Gifhorn",
+   "naam": "BPO613",
+   "nummer": "HUB-NI-95/3",
+   "roepnamen": [
+    "BPO613"
+   ]
+  },
+  "D-HVBC": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Trollenhagen",
+   "naam": "BPO861",
+   "nummer": "HUB-MV-98/1",
+   "roepnamen": [
+    "BPO861"
+   ]
+  },
+  "D-HVBD": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuhlendorf",
+   "naam": "BPO860",
+   "nummer": "HUB-SH-91/9",
+   "roepnamen": [
+    "BPO860"
+   ]
+  },
+  "D-HVBE": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO307",
+   "nummer": "HUB-NW-96/20",
+   "roepnamen": [
+    "BPO307"
+   ]
+  },
+  "D-HVBF": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Ahrensfelde-Blumberg",
+   "naam": "BPO506",
+   "nummer": "HUB-BB-92/2",
+   "roepnamen": [
+    "BPO506"
+   ]
+  },
+  "D-HVBG": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO125",
+   "nummer": "HUB-NW-96/13",
+   "roepnamen": [
+    "BPO125"
+   ]
+  },
+  "D-HVBH": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO115",
+   "nummer": "HUB-NW-96/8",
+   "roepnamen": [
+    "BPO115"
+   ]
+  },
+  "D-HVBI": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO160",
+   "nummer": "HUB-NW-96/16",
+   "roepnamen": [
+    "BPO160"
+   ]
+  },
+  "D-HVBJ": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuhlendorf",
+   "naam": "BPO837",
+   "nummer": "HUB-SH-91/7",
+   "roepnamen": [
+    "BPO837"
+   ]
+  },
+  "D-HVBK": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Oberschliesßheim",
+   "naam": "BPO260",
+   "nummer": "HUB-BY-94/11",
+   "roepnamen": [
+    "BPO260"
+   ]
+  },
+  "D-HVBL": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Chemnitz",
+   "naam": "BPO562",
+   "nummer": "HUB-SN-100/1",
+   "roepnamen": [
+    "BPO562"
+   ]
+  },
+  "D-HVBM": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuldatal",
+   "naam": "BPO411",
+   "nummer": "HUB-HE-93/4",
+   "roepnamen": [
+    "BPO411"
+   ]
+  },
+  "D-HVBN": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Oberschliesßheim",
+   "naam": "BPO217",
+   "nummer": "HUB-BY-94/5",
+   "roepnamen": [
+    "BPO217"
+   ]
+  },
+  "D-HVBO": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuldatal",
+   "naam": "BPO407",
+   "nummer": "HUB-HE-93/2",
+   "roepnamen": [
+    "BPO407"
+   ]
+  },
+  "D-HVBP": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO352",
+   "nummer": "HUB-NW-96/31",
+   "roepnamen": [
+    "BPO352"
+   ]
+  },
+  "D-HVBQ": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Halle ( Saale )",
+   "naam": "BPO461",
+   "nummer": "HUB-ST-97/1",
+   "roepnamen": [
+    "BPO461"
+   ]
+  },
+  "D-HVBR": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Gifhorn",
+   "naam": "BPO660",
+   "nummer": "HUB-NI-95/4",
+   "roepnamen": [
+    "BPO660"
+   ]
+  },
+  "D-HVBS": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuldatal",
+   "naam": "BPO460",
+   "nummer": "HUB-HE-93/6",
+   "roepnamen": [
+    "BPO460"
+   ]
+  },
+  "D-HVBT": {
+   "dienst": "Polizei",
+   "locatie": "Ahrensfelde-Blumberg",
+   "naam": "BPOBER",
+   "nummer": "HUB-BB-19/1",
+   "roepnamen": [
+    "BPOBER"
+   ]
+  },
+  "D-HVBU": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuhlendorf",
+   "naam": "BPO812",
+   "nummer": "HUB-SH-91/4",
+   "roepnamen": [
+    "BPO812"
+   ]
+  },
+  "D-HVBV": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Ahrensfelde-Blumberg",
+   "naam": "BPO504",
+   "nummer": "HUB-BB-92/1",
+   "roepnamen": [
+    "BPO504"
+   ]
+  },
+  "D-HVBW": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Donaueschingen",
+   "naam": "BPO262",
+   "nummer": "HUB-BW-99/1",
+   "roepnamen": [
+    "BPO262"
+   ]
+  },
+  "D-HVBX": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO129",
+   "nummer": "HUB-NW-96/15",
+   "roepnamen": [
+    "BPO129"
+   ]
+  },
+  "D-HVBY": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Oberschliesßheim",
+   "naam": "BPO243",
+   "nummer": "HUB-BY-94/10",
+   "roepnamen": [
+    "BPO243"
+   ]
+  },
+  "D-HWFH": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Saarbrücken",
+   "naam": "Christoph 16",
+   "nummer": "HUB-SL-36/1",
+   "roepnamen": [
+    "CHX16"
+   ]
+  },
+  "D-HXAE": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Würselen",
+   "naam": "Christoph 21",
+   "nummer": "HUB-NW-41/1",
+   "roepnamen": [
+    "CHX21"
+   ]
+  },
+  "D-HXCA": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Augsburg",
+   "naam": "Christoph 40",
+   "nummer": "HUB-BY-60/1",
+   "roepnamen": [
+    "CHX40"
+   ]
+  },
+  "D-HXCB": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Ingolstadt",
+   "naam": "Christoph 32",
+   "nummer": "HUB-BY-52/1",
+   "roepnamen": [
+    "CHX32"
+   ]
+  },
+  "D-HXCC": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Zwickau",
+   "naam": "Christoph 46",
+   "nummer": "HUB-SN-66/1",
+   "roepnamen": [
+    "CHX46"
+   ]
+  },
+  "D-HXCE": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Ochsenfurt",
+   "naam": "Christoph 18",
+   "nummer": "HUB-BY-38/1",
+   "roepnamen": [
+    "CHX18"
+   ]
+  },
+  "D-HXCF": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Straubing",
+   "naam": "Christoph 15",
+   "nummer": "HUB-BY-35/1",
+   "roepnamen": [
+    "CHX15"
+   ]
+  },
+  "D-HXCG": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Dortmund",
+   "naam": "Christoph 83",
+   "nummer": "HUB-NW-111/1",
+   "roepnamen": [
+    "CHX83"
+   ]
+  },
+  "D-HXCK": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Rheine",
+   "naam": "Christoph 24",
+   "nummer": "HUB-NW-44/1",
+   "roepnamen": [
+    "CHX24"
+   ]
+  },
+  "D-HXFA": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Nürnberg",
+   "naam": "Christoph 27",
+   "nummer": "HUB-BY-47/1",
+   "roepnamen": [
+    "CHX27"
+   ]
+  },
+  "D-HXFC": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Villingen-Schwenningen",
+   "naam": "Christoph 11",
+   "nummer": "HUB-BW-31/1",
+   "roepnamen": [
+    "CHX11"
+   ]
+  },
+  "D-HXFD": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Leonberg",
+   "naam": "Christoph 41",
+   "nummer": "HUB-BW-61/1",
+   "roepnamen": [
+    "CHX41"
+   ]
+  },
+  "D-HXFF": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Greifswald",
+   "naam": "Christoph 47",
+   "nummer": "HUB-MV-67/1",
+   "roepnamen": [
+    "CHX47"
+   ]
+  },
+  "D-HXFH": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Freiburg",
+   "naam": "Christoph 54",
+   "nummer": "HUB-BW-74/1",
+   "roepnamen": [
+    "CHX54"
+   ]
+  },
+  "D-HXFI": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Halle (Saale)",
+   "naam": "Christoph 85",
+   "nummer": "HUB-ST-113/1",
+   "roepnamen": [
+    "CHX85"
+   ]
+  },
+  "D-HXFJ": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF München",
+   "naam": "Christoph 87",
+   "nummer": "HUB-BY-115/1",
+   "roepnamen": [
+    "CHX87"
+   ]
+  },
+  "D-HXFK": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Bautzen",
+   "naam": "Christoph 62",
+   "nummer": "HUB-SN-78/1",
+   "roepnamen": [
+    "CHX62"
+   ]
+  },
+  "D-HXFL": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Rendsburg",
+   "naam": "Christoph 42",
+   "nummer": "HUB-SH-62/1",
+   "roepnamen": [
+    "CHX42"
+   ]
+  },
+  "D-HXFM": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Berlin",
+   "naam": "Christoph 82",
+   "nummer": "HUB-BE-110/1",
+   "roepnamen": [
+    "CHX82"
+   ]
+  },
+  "D-HXFN": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Lahr",
+   "naam": "(Christoph Ortenau)",
+   "nummer": "HUB-BW-123/1",
+   "roepnamen": []
+  },
+  "D-HXFO": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Niebüll",
+   "naam": "Christoph Europa 5",
+   "nummer": "HUB-SH-72/1",
+   "roepnamen": [
+    "CHXE5"
+   ]
+  },
+  "D-HXFP": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Berlin",
+   "naam": "Christoph 100",
+   "nummer": "HUB-BE-122/1",
+   "roepnamen": [
+    "CHX100"
+   ]
+  },
+  "D-HXFQ": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Friedrichshafen",
+   "naam": "Christoph 45",
+   "nummer": "HUB-BW-65/1",
+   "roepnamen": [
+    "CHX45"
+   ]
+  },
+  "D-HXFR": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Regensburg",
+   "naam": "Christoph 89",
+   "nummer": "HUB-BY-117/1",
+   "roepnamen": [
+    "CHX89"
+   ]
+  },
+  "D-HXFS": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Nürnberg",
+   "naam": "Christoph 88",
+   "nummer": "HUB-BY-116/1",
+   "roepnamen": [
+    "CHX88"
+   ]
+  },
+  "D-HXFU": {
+   "dienst": "Luftrettung",
+   "locatie": "DRF Hannover",
+   "naam": "Christoph 86",
+   "nummer": "HUB-NI-114/1",
+   "roepnamen": [
+    "CHX86"
+   ]
+  },
+  "D-HYAE": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Murnau",
+   "naam": "Christoph 74",
+   "nummer": "HUB-BY-86/1",
+   "roepnamen": [
+    "CHX74"
+   ]
+  },
+  "D-HYAF": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Ulm",
+   "naam": "Christoph 22",
+   "nummer": "HUB-BW-42/1",
+   "roepnamen": [
+    "CHX22"
+   ]
+  },
+  "D-HYAG": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Hohenlockstedt",
+   "naam": "Christoph 67",
+   "nummer": "HUB-SH-83/1",
+   "roepnamen": [
+    "CHX67"
+   ]
+  },
+  "D-HYAJ": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Mainz",
+   "naam": "Christoph 77",
+   "nummer": "HUB-RP-1/1",
+   "roepnamen": [
+    "CHX77"
+   ]
+  },
+  "D-HYAO": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Hamburg",
+   "naam": "Christoph 50",
+   "nummer": "HUB-HH-70/1",
+   "roepnamen": [
+    "CHX50"
+   ]
+  },
+  "D-HYAQ": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Imsweiler",
+   "naam": "Christoph 66",
+   "nummer": "HUB-RP-82/1",
+   "roepnamen": [
+    "CHX66"
+   ]
+  },
+  "D-HYAR": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Senftenberg",
+   "naam": "Christoph 71",
+   "nummer": "HUB-BB-85/1",
+   "roepnamen": [
+    "CHX71"
+   ]
+  },
+  "D-HYAS": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Greven",
+   "naam": "Christoph 76",
+   "nummer": "HUB-NW-88/1",
+   "roepnamen": [
+    "CHX76"
+   ]
+  },
+  "D-HYAT": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC Sande",
+   "naam": "Christoph 26",
+   "nummer": "HUB-NI-46/1",
+   "roepnamen": [
+    "CHX26"
+   ]
+  },
+  "D-HYAU": {
+   "dienst": "Luftrettung",
+   "locatie": "ADAC München",
+   "naam": "Christoph 1",
+   "nummer": "HUB-BY-21/1",
+   "roepnamen": [
+    "CHX01",
+    "CHX1"
+   ]
+  },
+  "D-HZSA": {
+   "dienst": "Luftrettung",
+   "locatie": "BMI Duisburg",
+   "naam": "Christoph 9",
+   "nummer": "HUB-NW-29/1",
+   "roepnamen": [
+    "CHX09",
+    "CHX9"
+   ]
+  },
+  "D-HZSB": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Fuhlendorf",
+   "naam": "BPO820",
+   "nummer": "HUB-SH-91/6",
+   "roepnamen": [
+    "BPO820"
+   ]
+  },
+  "D-HZSC": {
+   "dienst": "Luftrettung",
+   "locatie": "BMI Kassel",
+   "naam": "Christoph 7",
+   "nummer": "HUB-HE-27/1",
+   "roepnamen": [
+    "CHX07",
+    "CHX7"
+   ]
+  },
+  "D-HZSD": {
+   "dienst": "Luftrettung",
+   "locatie": "BMI Siblin-Ahrensbök",
+   "naam": "Christoph 12",
+   "nummer": "HUB-SH-32/1",
+   "roepnamen": [
+    "CHX12"
+   ]
+  },
+  "D-HZSE": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO106",
+   "nummer": "HUB-NW-96/2",
+   "roepnamen": [
+    "BPO106"
+   ]
+  },
+  "D-HZSF": {
+   "dienst": "Luftrettung",
+   "locatie": "BMI Bielefeld",
+   "naam": "Christoph 13",
+   "nummer": "HUB-NW-33/1",
+   "roepnamen": [
+    "CHX13"
+   ]
+  },
+  "D-HZSG": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Sank Augustin",
+   "naam": "BPO120",
+   "nummer": "HUB-NW-96/11",
+   "roepnamen": [
+    "BPO120"
+   ]
+  },
+  "D-HZSH": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Oberschliesßheim",
+   "naam": "BPO234",
+   "nummer": "HUB-BY-94/8",
+   "roepnamen": [
+    "BPO234"
+   ]
+  },
+  "D-HZSI": {
+   "dienst": "Luftrettung",
+   "locatie": "BMI Güstrow",
+   "naam": "Christoph 34",
+   "nummer": "HUB-MV-54/1",
+   "roepnamen": [
+    "CHX34"
+   ]
+  },
+  "D-HZSJ": {
+   "dienst": "Luftrettung",
+   "locatie": "BMI Brandenbrug",
+   "naam": "Christoph 35",
+   "nummer": "HUB-BB-55/1",
+   "roepnamen": [
+    "CHX35"
+   ]
+  },
+  "D-HZSK": {
+   "dienst": "Luftrettung",
+   "locatie": "BMI Hamburg",
+   "naam": "Christoph 29",
+   "nummer": "HUB-HH-49/1",
+   "roepnamen": [
+    "CHX29"
+   ]
+  },
+  "D-HZSM": {
+   "dienst": "Luftrettung",
+   "locatie": "BMI Frankfurt am Main",
+   "naam": "Christoph 2",
+   "nummer": "HUB-HE-22/1",
+   "roepnamen": [
+    "CHX02",
+    "CHX2"
+   ]
+  },
+  "D-HZSN": {
+   "dienst": "Luftrettung",
+   "locatie": "Köln",
+   "naam": "Christoph 3",
+   "nummer": "HUB-NW-23/1",
+   "roepnamen": [
+    "CHX03",
+    "CHX3"
+   ]
+  },
+  "D-HZSO": {
+   "dienst": "Bundespolizei",
+   "locatie": "BPO Oberschliesßheim",
+   "naam": "BPO204",
+   "nummer": "HUB-BY-94/2",
+   "roepnamen": [
+    "BPO204"
+   ]
+  },
+  "D-HZSP": {
+   "dienst": "Luftrettung",
+   "locatie": "Hannover",
+   "naam": "Christoph 4",
+   "nummer": "HUB-NI-24/1",
+   "roepnamen": [
+    "CHX04",
+    "CHX4"
+   ]
+  },
+  "D-HZSQ": {
+   "dienst": "Luftrettung",
+   "locatie": "BMI Traunstein",
+   "naam": "Christoph 14",
+   "nummer": "HUB-BY-34/1",
+   "roepnamen": [
+    "CHX14"
+   ]
+  },
+  "D-HZSR": {
+   "dienst": "Luftrettung",
+   "locatie": "BMI Durach",
+   "naam": "Christoph 17",
+   "nummer": "HUB-BY-37/1",
+   "roepnamen": [
+    "CHX17"
+   ]
   }
  },
  "roepnamen": [
