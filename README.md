@@ -80,6 +80,9 @@ Elk uur: alle helikopters uit het tabblad Hubschraubers als ADS-B-roepnamen in `
 De DE-heli-tracker (HeliRadar) op de server leest dit bestand elk uur en volgt die roepnamen, naast zijn eigen `roepnamen.json`
 (voor roepnamen die niet in de sheet staan, zoals de wisselende SAR-roepnamen van de Küstenwache).
 
+**Onderhoud:** zet in kolom I (Internal Notes) van de helikopter `Onderhoud tot 15-03-2027` (of `Wartung bis 15.03.2027`).
+Het weekoverzicht van de tracker (maandag 09:00) zet hem dan tot die datum onder *In onderhoud* in plaats van *niet gezien*.
+
 ### Fotocontrole (`scripts/fotos.py`)
 
 Controleert elke week of de fotolinks in kolom J nog werken, en meldt foto's op rijen met `-` in kolom O. Ook alleen nieuwe gevallen.
