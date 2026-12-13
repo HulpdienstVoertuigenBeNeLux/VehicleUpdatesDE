@@ -41,6 +41,8 @@ jobs:
         run: python scripts/controles.py
         env:
           CONTROLES_WEEKOVERZICHT: ${{ inputs.weekoverzicht && 'nu' || '' }}
+      - name: Helikopterlijst (HeliRadar)
+        run: python scripts/helikopters.py
       - name: Opslaan
         run: |
           git config user.name "github-actions[bot]"
