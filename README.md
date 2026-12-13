@@ -73,6 +73,13 @@ Is een sheet niet te lezen, of verdwijnt er ineens veel, dan wordt niets gemeld 
 Alleen **nieuwe** gevallen worden gemeld (één bericht per run, met CSV); wat al gemeld is staat in `data/controles/gemeld.json`.
 Maandag vanaf 09:00 komt een weekoverzicht met alles wat dan open staat.
 
+### Helikopterlijst (`scripts/helikopters.py`)
+
+Elk uur: alle helikopters uit het tabblad Hubschraubers als ADS-B-roepnamen in `data/helikopters.json`
+(`Christoph 5` → `CHX05` + `CHX5`, `Christoph Europa 5` → `CHXE5`, anders de Callsign zonder spaties: `PBB16`, `BPO103`).
+De DE-heli-tracker (HeliRadar) op de server leest dit bestand elk uur en volgt die roepnamen, naast zijn eigen `roepnamen.json`
+(voor roepnamen die niet in de sheet staan, zoals de wisselende SAR-roepnamen van de Küstenwache).
+
 ### Fotocontrole (`scripts/fotos.py`)
 
 Controleert elke week of de fotolinks in kolom J nog werken, en meldt foto's op rijen met `-` in kolom O. Ook alleen nieuwe gevallen.
