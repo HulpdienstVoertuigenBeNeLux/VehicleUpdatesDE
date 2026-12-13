@@ -1,0 +1,43 @@
+name: Duitsland fotocontrole (wekelijks)
+
+on:
+  schedule:
+    - cron: "40 1 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-de
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: Europe/Amsterdam
+      GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+      SPREADSHEET_ID_DE: ${{ secrets.SPREADSHEET_ID_DE }}
+      SPREADSHEET_ID_DE_BRANDWEER: ${{ secrets.SPREADSHEET_ID_DE_BRANDWEER }}
+      SPREADSHEET_ID_DE_AMBULANCE: ${{ secrets.SPREADSHEET_ID_DE_AMBULANCE }}
+      DISCORD_WEBHOOK_URL_DE: ${{ secrets.DISCORD_WEBHOOK_URL_DE }}
+      DISCORD_WEBHOOK_URL_DE_CONTROLES: ${{ secrets.DISCORD_WEBHOOK_URL_DE_CONTROLES }}
+      DISCORD_WEBHOOK_URL_DE_FOTOS: ${{ secrets.DISCORD_WEBHOOK_URL_DE_FOTOS }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - run: python scripts/fotos.py
+      - name: Opslaan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "Duitsland: fotocontrole $(date '+%d-%m-%Y')"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
+          exit 1

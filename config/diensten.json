@@ -1,0 +1,10 @@
+{
+  "_uitleg": "Geldige waarden voor kolom G (Emergency Service) in de Duitse sheets. Een andere waarde wordt gemeld door de controle 'Onbekende dienst'. Nieuwe dienst? Hier toevoegen (en op de website een tegel/marker regelen).",
+  "diensten": [
+    "Feuerwehr", "Feuerwehr und Rettungswache", "Werkfeuerwehr", "Hafenwache",
+    "Rettungswache", "Rettungsdienst", "SEG/KatS", "Rettungshundestaffel", "Luftrettung", "Bahnrettung",
+    "Polizei", "Bundespolizei", "THW", "Kampfmittelbeseitigungsdienst",
+    "Wasserrettung", "DLRG", "Bergrettung", "Bergwacht", "Küstenwache",
+    "Krankenhaus", "Leitstelle", "Schulen", "Abschleppdienst"
+  ]
+}
