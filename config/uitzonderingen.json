@@ -1,0 +1,8 @@
+{
+  "_uitleg": "Uitzonderingen voor de controles 'Dubbel roepnummer' en 'Dubbel kenteken'. Reguliere expressies (hoofdletters maken niet uit), getest op de hele waarde. Roepnummers en kentekens zonder cijfer of met 'xx' tellen al nooit mee.",
+  "roepnummers": [
+    "Notfallmanager \\d+",
+    "KdoW \\d+"
+  ],
+  "kentekens": []
+}

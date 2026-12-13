@@ -1,0 +1,8 @@
+{
+  "_uitleg": "De drie Duitse Google Sheets. id_env = naam van het GitHub-secret met het sheet-ID (de repo is openbaar). exclude = tabbladen zonder locaties/voertuigen. start_row = eerste datarij, voor de rode opmaak in kolom O.",
+  "sheets": [
+    {"naam": "Megasheet_DE", "id_env": "SPREADSHEET_ID_DE", "exclude": ["Abkürzungen", "logSheet", "Formulierreacties 1"], "start_row": 3},
+    {"naam": "Brandweer DE", "id_env": "SPREADSHEET_ID_DE_BRANDWEER", "exclude": [], "start_row": 2},
+    {"naam": "Ambulance DE", "id_env": "SPREADSHEET_ID_DE_AMBULANCE", "exclude": [], "start_row": 2}
+  ]
+}

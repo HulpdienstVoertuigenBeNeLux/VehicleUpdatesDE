@@ -31,6 +31,62 @@ Het nummeren doet het Apps Script [`appsscript/duitsland-nummers.gs`](appsscript
 2. Eerst kijken: functie `menuControle` uitvoeren (schrijft niets). Aanzetten: functie `installeer` uitvoeren en toestemming geven.
 3. Daarna nummert het bij elke wijziging en elke 15 minuten, en staat er een menu **HVBNL** in de sheet.
 
+## Automatische scripts (GitHub Actions)
+
+Alles voor Duitsland draait in deze repo (niet meer in VehicleUpdates). De scripts lezen de drie sheets rechtstreeks
+via het serviceaccount; de website is er niet voor nodig.
+
+| Workflow | Wanneer | Wat |
+|---|---|---|
+| `uurlijks.yml` | elk uur (:25) | `scripts/updates.py` + `scripts/controles.py` |
+| `fotos.yml` | zondag 01:40 | `scripts/fotos.py` |
+
+Beide zijn ook met de hand te starten (Actions → Run workflow). Bij `uurlijks.yml` kan het weekoverzicht direct worden verstuurd.
+
+### Updates (`scripts/updates.py`)
+
+Vergelijkt de sheets met de vorige run (`data/snapshot.json`) op het nummer in kolom P. Nieuwe, verwijderde en gewijzigde
+locaties en voertuigen gaan naar Discord, en naar `updates_DE.json` (31 dagen, zelfde opbouw als `updates.json` in VehicleUpdates).
+Meer dan 25 wijzigingen tegelijk: één samenvatting met CSV. Rijen zonder nummer tellen pas mee zodra het Apps Script ze genummerd heeft.
+Is een sheet niet te lezen, of verdwijnt er ineens veel, dan wordt niets gemeld en blijft de vorige stand staan.
+
+### Controles (`scripts/controles.py`)
+
+| Controle | Melding als |
+|---|---|
+| Kolom O | leeg/onbekend terwijl de rij gevuld is, of `-` met een foto (ook rood in de sheet) |
+| Nummer ontbreekt | locatie/voertuig al 2 uur zonder nummer in kolom P |
+| Nummer ongeldig / dubbel | vorm klopt niet, of hetzelfde nummer op meer rijen |
+| Nummer past niet bij kolom O | locatie met `/n`, of voertuig zonder |
+| Voertuig hoort niet bij de locatie erboven | voertuignummer begint niet met het nummer van de locatie erboven |
+| Locatie zonder coördinaten | kolom K leeg |
+| Dubbel roepnummer / kenteken | zelfde waarde bij meer voertuigen (zonder cijfer of met `xx` telt niet; uitzonderingen in `config/uitzonderingen.json`) |
+| Onbekende dienst | kolom G staat niet in `config/diensten.json` |
+| Regio leeg / anders dan de locatie | kolom H leeg, of voertuig met andere regio dan zijn locatie |
+
+Alleen **nieuwe** gevallen worden gemeld (één bericht per run, met CSV); wat al gemeld is staat in `data/controles/gemeld.json`.
+Maandag vanaf 09:00 komt een weekoverzicht met alles wat dan open staat.
+
+### Fotocontrole (`scripts/fotos.py`)
+
+Controleert elke week of de fotolinks in kolom J nog werken, en meldt foto's op rijen met `-` in kolom O. Ook alleen nieuwe gevallen.
+
+### Secrets
+
+| Secret | Waarvoor |
+|---|---|
+| `GOOGLE_SERVICE_ACCOUNT_JSON` | serviceaccount met bewerkrechten op de drie sheets (lezen + rode opmaak kolom O) |
+| `SPREADSHEET_ID_DE`, `SPREADSHEET_ID_DE_BRANDWEER`, `SPREADSHEET_ID_DE_AMBULANCE` | ID's van Megasheet_DE, Brandweer DE, Ambulance DE |
+| `DISCORD_WEBHOOK_URL_DE` | updates (en de rest als de webhooks hieronder ontbreken) |
+| `DISCORD_WEBHOOK_URL_DE_CONTROLES` | controles + weekoverzicht (optioneel) |
+| `DISCORD_WEBHOOK_URL_DE_FOTOS` | fotocontrole (optioneel) |
+
+Zonder webhook draait alles gewoon, maar wordt niets verstuurd (controles worden dan later alsnog gemeld).
+
+### Niet voor Duitsland
+
+RDW, APK, tenaamstelling en bezetting (zitplaatsen uit de RDW) bestaan alleen voor Nederlandse kentekens en blijven in VehicleUpdates.
+
 ## Deelstaatgrenzen
 
 `config/deelstaten.geojson`: de 16 deelstaten (`properties.code` = BW, BY, BE, BB, HB, HH, HE, MV, NI, NW, RP, SL, SN, ST, SH, TH).
