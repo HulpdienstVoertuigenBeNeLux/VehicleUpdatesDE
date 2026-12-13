@@ -40,8 +40,14 @@ via het serviceaccount; de website is er niet voor nodig.
 |---|---|---|
 | `uurlijks.yml` | elk uur (:25) | `scripts/updates.py` + `scripts/controles.py` |
 | `fotos.yml` | zondag 01:40 | `scripts/fotos.py` |
+| `fast_sync_DE.yml` | met de hand / via de bot | `scripts/updates.py` stil: stand overnemen zonder meldingen |
 
 Beide zijn ook met de hand te starten (Actions → Run workflow). Bij `uurlijks.yml` kan het weekoverzicht direct worden verstuurd.
+
+### Veel wijzigingen tegelijk (fast sync)
+
+Net als bij NL: zet **Duitsland elk uur** uit, maak de wijzigingen, start **Fast Sync DE** (neemt de stand stil over),
+en zet **Duitsland elk uur** weer aan. Zo komen er geen honderden meldingen. Kan via het workflowpaneel van de Discord-bot of `/sync-de`.
 
 ### Updates (`scripts/updates.py`)
 

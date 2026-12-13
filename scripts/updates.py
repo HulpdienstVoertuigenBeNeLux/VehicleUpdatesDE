@@ -8,6 +8,9 @@ Vervangt de DE-tak van compare_hulpdienstvoertuigenbenelux.py in VehicleUpdates.
 - updates_DE.json: zelfde opbouw als in VehicleUpdates (31 dagen).
 - data/snapshot.json: de stand van de vorige run.
 
+Stil (fast sync, STIL=1): neemt de stand over zonder Discord en zonder regels in updates_DE.json, voor na een grote
+wijziging (zoals de NL-fast syncs). De log toont de aantallen in dezelfde vorm als VehicleUpdates, voor de bot.
+
 Veiligheid: is een sheet niet (volledig) te lezen, of verdwijnt er ineens veel (meer dan 100 weg en minder dan een
 tiende daarvan erbij), dan wordt niets gemeld en de snapshot niet bijgewerkt. De eerste run slaat alleen de stand op.
 """
@@ -52,6 +55,8 @@ def beschrijving(nummer, rec, actie):
 
 
 def main():
+    stil = os.getenv("STIL") == "1"
+    print("=== Processing DE ===")
     try:
         rijen, compleet = ds.lees_alles()
     except Exception as e:
@@ -71,7 +76,13 @@ def main():
     erbij = [k for k in nieuw if k not in oud]
     weg = [k for k in oud if k not in nieuw]
     anders = [k for k in nieuw if k in oud and any(nieuw[k].get(v, "") != oud[k].get(v, "") for v in VELDEN)]
-    print(f"Toegevoegd {len(erbij)}, verwijderd {len(weg)}, gewijzigd {len(anders)}")
+    print(f"Added: {len(erbij)}")
+    print(f"Removed: {len(weg)}")
+    print(f"Changed: {len(anders)}")
+    if stil:
+        ds.schrijf_json(SNAPSHOT, nieuw)
+        print("Stil: stand overgenomen, niets gemeld.")
+        return
     if len(weg) > 100 and len(erbij) * 10 < len(weg):
         print("Verdacht veel verwijderd; niets gemeld en snapshot ongewijzigd.")
         return

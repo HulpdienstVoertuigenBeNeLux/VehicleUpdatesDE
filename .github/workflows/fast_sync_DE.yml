@@ -1,0 +1,42 @@
+name: Fast Sync DE
+
+# Neemt de huidige stand van de DE-sheets stil over (geen Discord, geen regels in updates_DE.json).
+# Werkwijze bij veel wijzigingen: "Duitsland elk uur" uit, wijzigen, deze fast sync, "Duitsland elk uur" weer aan.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-de
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Europe/Amsterdam
+      STIL: "1"
+      GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+      SPREADSHEET_ID_DE: ${{ secrets.SPREADSHEET_ID_DE }}
+      SPREADSHEET_ID_DE_BRANDWEER: ${{ secrets.SPREADSHEET_ID_DE_BRANDWEER }}
+      SPREADSHEET_ID_DE_AMBULANCE: ${{ secrets.SPREADSHEET_ID_DE_AMBULANCE }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Stand overnemen
+        run: python scripts/updates.py
+      - name: Opslaan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          if git diff --cached --quiet; then echo "Niets gewijzigd"; exit 0; fi
+          git commit -q -m "Duitsland: fast sync $(date '+%d-%m-%Y %H:%M')"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 10; done
+          exit 1
