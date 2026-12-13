@@ -1,11 +1,12 @@
 {
- "bijgewerkt": "2026-12-13 15:43",
+ "bijgewerkt": "2026-12-13 15:50",
  "details": {
   "BPO103": {
    "dienst": "Bundespolizei",
    "locatie": "BPO Sank Augustin",
    "naam": "BPO103",
    "nummer": "HUB-NW-96/1",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HEGD"
   },
   "BPO106": {
@@ -13,6 +14,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO106",
    "nummer": "HUB-NW-96/2",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HZSE"
   },
   "BPO107": {
@@ -20,6 +22,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO107",
    "nummer": "HUB-NW-96/3",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HSHK"
   },
   "BPO110": {
@@ -27,6 +30,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO110",
    "nummer": "HUB-NW-96/4",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HLTH"
   },
   "BPO111": {
@@ -34,6 +38,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO111",
    "nummer": "HUB-NW-96/5",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HEGK"
   },
   "BPO112": {
@@ -41,6 +46,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO112",
    "nummer": "HUB-NW-96/6",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HLTL"
   },
   "BPO114": {
@@ -48,6 +54,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO114",
    "nummer": "HUB-NW-96/7",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HLTK"
   },
   "BPO115": {
@@ -55,6 +62,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO115",
    "nummer": "HUB-NW-96/8",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HVBH"
   },
   "BPO116": {
@@ -62,6 +70,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO116",
    "nummer": "HUB-NW-96/9",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HEGL"
   },
   "BPO119": {
@@ -69,6 +78,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO119",
    "nummer": "HUB-NW-96/10",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HSHB"
   },
   "BPO120": {
@@ -76,6 +86,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO120",
    "nummer": "HUB-NW-96/11",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HZSG"
   },
   "BPO121": {
@@ -83,6 +94,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO121",
    "nummer": "HUB-NW-96/12",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HEGX"
   },
   "BPO125": {
@@ -90,6 +102,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO125",
    "nummer": "HUB-NW-96/13",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HVBG"
   },
   "BPO126": {
@@ -97,6 +110,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO126",
    "nummer": "HUB-NW-96/14",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HLTF"
   },
   "BPO129": {
@@ -104,6 +118,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO129",
    "nummer": "HUB-NW-96/15",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HVBX"
   },
   "BPO160": {
@@ -111,6 +126,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO160",
    "nummer": "HUB-NW-96/16",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HVBI"
   },
   "BPO201": {
@@ -118,6 +134,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO201",
    "nummer": "HUB-BY-94/1",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "reg": "D-HLTP"
   },
   "BPO204": {
@@ -125,6 +142,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO204",
    "nummer": "HUB-BY-94/2",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "reg": "D-HZSO"
   },
   "BPO213": {
@@ -132,6 +150,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO213",
    "nummer": "HUB-BY-94/3",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "reg": "D-HEGY"
   },
   "BPO215": {
@@ -139,6 +158,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO215",
    "nummer": "HUB-BY-94/4",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "reg": "D-HEGM"
   },
   "BPO217": {
@@ -146,6 +166,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO217",
    "nummer": "HUB-BY-94/5",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "reg": "D-HVBN"
   },
   "BPO226": {
@@ -153,6 +174,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO226",
    "nummer": "HUB-BY-94/6",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "reg": "D-HLTN"
   },
   "BPO231": {
@@ -160,6 +182,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO231",
    "nummer": "HUB-BY-94/7",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "reg": "D-HLTO"
   },
   "BPO234": {
@@ -167,6 +190,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO234",
    "nummer": "HUB-BY-94/8",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "reg": "D-HZSH"
   },
   "BPO236": {
@@ -174,6 +198,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO236",
    "nummer": "HUB-BY-94/9",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "reg": "D-HMVA"
   },
   "BPO243": {
@@ -181,6 +206,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO243",
    "nummer": "HUB-BY-94/10",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "reg": "D-HVBY"
   },
   "BPO260": {
@@ -188,6 +214,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO260",
    "nummer": "HUB-BY-94/11",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "reg": "D-HVBK"
   },
   "BPO262": {
@@ -195,6 +222,7 @@
    "locatie": "BPO Donaueschingen",
    "naam": "BPO262",
    "nummer": "HUB-BW-99/1",
+   "post": "BPO Donaueschingen, Dürrheimer Str. 80c",
    "reg": "D-HVBW"
   },
   "BPO302": {
@@ -202,6 +230,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO302",
    "nummer": "HUB-NW-96/17",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HEGH"
   },
   "BPO303": {
@@ -209,6 +238,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO303",
    "nummer": "HUB-NW-96/19",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HSHG"
   },
   "BPO304": {
@@ -216,6 +246,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO304",
    "nummer": "HUB-NW-96/18",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HLTI"
   },
   "BPO307": {
@@ -223,6 +254,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO307",
    "nummer": "HUB-NW-96/20",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HVBE"
   },
   "BPO311": {
@@ -230,6 +262,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO311",
    "nummer": "HUB-NW-96/21",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HARE"
   },
   "BPO312": {
@@ -237,6 +270,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO312",
    "nummer": "HUB-NW-96/22",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HLFS"
   },
   "BPO314": {
@@ -244,6 +278,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO314",
    "nummer": "HUB-NW-96/23",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HSHI"
   },
   "BPO315": {
@@ -251,6 +286,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO315",
    "nummer": "HUB-NW-96/24",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HEGC"
   },
   "BPO316": {
@@ -258,6 +294,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO316",
    "nummer": "HUB-NW-96/25",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HEGO"
   },
   "BPO322": {
@@ -265,6 +302,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO322",
    "nummer": "HUB-NW-96/26",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HLTJ"
   },
   "BPO326": {
@@ -272,6 +310,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO326",
    "nummer": "HUB-NW-96/27",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HSHF"
   },
   "BPO330": {
@@ -279,6 +318,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO330",
    "nummer": "HUB-NW-96/28",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HSHS"
   },
   "BPO331": {
@@ -286,6 +326,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO331",
    "nummer": "HUB-NW-96/29",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HSHD"
   },
   "BPO332": {
@@ -293,6 +334,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO332",
    "nummer": "HUB-NW-96/30",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HSHE"
   },
   "BPO352": {
@@ -300,6 +342,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO352",
    "nummer": "HUB-NW-96/31",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HVBP"
   },
   "BPO353": {
@@ -307,6 +350,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO353",
    "nummer": "HUB-NW-96/32",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "reg": "D-HSHC"
   },
   "BPO405": {
@@ -314,6 +358,7 @@
    "locatie": "BPO Fuldatal",
    "naam": "BPO405",
    "nummer": "HUB-HE-93/1",
+   "post": "BPO Fuldatal, Niedervellmarsche Str. 50",
    "reg": "D-HLTD"
   },
   "BPO407": {
@@ -321,6 +366,7 @@
    "locatie": "BPO Fuldatal",
    "naam": "BPO407",
    "nummer": "HUB-HE-93/2",
+   "post": "BPO Fuldatal, Niedervellmarsche Str. 50",
    "reg": "D-HVBO"
   },
   "BPO408": {
@@ -328,6 +374,7 @@
    "locatie": "BPO Fuldatal",
    "naam": "BPO408",
    "nummer": "HUB-HE-93/3",
+   "post": "BPO Fuldatal, Niedervellmarsche Str. 50",
    "reg": "D-HLTA"
   },
   "BPO411": {
@@ -335,6 +382,7 @@
    "locatie": "BPO Fuldatal",
    "naam": "BPO411",
    "nummer": "HUB-HE-93/4",
+   "post": "BPO Fuldatal, Niedervellmarsche Str. 50",
    "reg": "D-HVBM"
   },
   "BPO416": {
@@ -342,6 +390,7 @@
    "locatie": "BPO Fuldatal",
    "naam": "BPO416",
    "nummer": "HUB-HE-93/5",
+   "post": "BPO Fuldatal, Niedervellmarsche Str. 50",
    "reg": "D-HEGI"
   },
   "BPO460": {
@@ -349,6 +398,7 @@
    "locatie": "BPO Fuldatal",
    "naam": "BPO460",
    "nummer": "HUB-HE-93/6",
+   "post": "BPO Fuldatal, Niedervellmarsche Str. 50",
    "reg": "D-HVBS"
   },
   "BPO461": {
@@ -356,6 +406,7 @@
    "locatie": "BPO Halle ( Saale )",
    "naam": "BPO461",
    "nummer": "HUB-ST-97/1",
+   "post": "BPO Halle ( Saale ), Flugplatz 10",
    "reg": "D-HVBQ"
   },
   "BPO504": {
@@ -363,6 +414,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO504",
    "nummer": "HUB-BB-92/1",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "reg": "D-HVBV"
   },
   "BPO506": {
@@ -370,6 +422,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO506",
    "nummer": "HUB-BB-92/2",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "reg": "D-HVBF"
   },
   "BPO509": {
@@ -377,6 +430,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO509",
    "nummer": "HUB-BB-92/3",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "reg": "D-HLTE"
   },
   "BPO510": {
@@ -384,6 +438,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO510",
    "nummer": "HUB-BB-92/4",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "reg": "D-HEGW"
   },
   "BPO512": {
@@ -391,6 +446,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO512",
    "nummer": "HUB-BB-92/5",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "reg": "D-HLTG"
   },
   "BPO513": {
@@ -398,6 +454,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO513",
    "nummer": "HUB-BB-92/6",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "reg": "D-HLRZ"
   },
   "BPO515": {
@@ -405,6 +462,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO515",
    "nummer": "HUB-BB-92/7",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "reg": "D-HEGA"
   },
   "BPO562": {
@@ -412,6 +470,7 @@
    "locatie": "BPO Chemnitz",
    "naam": "BPO562",
    "nummer": "HUB-SN-100/1",
+   "post": "BPO Chemnitz, Bornaer Str. 205",
    "reg": "D-HVBL"
   },
   "BPO603": {
@@ -419,6 +478,7 @@
    "locatie": "BPO Gifhorn",
    "naam": "BPO603",
    "nummer": "HUB-NI-95/1",
+   "post": "BPO Gifhorn, Wilscher Weg 59",
    "reg": "D-HEGT"
   },
   "BPO611": {
@@ -426,6 +486,7 @@
    "locatie": "BPO Gifhorn",
    "naam": "BPO611",
    "nummer": "HUB-NI-95/2",
+   "post": "BPO Gifhorn, Wilscher Weg 59",
    "reg": "D-HEGS"
   },
   "BPO613": {
@@ -433,6 +494,7 @@
    "locatie": "BPO Gifhorn",
    "naam": "BPO613",
    "nummer": "HUB-NI-95/3",
+   "post": "BPO Gifhorn, Wilscher Weg 59",
    "reg": "D-HVBA"
   },
   "BPO660": {
@@ -440,6 +502,7 @@
    "locatie": "BPO Gifhorn",
    "naam": "BPO660",
    "nummer": "HUB-NI-95/4",
+   "post": "BPO Gifhorn, Wilscher Weg 59",
    "reg": "D-HVBR"
   },
   "BPO803": {
@@ -447,6 +510,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO803",
    "nummer": "HUB-SH-91/1",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "reg": "D-HLTQ"
   },
   "BPO804": {
@@ -454,6 +518,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO804",
    "nummer": "HUB-SH-91/2",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "reg": "D-HLTR"
   },
   "BPO805": {
@@ -461,6 +526,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO805",
    "nummer": "HUB-SH-91/3",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "reg": "D-HMNV"
   },
   "BPO812": {
@@ -468,6 +534,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO812",
    "nummer": "HUB-SH-91/4",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "reg": "D-HVBU"
   },
   "BPO814": {
@@ -475,6 +542,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO814",
    "nummer": "HUB-SH-91/5",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "reg": "D-HEGZ"
   },
   "BPO820": {
@@ -482,6 +550,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO820",
    "nummer": "HUB-SH-91/6",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "reg": "D-HZSB"
   },
   "BPO837": {
@@ -489,6 +558,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO837",
    "nummer": "HUB-SH-91/7",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "reg": "D-HVBJ"
   },
   "BPO843": {
@@ -496,6 +566,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO843",
    "nummer": "HUB-SH-91/8",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "reg": "D-HEGP"
   },
   "BPO860": {
@@ -503,6 +574,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO860",
    "nummer": "HUB-SH-91/9",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "reg": "D-HVBD"
   },
   "BPO861": {
@@ -510,6 +582,7 @@
    "locatie": "BPO Trollenhagen",
    "naam": "BPO861",
    "nummer": "HUB-MV-98/1",
+   "post": "BPO Trollenhagen, Flughafenstraße 10",
    "reg": "D-HVBC"
   },
   "BPO866": {
@@ -517,6 +590,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO866",
    "nummer": "HUB-SH-91/10",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "reg": "D-HEGR"
   },
   "BPO868": {
@@ -524,6 +598,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO868",
    "nummer": "HUB-SH-91/11",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "reg": "D-HLTS"
   },
   "BPO869": {
@@ -531,6 +606,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO869",
    "nummer": "HUB-SH-91/12",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "reg": "D-HEGQ"
   },
   "BPOBER": {
@@ -538,6 +614,7 @@
    "locatie": "Ahrensfelde-Blumberg",
    "naam": "BPOBER",
    "nummer": "HUB-BB-19/1",
+   "post": "Polizeihubschrauber Berlin (Ahrensflede), Bundespolizeiallee 1",
    "reg": "D-HVBT"
   },
   "CHX01": {
@@ -545,6 +622,7 @@
    "locatie": "ADAC München",
    "naam": "Christoph 1",
    "nummer": "HUB-BY-21/1",
+   "post": "ADAC München, Sanatoriumspl 2",
    "reg": "D-HYAU"
   },
   "CHX02": {
@@ -552,6 +630,7 @@
    "locatie": "BMI Frankfurt am Main",
    "naam": "Christoph 2",
    "nummer": "HUB-HE-22/1",
+   "post": "BMI Frankfurt am Main, Friedberger Landstraße 430",
    "reg": "D-HZSM"
   },
   "CHX03": {
@@ -559,6 +638,7 @@
    "locatie": "Köln",
    "naam": "Christoph 3",
    "nummer": "HUB-NW-23/1",
+   "post": "BMI Köln, Heinrich-Steinmann-Straße 12",
    "reg": "D-HZSN"
   },
   "CHX04": {
@@ -566,6 +646,7 @@
    "locatie": "Hannover",
    "naam": "Christoph 4",
    "nummer": "HUB-NI-24/1",
+   "post": "BMI Hannover, Carl-Neuberg-Straße 1",
    "reg": "D-HZSP"
   },
   "CHX05": {
@@ -573,6 +654,7 @@
    "locatie": "Ludwigshafen am Rhein",
    "naam": "Christoph 5",
    "nummer": "HUB-RP-25/1",
+   "post": "ADAC Ludwigshafen am Rhein, Ludwig-Guttmann-Straße 13",
    "reg": "D-HDMA"
   },
   "CHX06": {
@@ -580,6 +662,7 @@
    "locatie": "ADAC Bremen",
    "naam": "Christoph 6",
    "nummer": "HUB-HB-26/1",
+   "post": "ADAC Bremen, Senator-Weßling-Straße 1",
    "reg": "D-HJMD"
   },
   "CHX07": {
@@ -587,6 +670,7 @@
    "locatie": "BMI Kassel",
    "naam": "Christoph 7",
    "nummer": "HUB-HE-27/1",
+   "post": "BMI Kassel, Hansteinstraße 29",
    "reg": "D-HZSC"
   },
   "CHX08": {
@@ -594,6 +678,7 @@
    "locatie": "ADAC Lünen",
    "naam": "Christoph 8",
    "nummer": "HUB-NW-28/1",
+   "post": "ADAC Lünen, Altstadtstraße 23",
    "reg": "D-HSAN"
   },
   "CHX09": {
@@ -601,6 +686,7 @@
    "locatie": "BMI Duisburg",
    "naam": "Christoph 9",
    "nummer": "HUB-NW-29/1",
+   "post": "BMI Duisburg, Luftrettungszentrum Christoph 9",
    "reg": "D-HZSA"
   },
   "CHX1": {
@@ -608,6 +694,7 @@
    "locatie": "ADAC München",
    "naam": "Christoph 1",
    "nummer": "HUB-BY-21/1",
+   "post": "ADAC München, Sanatoriumspl 2",
    "reg": "D-HYAU"
   },
   "CHX10": {
@@ -615,6 +702,7 @@
    "locatie": "ADAC Wittlich",
    "naam": "Christoph 10",
    "nummer": "HUB-RP-30/1",
+   "post": "ADAC Wittlich, Koblenzer Str. 91",
    "reg": "D-HHBG"
   },
   "CHX100": {
@@ -622,6 +710,7 @@
    "locatie": "DRF Berlin",
    "naam": "Christoph 100",
    "nummer": "HUB-BE-122/1",
+   "post": "DRF Berlin, Schwanebecker Ch 50",
    "reg": "D-HXFP"
   },
   "CHX11": {
@@ -629,6 +718,7 @@
    "locatie": "DRF Villingen-Schwenningen",
    "naam": "Christoph 11",
    "nummer": "HUB-BW-31/1",
+   "post": "DRF Villingen-Schwenningen, Klinikstraße 20",
    "reg": "D-HXFC"
   },
   "CHX12": {
@@ -636,6 +726,7 @@
    "locatie": "BMI Siblin-Ahrensbök",
    "naam": "Christoph 12",
    "nummer": "HUB-SH-32/1",
+   "post": "BMI Siblin-Ahrensbök, 23623 Ahrensbök-Siblin",
    "reg": "D-HZSD"
   },
   "CHX13": {
@@ -643,6 +734,7 @@
    "locatie": "BMI Bielefeld",
    "naam": "Christoph 13",
    "nummer": "HUB-NW-33/1",
+   "post": "BMI Bielefeld, An d. Rosenhöhe 10",
    "reg": "D-HZSF"
   },
   "CHX14": {
@@ -650,6 +742,7 @@
    "locatie": "BMI Traunstein",
    "naam": "Christoph 14",
    "nummer": "HUB-BY-34/1",
+   "post": "BMI Traunstein, Cuno-Niggl-Straße 3",
    "reg": "D-HZSQ"
   },
   "CHX15": {
@@ -657,6 +750,7 @@
    "locatie": "ADAC Straubing",
    "naam": "Christoph 15",
    "nummer": "HUB-BY-35/1",
+   "post": "ADAC Straubing, St.-Elisabeth-Straße 23",
    "reg": "D-HXCF"
   },
   "CHX16": {
@@ -664,6 +758,7 @@
    "locatie": "ADAC Saarbrücken",
    "naam": "Christoph 16",
    "nummer": "HUB-SL-36/1",
+   "post": "ADAC Saarbrücken, Winterberg 4",
    "reg": "D-HWFH"
   },
   "CHX17": {
@@ -671,6 +766,7 @@
    "locatie": "BMI Durach",
    "naam": "Christoph 17",
    "nummer": "HUB-BY-37/1",
+   "post": "BMI Durach, Bürgermeister-Batzer-Straße 30",
    "reg": "D-HZSR"
   },
   "CHX18": {
@@ -678,6 +774,7 @@
    "locatie": "ADAC Ochsenfurt",
    "naam": "Christoph 18",
    "nummer": "HUB-BY-38/1",
+   "post": "ADAC Ochsenfurt, Am Greinberg 25",
    "reg": "D-HXCE"
   },
   "CHX19": {
@@ -685,6 +782,7 @@
    "locatie": "ADAC Uelzen",
    "naam": "Christoph 19",
    "nummer": "HUB-NI-39/1",
+   "post": "ADAC Uelzen, Hagenskamp 34",
    "reg": "D-HLGB"
   },
   "CHX2": {
@@ -692,6 +790,7 @@
    "locatie": "BMI Frankfurt am Main",
    "naam": "Christoph 2",
    "nummer": "HUB-HE-22/1",
+   "post": "BMI Frankfurt am Main, Friedberger Landstraße 430",
    "reg": "D-HZSM"
   },
   "CHX20": {
@@ -699,6 +798,7 @@
    "locatie": "ADAC Bayreuth",
    "naam": "Christoph 20",
    "nummer": "HUB-BY-40/1",
+   "post": "ADAC Bayreuth, Flugplatzstraße 1",
    "reg": "D-HKUE"
   },
   "CHX21": {
@@ -706,6 +806,7 @@
    "locatie": "ADAC Würselen",
    "naam": "Christoph 21",
    "nummer": "HUB-NW-41/1",
+   "post": "ADAC Würselen, Merzbrück 206a",
    "reg": "D-HXAE"
   },
   "CHX22": {
@@ -713,6 +814,7 @@
    "locatie": "ADAC Ulm",
    "naam": "Christoph 22",
    "nummer": "HUB-BW-42/1",
+   "post": "ADAC Ulm, Oberer Eselsberg 40",
    "reg": "D-HYAF"
   },
   "CHX23": {
@@ -720,6 +822,7 @@
    "locatie": "ADAC Koblenz",
    "naam": "Christoph 23",
    "nummer": "HUB-RP-43/1",
+   "post": "ADAC Koblenz, Rübenacher Str. 170",
    "reg": "D-HKGD"
   },
   "CHX24": {
@@ -727,6 +830,7 @@
    "locatie": "ADAC Rheine",
    "naam": "Christoph 24",
    "nummer": "HUB-NW-44/1",
+   "post": "ADAC Rheine, Lindenstraße 19",
    "reg": "D-HXCK"
   },
   "CHX25": {
@@ -734,6 +838,7 @@
    "locatie": "ADAC Siegen",
    "naam": "Christoph 25",
    "nummer": "HUB-NW-45/1",
+   "post": "ADAC Siegen, Wichernstraße 40",
    "reg": "D-HRAC"
   },
   "CHX26": {
@@ -741,6 +846,7 @@
    "locatie": "ADAC Sande",
    "naam": "Christoph 26",
    "nummer": "HUB-NI-46/1",
+   "post": "ADAC Sande, Am Gut Sanderbusch 1",
    "reg": "D-HYAT"
   },
   "CHX27": {
@@ -748,6 +854,7 @@
    "locatie": "DRF Nürnberg",
    "naam": "Christoph 27",
    "nummer": "HUB-BY-47/1",
+   "post": "DRF Nürnberg, Flughafenstraße 100",
    "reg": "D-HXFA"
   },
   "CHX28": {
@@ -755,6 +862,7 @@
    "locatie": "ADAC Fulda",
    "naam": "Christoph 28",
    "nummer": "HUB-HE-48/1",
+   "post": "ADAC Fulda, Pacelliallee 4",
    "reg": "D-HSHP"
   },
   "CHX29": {
@@ -762,6 +870,7 @@
    "locatie": "BMI Hamburg",
    "naam": "Christoph 29",
    "nummer": "HUB-HH-49/1",
+   "post": "BMI Hamburg, Lesserstraße 180",
    "reg": "D-HZSK"
   },
   "CHX3": {
@@ -769,6 +878,7 @@
    "locatie": "Köln",
    "naam": "Christoph 3",
    "nummer": "HUB-NW-23/1",
+   "post": "BMI Köln, Heinrich-Steinmann-Straße 12",
    "reg": "D-HZSN"
   },
   "CHX30": {
@@ -776,6 +886,7 @@
    "locatie": "ADAC Wolfenbüttel",
    "naam": "Christoph 30",
    "nummer": "HUB-NI-50/1",
+   "post": "ADAC Wolfenbüttel, Alter Weg 78",
    "reg": "D-HLFR"
   },
   "CHX31": {
@@ -783,6 +894,7 @@
    "locatie": "DRF Berlin",
    "naam": "Christoph 31",
    "nummer": "HUB-BE-51/1",
+   "post": "DRF Berlin, Hindenburgdamm 30",
    "reg": "D-HRTD"
   },
   "CHX32": {
@@ -790,6 +902,7 @@
    "locatie": "ADAC Ingolstadt",
    "naam": "Christoph 32",
    "nummer": "HUB-BY-52/1",
+   "post": "ADAC Ingolstadt, Levelingstraße 29",
    "reg": "D-HXCB"
   },
   "CHX33": {
@@ -797,6 +910,7 @@
    "locatie": "ADAC Senftenberg",
    "naam": "Christoph 33",
    "nummer": "HUB-BB-53/1",
+   "post": "ADAC Senftenberg, Am Weinberg 11",
    "reg": "D-HUTH"
   },
   "CHX34": {
@@ -804,6 +918,7 @@
    "locatie": "BMI Güstrow",
    "naam": "Christoph 34",
    "nummer": "HUB-MV-54/1",
+   "post": "BMI Güstrow, Friedrich-Trendelenburg-Allee 1",
    "reg": "D-HZSI"
   },
   "CHX35": {
@@ -811,6 +926,7 @@
    "locatie": "BMI Brandenbrug",
    "naam": "Christoph 35",
    "nummer": "HUB-BB-55/1",
+   "post": "BMI Brandenbrug, Triglafweg 14",
    "reg": "D-HZSJ"
   },
   "CHX36": {
@@ -818,6 +934,7 @@
    "locatie": "DRF Magdeburg",
    "naam": "Christoph 36",
    "nummer": "HUB-ST-56/1",
+   "post": "DRF Magdeburg, Birkenallee 34",
    "reg": "D-HRTB"
   },
   "CHX37": {
@@ -825,6 +942,7 @@
    "locatie": "DRF Nordhausen",
    "naam": "Christoph 37",
    "nummer": "HUB-TH-57/1",
+   "post": "DRF Nordhausen, Dr.-Robert-Koch-Straße 39",
    "reg": "D-HRTC"
   },
   "CHX38": {
@@ -832,6 +950,7 @@
    "locatie": "DRF Dresden",
    "naam": "Christoph 38",
    "nummer": "HUB-SN-58/1",
+   "post": "DRF Dresden, Zum Windkanal 1",
    "reg": "D-HRTG"
   },
   "CHX39": {
@@ -839,6 +958,7 @@
    "locatie": "ADAC Perleberg",
    "naam": "Christoph 39",
    "nummer": "HUB-BB-59/1",
+   "post": "ADAC Perleberg, Dobberziner Str. 113",
    "reg": "D-HLCK"
   },
   "CHX4": {
@@ -846,6 +966,7 @@
    "locatie": "Hannover",
    "naam": "Christoph 4",
    "nummer": "HUB-NI-24/1",
+   "post": "BMI Hannover, Carl-Neuberg-Straße 1",
    "reg": "D-HZSP"
   },
   "CHX40": {
@@ -853,6 +974,7 @@
    "locatie": "ADAC Augsburg",
    "naam": "Christoph 40",
    "nummer": "HUB-BY-60/1",
+   "post": "ADAC Augsburg, Stenglinstraße 2",
    "reg": "D-HXCA"
   },
   "CHX41": {
@@ -860,6 +982,7 @@
    "locatie": "DRF Leonberg",
    "naam": "Christoph 41",
    "nummer": "HUB-BW-61/1",
+   "post": "DRF Leonberg, Rutesheimer Str. 50",
    "reg": "D-HXFD"
   },
   "CHX42": {
@@ -867,6 +990,7 @@
    "locatie": "DRF Rendsburg",
    "naam": "Christoph 42",
    "nummer": "HUB-SH-62/1",
+   "post": "DRF Rendsburg, Schachtholm 1",
    "reg": "D-HXFL"
   },
   "CHX43": {
@@ -874,6 +998,7 @@
    "locatie": "DRF Karlsruhe",
    "naam": "Christoph 43",
    "nummer": "HUB-BW-63/1",
+   "post": "DRF Karlsruhe, Steinhäuserstraße 18",
    "reg": "D-HDSK"
   },
   "CHX44": {
@@ -881,6 +1006,7 @@
    "locatie": "DRF Göttingen",
    "naam": "Christoph 44",
    "nummer": "HUB-NI-64/1",
+   "post": "DRF Göttingen, Robert-Koch-Straße 40",
    "reg": "D-HRTJ"
   },
   "CHX45": {
@@ -888,6 +1014,7 @@
    "locatie": "DRF Friedrichshafen",
    "naam": "Christoph 45",
    "nummer": "HUB-BW-65/1",
+   "post": "DRF Friedrichshafen, Röntgenstraße 2",
    "reg": "D-HXFQ"
   },
   "CHX46": {
@@ -895,6 +1022,7 @@
    "locatie": "ADAC Zwickau",
    "naam": "Christoph 46",
    "nummer": "HUB-SN-66/1",
+   "post": "ADAC Zwickau, Karl-Keil-Straße 35",
    "reg": "D-HXCC"
   },
   "CHX47": {
@@ -902,6 +1030,7 @@
    "locatie": "DRF Greifswald",
    "naam": "Christoph 47",
    "nummer": "HUB-MV-67/1",
+   "post": "DRF Greifswald, Fleischmannstraße 1",
    "reg": "D-HXFF"
   },
   "CHX48": {
@@ -909,6 +1038,7 @@
    "locatie": "ADAC Neustrelitz",
    "naam": "Christoph 48",
    "nummer": "HUB-MV-68/1",
+   "post": "ADAC Neustrelitz, Penzliner Str. 74",
    "reg": "D-HDEC"
   },
   "CHX49": {
@@ -916,6 +1046,7 @@
    "locatie": "DRF Bad Saarow",
    "naam": "Christoph 49",
    "nummer": "HUB-BB-69/1",
+   "post": "DRF Bad Saarow, Robert-Koch-Straße 1",
    "reg": "D-HRTE"
   },
   "CHX5": {
@@ -923,6 +1054,7 @@
    "locatie": "Ludwigshafen am Rhein",
    "naam": "Christoph 5",
    "nummer": "HUB-RP-25/1",
+   "post": "ADAC Ludwigshafen am Rhein, Ludwig-Guttmann-Straße 13",
    "reg": "D-HDMA"
   },
   "CHX50": {
@@ -930,6 +1062,7 @@
    "locatie": "ADAC Hamburg",
    "naam": "Christoph 50",
    "nummer": "HUB-HH-70/1",
+   "post": "ADAC Hamburg, Bergedorfer Str. 10",
    "reg": "D-HYAO"
   },
   "CHX51": {
@@ -937,6 +1070,7 @@
    "locatie": "DRF Stuttgart",
    "naam": "Christoph 51",
    "nummer": "HUB-BW-71/1",
+   "post": "DRF Stuttgart, Vördere 4",
    "reg": "D-HDSW"
   },
   "CHX53": {
@@ -944,6 +1078,7 @@
    "locatie": "DRF Mannheim",
    "naam": "Christoph 53",
    "nummer": "HUB-BW-73/1",
+   "post": "DRF Mannheim, Seckenheimer Landstraße 174a",
    "reg": "D-HDST"
   },
   "CHX54": {
@@ -951,6 +1086,7 @@
    "locatie": "DRF Freiburg",
    "naam": "Christoph 54",
    "nummer": "HUB-BW-74/1",
+   "post": "DRF Freiburg, Am Flughafen 7",
    "reg": "D-HXFH"
   },
   "CHX55": {
@@ -958,6 +1094,7 @@
    "locatie": "DRF Bremen",
    "naam": "Christoph 55",
    "nummer": "HUB-HB-75/1",
+   "post": "DRF Bremen, Flughafendamm 47",
    "reg": "D-HDSQ"
   },
   "CHX6": {
@@ -965,6 +1102,7 @@
    "locatie": "ADAC Bremen",
    "naam": "Christoph 6",
    "nummer": "HUB-HB-26/1",
+   "post": "ADAC Bremen, Senator-Weßling-Straße 1",
    "reg": "D-HJMD"
   },
   "CHX60": {
@@ -972,6 +1110,7 @@
    "locatie": "DRF Suhl",
    "naam": "Christoph 60",
    "nummer": "HUB-TH-76/1",
+   "post": "DRF Suhl, Albert-Schweitzer-Straße 2",
    "reg": "D-HRTH"
   },
   "CHX61": {
@@ -979,6 +1118,7 @@
    "locatie": "ADAC Schkeuditz",
    "naam": "Christoph 61",
    "nummer": "HUB-SN-77/1",
+   "post": "ADAC Schkeuditz, Kötschlitzer Str. 7",
    "reg": "D-HOEM"
   },
   "CHX62": {
@@ -986,6 +1126,7 @@
    "locatie": "DRF Bautzen",
    "naam": "Christoph 62",
    "nummer": "HUB-SN-78/1",
+   "post": "DRF Bautzen, Bautzen Airbase, Weißenberger Str. 1",
    "reg": "D-HXFK"
   },
   "CHX63": {
@@ -993,6 +1134,7 @@
    "locatie": "ADAC Schkeuditz",
    "naam": "Christoph 63",
    "nummer": "HUB-SN-79/1",
+   "post": "ADAC Schkeuditz, Kötschlitzer Str. 7",
    "reg": "D-HGWD"
   },
   "CHX64": {
@@ -1000,6 +1142,7 @@
    "locatie": "DRF Angermünde",
    "naam": "Christoph 64",
    "nummer": "HUB-BB-80/1",
+   "post": "DRF Angermünde, Südring 12",
    "reg": "D-HRTF"
   },
   "CHX65": {
@@ -1007,6 +1150,7 @@
    "locatie": "ADAC Dinkelsbühl-Sinbronn",
    "naam": "Christoph 65",
    "nummer": "HUB-BY-81/1",
+   "post": "ADAC Dinkelsbühl-Sinbronn, Sinbronn 50",
    "reg": "D-HLDM"
   },
   "CHX66": {
@@ -1014,6 +1158,7 @@
    "locatie": "ADAC Imsweiler",
    "naam": "Christoph 66",
    "nummer": "HUB-RP-82/1",
+   "post": "ADAC Imsweiler, Im Molkenborn 1",
    "reg": "D-HYAQ"
   },
   "CHX67": {
@@ -1021,6 +1166,7 @@
    "locatie": "ADAC Hohenlockstedt",
    "naam": "Christoph 67",
    "nummer": "HUB-SH-83/1",
+   "post": "ADAC Hohenlockstedt, Heeresfliegerstraße 16",
    "reg": "D-HYAG"
   },
   "CHX7": {
@@ -1028,6 +1174,7 @@
    "locatie": "BMI Kassel",
    "naam": "Christoph 7",
    "nummer": "HUB-HE-27/1",
+   "post": "BMI Kassel, Hansteinstraße 29",
    "reg": "D-HZSC"
   },
   "CHX70": {
@@ -1035,6 +1182,7 @@
    "locatie": "ADAC Jena",
    "naam": "Christoph 70",
    "nummer": "HUB-TH-84/1",
+   "post": "ADAC Jena, Flugpl. 1",
    "reg": "D-HSWG"
   },
   "CHX71": {
@@ -1042,6 +1190,7 @@
    "locatie": "ADAC Senftenberg",
    "naam": "Christoph 71",
    "nummer": "HUB-BB-85/1",
+   "post": "ADAC Senftenberg, Am Weinberg 11",
    "reg": "D-HYAR"
   },
   "CHX74": {
@@ -1049,6 +1198,7 @@
    "locatie": "ADAC Murnau",
    "naam": "Christoph 74",
    "nummer": "HUB-BY-86/1",
+   "post": "ADAC Murnau, Professor-Küntscher-Straße 8",
    "reg": "D-HYAE"
   },
   "CHX75": {
@@ -1056,6 +1206,7 @@
    "locatie": "ADAC Köln",
    "naam": "Christoph 75",
    "nummer": "HUB-NW-87/1",
+   "post": "ADAC Köln, Heinrich-Steinmann-Straße 12",
    "reg": "D-HDOM"
   },
   "CHX76": {
@@ -1063,6 +1214,7 @@
    "locatie": "ADAC Greven",
    "naam": "Christoph 76",
    "nummer": "HUB-NW-88/1",
+   "post": "ADAC Greven, Otto-Lilienthal-Str. 30",
    "reg": "D-HYAS"
   },
   "CHX77": {
@@ -1070,6 +1222,7 @@
    "locatie": "ADAC Mainz",
    "naam": "Christoph 77",
    "nummer": "HUB-RP-1/1",
+   "post": "ADAC Mainz, Langenbeckstraße 1-3",
    "reg": "D-HYAJ"
   },
   "CHX8": {
@@ -1077,6 +1230,7 @@
    "locatie": "ADAC Lünen",
    "naam": "Christoph 8",
    "nummer": "HUB-NW-28/1",
+   "post": "ADAC Lünen, Altstadtstraße 23",
    "reg": "D-HSAN"
   },
   "CHX80": {
@@ -1084,6 +1238,7 @@
    "locatie": "DRF Weiden",
    "naam": "Christoph 80",
    "nummer": "HUB-BY-2/1",
+   "post": "DRF Weiden, Latsch 20",
    "reg": "D-HDSZ"
   },
   "CHX81": {
@@ -1091,6 +1246,7 @@
    "locatie": "DRF Bad Berka",
    "naam": "Christoph 81",
    "nummer": "HUB-TH-89/1",
+   "post": "DRF Bad Berka, Robert-Koch-Allee 9",
    "reg": "D-HDRF"
   },
   "CHX82": {
@@ -1098,6 +1254,7 @@
    "locatie": "DRF Berlin",
    "naam": "Christoph 82",
    "nummer": "HUB-BE-110/1",
+   "post": "DRF Berlin, Warener Str. 7",
    "reg": "D-HXFM"
   },
   "CHX83": {
@@ -1105,6 +1262,7 @@
    "locatie": "DRF Dortmund",
    "naam": "Christoph 83",
    "nummer": "HUB-NW-111/1",
+   "post": "DRF Dortmund, Flugpl. 11",
    "reg": "D-HXCG"
   },
   "CHX84": {
@@ -1112,6 +1270,7 @@
    "locatie": "DRF Halle (Saale)",
    "naam": "Christoph 84",
    "nummer": "HUB-ST-112/1",
+   "post": "DRF Halle (Saale), Flugplatz 10",
    "reg": "D-HDSU"
   },
   "CHX85": {
@@ -1119,6 +1278,7 @@
    "locatie": "DRF Halle (Saale)",
    "naam": "Christoph 85",
    "nummer": "HUB-ST-113/1",
+   "post": "DRF Halle (Saale), Flugplatz 10",
    "reg": "D-HXFI"
   },
   "CHX86": {
@@ -1126,6 +1286,7 @@
    "locatie": "DRF Hannover",
    "naam": "Christoph 86",
    "nummer": "HUB-NI-114/1",
+   "post": "DRF Hannover, Nordstraße 18",
    "reg": "D-HXFU"
   },
   "CHX87": {
@@ -1133,6 +1294,7 @@
    "locatie": "DRF München",
    "naam": "Christoph 87",
    "nummer": "HUB-BY-115/1",
+   "post": "DRF München, Elisabeth-Stoeber-Straße 71",
    "reg": "D-HXFJ"
   },
   "CHX88": {
@@ -1140,6 +1302,7 @@
    "locatie": "DRF Nürnberg",
    "naam": "Christoph 88",
    "nummer": "HUB-BY-116/1",
+   "post": "DRF Nürnberg, Flughafenstraße 100",
    "reg": "D-HXFS"
   },
   "CHX89": {
@@ -1147,6 +1310,7 @@
    "locatie": "DRF Regensburg",
    "naam": "Christoph 89",
    "nummer": "HUB-BY-117/1",
+   "post": "DRF Regensburg, Franz-Josef-Strauß-Allee 11",
    "reg": "D-HXFR"
   },
   "CHX9": {
@@ -1154,6 +1318,7 @@
    "locatie": "BMI Duisburg",
    "naam": "Christoph 9",
    "nummer": "HUB-NW-29/1",
+   "post": "BMI Duisburg, Luftrettungszentrum Christoph 9",
    "reg": "D-HZSA"
   },
   "CHX90": {
@@ -1161,6 +1326,7 @@
    "locatie": "Johanniter Gießen",
    "naam": "Christoph 90",
    "nummer": "HUB-HE-118/1",
+   "post": "Johanniter Gießen, Margaretenhütte 50",
    "reg": "D-HJLB"
   },
   "CHX91": {
@@ -1168,6 +1334,7 @@
    "locatie": "Johanniter Reichelsheim",
    "naam": "Christoph 91",
    "nummer": "HUB-HE-119/1",
+   "post": "Johanniter Reichelsheim, Am Flugplatz 1",
    "reg": "D-HFLG"
   },
   "CHX92": {
@@ -1175,6 +1342,7 @@
    "locatie": "Johanniter Rostock",
    "naam": "Christoph 92",
    "nummer": "HUB-MV-120/1",
+   "post": "Johanniter Rostock, Südring 81",
    "reg": "D-HJLC"
   },
   "CHX94": {
@@ -1182,6 +1350,7 @@
    "locatie": "Johanniter Nürburgring",
    "naam": "Christoph 94",
    "nummer": "HUB-RP-121/1",
+   "post": "Johanniter Nürburgring, Nürburgring Grand-Prix Strecke 1",
    "reg": "D-HFOG"
   },
   "CHXE5": {
@@ -1189,6 +1358,7 @@
    "locatie": "DRF Niebüll",
    "naam": "Christoph Europa 5",
    "nummer": "HUB-SH-72/1",
+   "post": "DRF Niebüll, Gather Landstraße 75",
    "reg": "D-HXFO"
   },
   "EDL1": {
@@ -1196,6 +1366,7 @@
    "locatie": "Roth",
    "naam": "EDL1",
    "nummer": "HUB-BY-18/1",
+   "post": "Polizeihubschrauber Bayern (Roth), Fliegerhorst 1",
    "reg": "D-HBPA"
   },
   "EDL2": {
@@ -1203,6 +1374,7 @@
    "locatie": "München",
    "naam": "EDL2",
    "nummer": "HUB-BY-17/1",
+   "post": "Polizeihubschrauber Bayern (München), Wartungsallee 13",
    "reg": "D-HBPB"
   },
   "EDL3": {
@@ -1210,6 +1382,7 @@
    "locatie": "München",
    "naam": "EDL3",
    "nummer": "HUB-BY-17/2",
+   "post": "Polizeihubschrauber Bayern (München), Wartungsallee 13",
    "reg": "D-HBPC"
   },
   "EDL4": {
@@ -1217,6 +1390,7 @@
    "locatie": "Roth",
    "naam": "EDL4",
    "nummer": "HUB-BY-18/2",
+   "post": "Polizeihubschrauber Bayern (Roth), Fliegerhorst 1",
    "reg": "D-HPBD"
   },
   "EDL5": {
@@ -1224,6 +1398,7 @@
    "locatie": "Roth",
    "naam": "EDL5",
    "nummer": "HUB-BY-18/3",
+   "post": "Polizeihubschrauber Bayern (Roth), Fliegerhorst 1",
    "reg": "D-HPBE"
   },
   "EDL6": {
@@ -1231,6 +1406,7 @@
    "locatie": "München",
    "naam": "EDL6",
    "nummer": "HUB-BY-17/3",
+   "post": "Polizeihubschrauber Bayern (München), Wartungsallee 13",
    "reg": "D-HPBF"
   },
   "EDL7": {
@@ -1238,6 +1414,7 @@
    "locatie": "Roth",
    "naam": "EDL7",
    "nummer": "HUB-BY-18/4",
+   "post": "Polizeihubschrauber Bayern (Roth), Fliegerhorst 1",
    "reg": "D-HPBG"
   },
   "EDL8": {
@@ -1245,6 +1422,7 @@
    "locatie": "München",
    "naam": "EDL8",
    "nummer": "HUB-BY-17/4",
+   "post": "Polizeihubschrauber Bayern (München), Wartungsallee 13",
    "reg": "D-HBPH"
   },
   "HBT1": {
@@ -1252,6 +1430,7 @@
    "locatie": "Erfurt",
    "naam": "HBT1",
    "nummer": "HUB-TH-11/1",
+   "post": "Polizeihubschrauber Thüringen (Erfurt), Kastanienweg 39",
    "reg": "D-HTHC"
   },
   "HBT2": {
@@ -1259,6 +1438,7 @@
    "locatie": "Erfurt",
    "naam": "HBT2",
    "nummer": "HUB-TH-11/2",
+   "post": "Polizeihubschrauber Thüringen (Erfurt), Kastanienweg 39",
    "reg": "D-HTHD"
   },
   "HUMMEL1": {
@@ -1266,6 +1446,7 @@
    "locatie": "Düsseldorf",
    "naam": "Hummel1",
    "nummer": "HUB-NW-12/1",
+   "post": "Polizeihubschrauber Nordrhein-Westfalen (Düsseldorf), Frachtstraße 30",
    "reg": "D-HNWR"
   },
   "HUMMEL2": {
@@ -1273,6 +1454,7 @@
    "locatie": "Dortmund",
    "naam": "Hummel2",
    "nummer": "HUB-NW-13/1",
+   "post": "Polizeihubschrauber Nordrhein-Westfalen (Dortmund), Flugpl. 10",
    "reg": "D-HNWT"
   },
   "HUMMEL3": {
@@ -1280,6 +1462,7 @@
    "locatie": "Dortmund",
    "naam": "Hummel3",
    "nummer": "HUB-NW-13/2",
+   "post": "Polizeihubschrauber Nordrhein-Westfalen (Dortmund), Flugpl. 10",
    "reg": "D-HNWS"
   },
   "HUMMEL4": {
@@ -1287,6 +1470,7 @@
    "locatie": "Düsseldorf",
    "naam": "Hummel4",
    "nummer": "HUB-NW-12/2",
+   "post": "Polizeihubschrauber Nordrhein-Westfalen (Düsseldorf), Frachtstraße 30",
    "reg": "D-HNWU"
   },
   "HUMMEL5": {
@@ -1294,6 +1478,7 @@
    "locatie": "Düsseldorf",
    "naam": "Hummel5",
    "nummer": "HUB-NW-12/3",
+   "post": "Polizeihubschrauber Nordrhein-Westfalen (Düsseldorf), Frachtstraße 30",
    "reg": "D-HNWV"
   },
   "HUMMEL6": {
@@ -1301,6 +1486,7 @@
    "locatie": "Düsseldorf",
    "naam": "Hummel6",
    "nummer": "HUB-NW-12/4",
+   "post": "Polizeihubschrauber Nordrhein-Westfalen (Düsseldorf), Frachtstraße 30",
    "reg": "D-HNWW"
   },
   "IBIS1": {
@@ -1308,6 +1494,7 @@
    "locatie": "Egelsbach",
    "naam": "IBIS1",
    "nummer": "HUB-HE-16/1",
+   "post": "Polizeihubschrauber Hessen (Egelsbach), Gräfin-von-Stauffenberg-Weg 20",
    "reg": "D-HHEA"
   },
   "IBIS2": {
@@ -1315,6 +1502,7 @@
    "locatie": "Egelsbach",
    "naam": "IBIS2",
    "nummer": "HUB-HE-16/2",
+   "post": "Polizeihubschrauber Hessen (Egelsbach), Gräfin-von-Stauffenberg-Weg 20",
    "reg": "D-HHEB"
   },
   "IBIS3": {
@@ -1322,6 +1510,7 @@
    "locatie": "Egelsbach",
    "naam": "IBIS3",
    "nummer": "HUB-HE-16/3",
+   "post": "Polizeihubschrauber Hessen (Egelsbach), Gräfin-von-Stauffenberg-Weg 20",
    "reg": "D-HHEC"
   },
   "LIB1": {
@@ -1329,6 +1518,7 @@
    "locatie": "Hamburg",
    "naam": "LIB1",
    "nummer": "HUB-HH-4/1",
+   "post": "Polizeihubschrauber Hamburg (Hamburg), Flughafenstr. 1-3",
    "reg": "D-HONE"
   },
   "LIB2": {
@@ -1336,6 +1526,7 @@
    "locatie": "Hamburg",
    "naam": "LIB2",
    "nummer": "HUB-HH-4/2",
+   "post": "Polizeihubschrauber Hamburg (Hamburg), Flughafenstr. 1-3",
    "reg": "D-HTWO"
   },
   "NEFCHX50": {
@@ -1343,6 +1534,7 @@
    "locatie": "ADAC Hamburg",
    "naam": "NEF CHX 50",
    "nummer": "HUB-HH-70/2",
+   "post": "ADAC Hamburg, Bergedorfer Str. 10",
    "reg": ""
   },
   "NHC01": {
@@ -1350,6 +1542,7 @@
    "locatie": "Sankt Peter-Ording",
    "naam": "NHC01",
    "nummer": "HUB-SH-108/1",
+   "post": "Northern Helicopter (Sankt Peter-Ording), Feldhausweg 14",
    "reg": "D-HNHF"
   },
   "NHC02": {
@@ -1357,6 +1550,7 @@
    "locatie": "Güttin (auf Rügen)",
    "naam": "NHC02",
    "nummer": "HUB-MV-107/1",
+   "post": "Northern Helicopter (Güttin), Güttin 66",
    "reg": "D-HNHI"
   },
   "NHC03": {
@@ -1364,6 +1558,7 @@
    "locatie": "Norden",
    "naam": "NHC03",
    "nummer": "HUB-NI-106/1",
+   "post": "Northern Helicopter (Norden), Westerlooger Strohweg 5",
    "reg": "D-HNHD"
   },
   "NHC06": {
@@ -1371,6 +1566,7 @@
    "locatie": "Norden",
    "naam": "NHC06",
    "nummer": "HUB-NI-106/2",
+   "post": "Northern Helicopter (Norden), Westerlooger Strohweg 5",
    "reg": "D-HDSJ"
   },
   "NHC44": {
@@ -1378,6 +1574,7 @@
    "locatie": "Norden",
    "naam": "NHC44",
    "nummer": "HUB-NI-106/3",
+   "post": "Northern Helicopter (Norden), Westerlooger Strohweg 5",
    "reg": "D-HOAG"
   },
   "NHC47": {
@@ -1385,6 +1582,7 @@
    "locatie": "Sande",
    "naam": "NHC47",
    "nummer": "HUB-NI-109/1",
+   "post": "Northern Helicopter (Sande), Flugplatz 2",
    "reg": "D-HOAF"
   },
   "NHC69": {
@@ -1392,6 +1590,7 @@
    "locatie": "Norden",
    "naam": "NHC69",
    "nummer": "HUB-NI-106/4",
+   "post": "Northern Helicopter (Norden), Westerlooger Strohweg 5",
    "reg": "D-HAOE"
   },
   "PBB16": {
@@ -1399,6 +1598,7 @@
    "locatie": "Brandenburg",
    "naam": "PBB16",
    "nummer": "HUB-BB-3/1",
+   "post": "Polizeihubschrauber Brandenburg (Brandenburg), Bundespolizeiallee 1",
    "reg": "D-HBBY"
   },
   "PBB17": {
@@ -1406,6 +1606,7 @@
    "locatie": "Brandenburg",
    "naam": "PBB17",
    "nummer": "HUB-BB-3/2",
+   "post": "Polizeihubschrauber Brandenburg (Brandenburg), Bundespolizeiallee 1",
    "reg": "D-HBBZ"
   },
   "PBW11": {
@@ -1413,6 +1614,7 @@
    "locatie": "Stuttgart",
    "naam": "PBW11",
    "nummer": "HUB-BW-14/1",
+   "post": "Polizeihubschrauber Baden-Württemberg (Stuttgart), Flughafen Stuttgart 316",
    "reg": "D-HBWU"
   },
   "PBW12": {
@@ -1420,6 +1622,7 @@
    "locatie": "Stuttgart",
    "naam": "PBW12",
    "nummer": "HUB-BW-14/2",
+   "post": "Polizeihubschrauber Baden-Württemberg (Stuttgart), Flughafen Stuttgart 316",
    "reg": "D-HBWV"
   },
   "PBW13": {
@@ -1427,6 +1630,7 @@
    "locatie": "Rheinmünster",
    "naam": "PBW13",
    "nummer": "HUB-BW-15/1",
+   "post": "Polizeihubschrauber Baden-Württemberg ( Rheinmünster), Halifax Avenue B 420B",
    "reg": "D-HBWW"
   },
   "PBW14": {
@@ -1434,6 +1638,7 @@
    "locatie": "Rheinmünster",
    "naam": "PBW14",
    "nummer": "HUB-BW-15/2",
+   "post": "Polizeihubschrauber Baden-Württemberg ( Rheinmünster), Halifax Avenue B 420B",
    "reg": "D-HBWX"
   },
   "PBW15": {
@@ -1441,6 +1646,7 @@
    "locatie": "Stuttgart",
    "naam": "PBW15",
    "nummer": "HUB-BW-14/4",
+   "post": "Polizeihubschrauber Baden-Württemberg (Stuttgart), Flughafen Stuttgart 316",
    "reg": "D-HBWY"
   },
   "PBW16": {
@@ -1448,6 +1654,7 @@
    "locatie": "Stuttgart",
    "naam": "PBW16",
    "nummer": "HUB-BW-14/3",
+   "post": "Polizeihubschrauber Baden-Württemberg (Stuttgart), Flughafen Stuttgart 316",
    "reg": "D-HBWZ"
   },
   "PHS1": {
@@ -1455,6 +1662,7 @@
    "locatie": "Dresden",
    "naam": "PHS1",
    "nummer": "HUB-SN-9/1",
+   "post": "Polizeihubschrauber Sachsen (Dresden), Zur Wetterwarte 62",
    "reg": "D-HSNE"
   },
   "PHS2": {
@@ -1462,6 +1670,7 @@
    "locatie": "Dresden",
    "naam": "PHS2",
    "nummer": "HUB-SN-9/2",
+   "post": "Polizeihubschrauber Sachsen (Dresden), Zur Wetterwarte 62",
    "reg": "D-HSND"
   },
   "PHS3": {
@@ -1469,6 +1678,7 @@
    "locatie": "Dresden",
    "naam": "PHS3",
    "nummer": "HUB-SN-9/3",
+   "post": "Polizeihubschrauber Sachsen (Dresden), Zur Wetterwarte 62",
    "reg": "D-HSNC"
   },
   "PHS4": {
@@ -1476,6 +1686,7 @@
    "locatie": "Dresden",
    "naam": "PHS4",
    "nummer": "HUB-SN-9/4",
+   "post": "Polizeihubschrauber Sachsen (Dresden), Zur Wetterwarte 62",
    "reg": "D-HSNF"
   },
   "PIK91": {
@@ -1483,6 +1694,7 @@
    "locatie": "Magdeburg",
    "naam": "PIK91",
    "nummer": "HUB-ST-10/1",
+   "post": "Polizeihubschrauber Sachsen-Anhalt (Magdeburg), Ottersleber Ch 87",
    "reg": "D-HSAA"
   },
   "PIK92": {
@@ -1490,6 +1702,7 @@
    "locatie": "Magdeburg",
    "naam": "PIK92",
    "nummer": "HUB-ST-10/2",
+   "post": "Polizeihubschrauber Sachsen-Anhalt (Magdeburg), Ottersleber Ch 87",
    "reg": "D-HSAB"
   },
   "PMV1": {
@@ -1497,6 +1710,7 @@
    "locatie": "Laage",
    "naam": "PMV1",
    "nummer": "HUB-MV-5/1",
+   "post": "Polizeihubschrauber Mecklenburg-Vorpommeren (Laage), Flughafenstraße 1",
    "reg": "D-HMVA"
   },
   "PMV2": {
@@ -1504,6 +1718,7 @@
    "locatie": "Laage",
    "naam": "PMV2",
    "nummer": "HUB-MV-5/2",
+   "post": "Polizeihubschrauber Mecklenburg-Vorpommeren (Laage), Flughafenstraße 1",
    "reg": "D-HMVP"
   },
   "PPH91": {
@@ -1511,6 +1726,7 @@
    "locatie": "Hannover",
    "naam": "PPH91",
    "nummer": "HUB-NI-6/1",
+   "post": "Polizeihubschrauber Niedersachsen (Hannover), Flughafenstraße 4",
    "reg": "D-HPNA"
   },
   "PPH97": {
@@ -1518,6 +1734,7 @@
    "locatie": "Hannover",
    "naam": "PPH97",
    "nummer": "HUB-NI-6/3",
+   "post": "Polizeihubschrauber Niedersachsen (Hannover), Flughafenstraße 4",
    "reg": "D-HPNE"
   },
   "PPH98": {
@@ -1525,6 +1742,7 @@
    "locatie": "Hannover",
    "naam": "PPH98",
    "nummer": "HUB-NI-6/2",
+   "post": "Polizeihubschrauber Niedersachsen (Hannover), Flughafenstraße 4",
    "reg": "D-HPNF"
   },
   "PPH99": {
@@ -1532,6 +1750,7 @@
    "locatie": "Rastade",
    "naam": "PPH99",
    "nummer": "HUB-NI-7/1",
+   "post": "Polizeihubschrauber Niedersachsen (Rastade), Klinkerstraße 50",
    "reg": "D-HBPG"
   },
   "SRP3": {
@@ -1539,6 +1758,7 @@
    "locatie": "Koblenz-Winningen",
    "naam": "SRP3",
    "nummer": "HUB-RP-8/1",
+   "post": "Polizeihubschrauber Reinland-Pfalz (Koblenz), Flugplatz 1",
    "reg": "D-HRPC"
   },
   "SRP4": {
@@ -1546,6 +1766,7 @@
    "locatie": "Koblenz-Winningen",
    "naam": "SRP4",
    "nummer": "HUB-RP-8/2",
+   "post": "Polizeihubschrauber Reinland-Pfalz (Koblenz), Flugplatz 1",
    "reg": "D-HRPD"
   }
  },
@@ -1555,6 +1776,7 @@
    "locatie": "Niederstetten",
    "naam": "Variierend",
    "nummer": "HUB-BW-127/1",
+   "post": "SAR Niederstetten, Wildentierbacher Str. 100",
    "roepnamen": []
   },
   "77+02": {
@@ -1562,6 +1784,7 @@
    "locatie": "Nörvenich",
    "naam": "Variierend",
    "nummer": "HUB-NW-126/1",
+   "post": "SAR Nörvenich, Oswald-Boelcke-Allee 1",
    "roepnamen": []
   },
   "77+03": {
@@ -1569,6 +1792,7 @@
    "locatie": "Nörvenich",
    "naam": "Variierend",
    "nummer": "HUB-NW-126/2",
+   "post": "SAR Nörvenich, Oswald-Boelcke-Allee 1",
    "roepnamen": []
   },
   "77+04": {
@@ -1576,6 +1800,7 @@
    "locatie": "Holzdorf",
    "naam": "Variierend",
    "nummer": "HUB-BB-125/1",
+   "post": "SAR Holzdorf, Fliegerhorstallee 1",
    "roepnamen": []
   },
   "77+05": {
@@ -1583,6 +1808,7 @@
    "locatie": "Nörvenich",
    "naam": "Variierend",
    "nummer": "HUB-NW-126/3",
+   "post": "SAR Nörvenich, Oswald-Boelcke-Allee 1",
    "roepnamen": []
   },
   "77+06": {
@@ -1590,6 +1816,7 @@
    "locatie": "Niederstetten",
    "naam": "Variierend",
    "nummer": "HUB-BW-127/2",
+   "post": "SAR Niederstetten, Wildentierbacher Str. 100",
    "roepnamen": []
   },
   "77+07": {
@@ -1597,6 +1824,7 @@
    "locatie": "Holzdorf",
    "naam": "Variierend",
    "nummer": "HUB-BB-125/2",
+   "post": "SAR Holzdorf, Fliegerhorstallee 1",
    "roepnamen": []
   },
   "77+08": {
@@ -1604,6 +1832,7 @@
    "locatie": "Holzdorf",
    "naam": "Variierend",
    "nummer": "HUB-BB-125/3",
+   "post": "SAR Holzdorf, Fliegerhorstallee 1",
    "roepnamen": []
   },
   "77+09": {
@@ -1611,6 +1840,7 @@
    "locatie": "Nörvenich",
    "naam": "Variierend",
    "nummer": "HUB-NW-126/4",
+   "post": "SAR Nörvenich, Oswald-Boelcke-Allee 1",
    "roepnamen": []
   },
   "79+51": {
@@ -1618,6 +1848,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/1",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+52": {
@@ -1625,6 +1856,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/2",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+53": {
@@ -1632,6 +1864,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/3",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+54": {
@@ -1639,6 +1872,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/4",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+55": {
@@ -1646,6 +1880,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/5",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+56": {
@@ -1653,6 +1888,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/6",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+57": {
@@ -1660,6 +1896,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/7",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+58": {
@@ -1667,6 +1904,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/8",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+59": {
@@ -1674,6 +1912,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/9",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+60": {
@@ -1681,6 +1920,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/10",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+61": {
@@ -1688,6 +1928,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/11",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+62": {
@@ -1695,6 +1936,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/12",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+63": {
@@ -1702,6 +1944,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/13",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+64": {
@@ -1709,6 +1952,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/14",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+65": {
@@ -1716,6 +1960,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/15",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+66": {
@@ -1723,6 +1968,7 @@
    "locatie": "Nordholz",
    "naam": "Variierend",
    "nummer": "HUB-NI-102/16",
+   "post": "Marinefliegerstützpunkt Nordholz, Walter-Carstens-Straße 1",
    "roepnamen": []
   },
   "79+67": {
@@ -1730,6 +1976,7 @@
    "locatie": "Helgoland",
    "naam": "Variierend",
    "nummer": "HUB-SH-103/1",
+   "post": "Marinefliegerstützpunkt Helgoland, Düne 13",
    "roepnamen": []
   },
   "79+68": {
@@ -1737,6 +1984,7 @@
    "locatie": "Warnemünde",
    "naam": "Variierend",
    "nummer": "HUB-MV-104/1",
+   "post": "Marinefliegerstützpunkt Warnemünde, Hohe Düne 30",
    "roepnamen": []
   },
   "D-HAOE": {
@@ -1744,6 +1992,7 @@
    "locatie": "Norden",
    "naam": "NHC69",
    "nummer": "HUB-NI-106/4",
+   "post": "Northern Helicopter (Norden), Westerlooger Strohweg 5",
    "roepnamen": [
     "NHC69"
    ]
@@ -1753,6 +2002,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO311",
    "nummer": "HUB-NW-96/21",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO311"
    ]
@@ -1762,6 +2012,7 @@
    "locatie": "Brandenburg",
    "naam": "PBB16",
    "nummer": "HUB-BB-3/1",
+   "post": "Polizeihubschrauber Brandenburg (Brandenburg), Bundespolizeiallee 1",
    "roepnamen": [
     "PBB16"
    ]
@@ -1771,6 +2022,7 @@
    "locatie": "Brandenburg",
    "naam": "PBB17",
    "nummer": "HUB-BB-3/2",
+   "post": "Polizeihubschrauber Brandenburg (Brandenburg), Bundespolizeiallee 1",
    "roepnamen": [
     "PBB17"
    ]
@@ -1780,6 +2032,7 @@
    "locatie": "Roth",
    "naam": "EDL1",
    "nummer": "HUB-BY-18/1",
+   "post": "Polizeihubschrauber Bayern (Roth), Fliegerhorst 1",
    "roepnamen": [
     "EDL1"
    ]
@@ -1789,6 +2042,7 @@
    "locatie": "München",
    "naam": "EDL2",
    "nummer": "HUB-BY-17/1",
+   "post": "Polizeihubschrauber Bayern (München), Wartungsallee 13",
    "roepnamen": [
     "EDL2"
    ]
@@ -1798,6 +2052,7 @@
    "locatie": "München",
    "naam": "EDL3",
    "nummer": "HUB-BY-17/2",
+   "post": "Polizeihubschrauber Bayern (München), Wartungsallee 13",
    "roepnamen": [
     "EDL3"
    ]
@@ -1807,6 +2062,7 @@
    "locatie": "Rastade",
    "naam": "PPH99",
    "nummer": "HUB-NI-7/1",
+   "post": "Polizeihubschrauber Niedersachsen (Rastade), Klinkerstraße 50",
    "roepnamen": [
     "PPH99"
    ]
@@ -1816,6 +2072,7 @@
    "locatie": "München",
    "naam": "EDL8",
    "nummer": "HUB-BY-17/4",
+   "post": "Polizeihubschrauber Bayern (München), Wartungsallee 13",
    "roepnamen": [
     "EDL8"
    ]
@@ -1825,6 +2082,7 @@
    "locatie": "Stuttgart",
    "naam": "PBW11",
    "nummer": "HUB-BW-14/1",
+   "post": "Polizeihubschrauber Baden-Württemberg (Stuttgart), Flughafen Stuttgart 316",
    "roepnamen": [
     "PBW11"
    ]
@@ -1834,6 +2092,7 @@
    "locatie": "Stuttgart",
    "naam": "PBW12",
    "nummer": "HUB-BW-14/2",
+   "post": "Polizeihubschrauber Baden-Württemberg (Stuttgart), Flughafen Stuttgart 316",
    "roepnamen": [
     "PBW12"
    ]
@@ -1843,6 +2102,7 @@
    "locatie": "Rheinmünster",
    "naam": "PBW13",
    "nummer": "HUB-BW-15/1",
+   "post": "Polizeihubschrauber Baden-Württemberg ( Rheinmünster), Halifax Avenue B 420B",
    "roepnamen": [
     "PBW13"
    ]
@@ -1852,6 +2112,7 @@
    "locatie": "Rheinmünster",
    "naam": "PBW14",
    "nummer": "HUB-BW-15/2",
+   "post": "Polizeihubschrauber Baden-Württemberg ( Rheinmünster), Halifax Avenue B 420B",
    "roepnamen": [
     "PBW14"
    ]
@@ -1861,6 +2122,7 @@
    "locatie": "Stuttgart",
    "naam": "PBW15",
    "nummer": "HUB-BW-14/4",
+   "post": "Polizeihubschrauber Baden-Württemberg (Stuttgart), Flughafen Stuttgart 316",
    "roepnamen": [
     "PBW15"
    ]
@@ -1870,6 +2132,7 @@
    "locatie": "Stuttgart",
    "naam": "PBW16",
    "nummer": "HUB-BW-14/3",
+   "post": "Polizeihubschrauber Baden-Württemberg (Stuttgart), Flughafen Stuttgart 316",
    "roepnamen": [
     "PBW16"
    ]
@@ -1879,6 +2142,7 @@
    "locatie": "ADAC Neustrelitz",
    "naam": "Christoph 48",
    "nummer": "HUB-MV-68/1",
+   "post": "ADAC Neustrelitz, Penzliner Str. 74",
    "roepnamen": [
     "CHX48"
    ]
@@ -1888,6 +2152,7 @@
    "locatie": "Ludwigshafen am Rhein",
    "naam": "Christoph 5",
    "nummer": "HUB-RP-25/1",
+   "post": "ADAC Ludwigshafen am Rhein, Ludwig-Guttmann-Straße 13",
    "roepnamen": [
     "CHX05",
     "CHX5"
@@ -1898,6 +2163,7 @@
    "locatie": "ADAC Köln",
    "naam": "Christoph 75",
    "nummer": "HUB-NW-87/1",
+   "post": "ADAC Köln, Heinrich-Steinmann-Straße 12",
    "roepnamen": [
     "CHX75"
    ]
@@ -1907,6 +2173,7 @@
    "locatie": "DRF Bad Berka",
    "naam": "Christoph 81",
    "nummer": "HUB-TH-89/1",
+   "post": "DRF Bad Berka, Robert-Koch-Allee 9",
    "roepnamen": [
     "CHX81"
    ]
@@ -1916,6 +2183,7 @@
    "locatie": "Norden",
    "naam": "NHC06",
    "nummer": "HUB-NI-106/2",
+   "post": "Northern Helicopter (Norden), Westerlooger Strohweg 5",
    "roepnamen": [
     "NHC06"
    ]
@@ -1925,6 +2193,7 @@
    "locatie": "DRF Karlsruhe",
    "naam": "Christoph 43",
    "nummer": "HUB-BW-63/1",
+   "post": "DRF Karlsruhe, Steinhäuserstraße 18",
    "roepnamen": [
     "CHX43"
    ]
@@ -1934,6 +2203,7 @@
    "locatie": "DRF Bremen",
    "naam": "Christoph 55",
    "nummer": "HUB-HB-75/1",
+   "post": "DRF Bremen, Flughafendamm 47",
    "roepnamen": [
     "CHX55"
    ]
@@ -1943,6 +2213,7 @@
    "locatie": "DRF Mannheim",
    "naam": "Christoph 53",
    "nummer": "HUB-BW-73/1",
+   "post": "DRF Mannheim, Seckenheimer Landstraße 174a",
    "roepnamen": [
     "CHX53"
    ]
@@ -1952,6 +2223,7 @@
    "locatie": "DRF Halle (Saale)",
    "naam": "Christoph 84",
    "nummer": "HUB-ST-112/1",
+   "post": "DRF Halle (Saale), Flugplatz 10",
    "roepnamen": [
     "CHX84"
    ]
@@ -1961,6 +2233,7 @@
    "locatie": "DRF Stuttgart",
    "naam": "Christoph 51",
    "nummer": "HUB-BW-71/1",
+   "post": "DRF Stuttgart, Vördere 4",
    "roepnamen": [
     "CHX51"
    ]
@@ -1970,6 +2243,7 @@
    "locatie": "DRF Weiden",
    "naam": "Christoph 80",
    "nummer": "HUB-BY-2/1",
+   "post": "DRF Weiden, Latsch 20",
    "roepnamen": [
     "CHX80"
    ]
@@ -1979,6 +2253,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO515",
    "nummer": "HUB-BB-92/7",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "roepnamen": [
     "BPO515"
    ]
@@ -1988,6 +2263,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO315",
    "nummer": "HUB-NW-96/24",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO315"
    ]
@@ -1997,6 +2273,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO103",
    "nummer": "HUB-NW-96/1",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO103"
    ]
@@ -2006,6 +2283,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO302",
    "nummer": "HUB-NW-96/17",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO302"
    ]
@@ -2015,6 +2293,7 @@
    "locatie": "BPO Fuldatal",
    "naam": "BPO416",
    "nummer": "HUB-HE-93/5",
+   "post": "BPO Fuldatal, Niedervellmarsche Str. 50",
    "roepnamen": [
     "BPO416"
    ]
@@ -2024,6 +2303,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO111",
    "nummer": "HUB-NW-96/5",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO111"
    ]
@@ -2033,6 +2313,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO116",
    "nummer": "HUB-NW-96/9",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO116"
    ]
@@ -2042,6 +2323,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO215",
    "nummer": "HUB-BY-94/4",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "roepnamen": [
     "BPO215"
    ]
@@ -2051,6 +2333,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO316",
    "nummer": "HUB-NW-96/25",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO316"
    ]
@@ -2060,6 +2343,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO843",
    "nummer": "HUB-SH-91/8",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "roepnamen": [
     "BPO843"
    ]
@@ -2069,6 +2353,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO869",
    "nummer": "HUB-SH-91/12",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "roepnamen": [
     "BPO869"
    ]
@@ -2078,6 +2363,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO866",
    "nummer": "HUB-SH-91/10",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "roepnamen": [
     "BPO866"
    ]
@@ -2087,6 +2373,7 @@
    "locatie": "BPO Gifhorn",
    "naam": "BPO611",
    "nummer": "HUB-NI-95/2",
+   "post": "BPO Gifhorn, Wilscher Weg 59",
    "roepnamen": [
     "BPO611"
    ]
@@ -2096,6 +2383,7 @@
    "locatie": "BPO Gifhorn",
    "naam": "BPO603",
    "nummer": "HUB-NI-95/1",
+   "post": "BPO Gifhorn, Wilscher Weg 59",
    "roepnamen": [
     "BPO603"
    ]
@@ -2105,6 +2393,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO510",
    "nummer": "HUB-BB-92/4",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "roepnamen": [
     "BPO510"
    ]
@@ -2114,6 +2403,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO121",
    "nummer": "HUB-NW-96/12",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO121"
    ]
@@ -2123,6 +2413,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO213",
    "nummer": "HUB-BY-94/3",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "roepnamen": [
     "BPO213"
    ]
@@ -2132,6 +2423,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO814",
    "nummer": "HUB-SH-91/5",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "roepnamen": [
     "BPO814"
    ]
@@ -2141,6 +2433,7 @@
    "locatie": "Johanniter Reichelsheim",
    "naam": "Christoph 91",
    "nummer": "HUB-HE-119/1",
+   "post": "Johanniter Reichelsheim, Am Flugplatz 1",
    "roepnamen": [
     "CHX91"
    ]
@@ -2150,6 +2443,7 @@
    "locatie": "Johanniter Nürburgring",
    "naam": "Christoph 94",
    "nummer": "HUB-RP-121/1",
+   "post": "Johanniter Nürburgring, Nürburgring Grand-Prix Strecke 1",
    "roepnamen": [
     "CHX94"
    ]
@@ -2159,6 +2453,7 @@
    "locatie": "ADAC Schkeuditz",
    "naam": "Christoph 63",
    "nummer": "HUB-SN-79/1",
+   "post": "ADAC Schkeuditz, Kötschlitzer Str. 7",
    "roepnamen": [
     "CHX63"
    ]
@@ -2168,6 +2463,7 @@
    "locatie": "ADAC Wittlich",
    "naam": "Christoph 10",
    "nummer": "HUB-RP-30/1",
+   "post": "ADAC Wittlich, Koblenzer Str. 91",
    "roepnamen": [
     "CHX10"
    ]
@@ -2177,6 +2473,7 @@
    "locatie": "Egelsbach",
    "naam": "IBIS1",
    "nummer": "HUB-HE-16/1",
+   "post": "Polizeihubschrauber Hessen (Egelsbach), Gräfin-von-Stauffenberg-Weg 20",
    "roepnamen": [
     "IBIS1"
    ]
@@ -2186,6 +2483,7 @@
    "locatie": "Egelsbach",
    "naam": "IBIS2",
    "nummer": "HUB-HE-16/2",
+   "post": "Polizeihubschrauber Hessen (Egelsbach), Gräfin-von-Stauffenberg-Weg 20",
    "roepnamen": [
     "IBIS2"
    ]
@@ -2195,6 +2493,7 @@
    "locatie": "Egelsbach",
    "naam": "IBIS3",
    "nummer": "HUB-HE-16/3",
+   "post": "Polizeihubschrauber Hessen (Egelsbach), Gräfin-von-Stauffenberg-Weg 20",
    "roepnamen": [
     "IBIS3"
    ]
@@ -2204,6 +2503,7 @@
    "locatie": "Johanniter Gießen",
    "naam": "Christoph 90",
    "nummer": "HUB-HE-118/1",
+   "post": "Johanniter Gießen, Margaretenhütte 50",
    "roepnamen": [
     "CHX90"
    ]
@@ -2213,6 +2513,7 @@
    "locatie": "Johanniter Rostock",
    "naam": "Christoph 92",
    "nummer": "HUB-MV-120/1",
+   "post": "Johanniter Rostock, Südring 81",
    "roepnamen": [
     "CHX92"
    ]
@@ -2222,6 +2523,7 @@
    "locatie": "ADAC Bremen",
    "naam": "Christoph 6",
    "nummer": "HUB-HB-26/1",
+   "post": "ADAC Bremen, Senator-Weßling-Straße 1",
    "roepnamen": [
     "CHX06",
     "CHX6"
@@ -2232,6 +2534,7 @@
    "locatie": "ADAC Koblenz",
    "naam": "Christoph 23",
    "nummer": "HUB-RP-43/1",
+   "post": "ADAC Koblenz, Rübenacher Str. 170",
    "roepnamen": [
     "CHX23"
    ]
@@ -2241,6 +2544,7 @@
    "locatie": "ADAC Bayreuth",
    "naam": "Christoph 20",
    "nummer": "HUB-BY-40/1",
+   "post": "ADAC Bayreuth, Flugplatzstraße 1",
    "roepnamen": [
     "CHX20"
    ]
@@ -2250,6 +2554,7 @@
    "locatie": "ADAC Perleberg",
    "naam": "Christoph 39",
    "nummer": "HUB-BB-59/1",
+   "post": "ADAC Perleberg, Dobberziner Str. 113",
    "roepnamen": [
     "CHX39"
    ]
@@ -2259,6 +2564,7 @@
    "locatie": "ADAC Dinkelsbühl-Sinbronn",
    "naam": "Christoph 65",
    "nummer": "HUB-BY-81/1",
+   "post": "ADAC Dinkelsbühl-Sinbronn, Sinbronn 50",
    "roepnamen": [
     "CHX65"
    ]
@@ -2268,6 +2574,7 @@
    "locatie": "ADAC Wolfenbüttel",
    "naam": "Christoph 30",
    "nummer": "HUB-NI-50/1",
+   "post": "ADAC Wolfenbüttel, Alter Weg 78",
    "roepnamen": [
     "CHX30"
    ]
@@ -2277,6 +2584,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO312",
    "nummer": "HUB-NW-96/22",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO312"
    ]
@@ -2286,6 +2594,7 @@
    "locatie": "ADAC Uelzen",
    "naam": "Christoph 19",
    "nummer": "HUB-NI-39/1",
+   "post": "ADAC Uelzen, Hagenskamp 34",
    "roepnamen": [
     "CHX19"
    ]
@@ -2295,6 +2604,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO513",
    "nummer": "HUB-BB-92/6",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "roepnamen": [
     "BPO513"
    ]
@@ -2304,6 +2614,7 @@
    "locatie": "BPO Fuldatal",
    "naam": "BPO408",
    "nummer": "HUB-HE-93/3",
+   "post": "BPO Fuldatal, Niedervellmarsche Str. 50",
    "roepnamen": [
     "BPO408"
    ]
@@ -2313,6 +2624,7 @@
    "locatie": "BPO Fuldatal",
    "naam": "BPO405",
    "nummer": "HUB-HE-93/1",
+   "post": "BPO Fuldatal, Niedervellmarsche Str. 50",
    "roepnamen": [
     "BPO405"
    ]
@@ -2322,6 +2634,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO509",
    "nummer": "HUB-BB-92/3",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "roepnamen": [
     "BPO509"
    ]
@@ -2331,6 +2644,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO126",
    "nummer": "HUB-NW-96/14",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO126"
    ]
@@ -2340,6 +2654,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO512",
    "nummer": "HUB-BB-92/5",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "roepnamen": [
     "BPO512"
    ]
@@ -2349,6 +2664,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO110",
    "nummer": "HUB-NW-96/4",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO110"
    ]
@@ -2358,6 +2674,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO304",
    "nummer": "HUB-NW-96/18",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO304"
    ]
@@ -2367,6 +2684,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO322",
    "nummer": "HUB-NW-96/26",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO322"
    ]
@@ -2376,6 +2694,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO114",
    "nummer": "HUB-NW-96/7",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO114"
    ]
@@ -2385,6 +2704,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO112",
    "nummer": "HUB-NW-96/6",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO112"
    ]
@@ -2394,6 +2714,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO226",
    "nummer": "HUB-BY-94/6",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "roepnamen": [
     "BPO226"
    ]
@@ -2403,6 +2724,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO231",
    "nummer": "HUB-BY-94/7",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "roepnamen": [
     "BPO231"
    ]
@@ -2412,6 +2734,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO201",
    "nummer": "HUB-BY-94/1",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "roepnamen": [
     "BPO201"
    ]
@@ -2421,6 +2744,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO803",
    "nummer": "HUB-SH-91/1",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "roepnamen": [
     "BPO803"
    ]
@@ -2430,6 +2754,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO804",
    "nummer": "HUB-SH-91/2",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "roepnamen": [
     "BPO804"
    ]
@@ -2439,6 +2764,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO868",
    "nummer": "HUB-SH-91/11",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "roepnamen": [
     "BPO868"
    ]
@@ -2448,6 +2774,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO805",
    "nummer": "HUB-SH-91/3",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "roepnamen": [
     "BPO805"
    ]
@@ -2457,6 +2784,7 @@
    "locatie": "Laage",
    "naam": "PMV1",
    "nummer": "HUB-MV-5/1",
+   "post": "Polizeihubschrauber Mecklenburg-Vorpommeren (Laage), Flughafenstraße 1",
    "roepnamen": [
     "BPO236",
     "PMV1"
@@ -2467,6 +2795,7 @@
    "locatie": "Laage",
    "naam": "PMV2",
    "nummer": "HUB-MV-5/2",
+   "post": "Polizeihubschrauber Mecklenburg-Vorpommeren (Laage), Flughafenstraße 1",
    "roepnamen": [
     "PMV2"
    ]
@@ -2476,6 +2805,7 @@
    "locatie": "Norden",
    "naam": "NHC03",
    "nummer": "HUB-NI-106/1",
+   "post": "Northern Helicopter (Norden), Westerlooger Strohweg 5",
    "roepnamen": [
     "NHC03"
    ]
@@ -2485,6 +2815,7 @@
    "locatie": "Sankt Peter-Ording",
    "naam": "NHC01",
    "nummer": "HUB-SH-108/1",
+   "post": "Northern Helicopter (Sankt Peter-Ording), Feldhausweg 14",
    "roepnamen": [
     "NHC01"
    ]
@@ -2494,6 +2825,7 @@
    "locatie": "Güttin (auf Rügen)",
    "naam": "NHC02",
    "nummer": "HUB-MV-107/1",
+   "post": "Northern Helicopter (Güttin), Güttin 66",
    "roepnamen": [
     "NHC02"
    ]
@@ -2503,6 +2835,7 @@
    "locatie": "Düsseldorf",
    "naam": "Hummel1",
    "nummer": "HUB-NW-12/1",
+   "post": "Polizeihubschrauber Nordrhein-Westfalen (Düsseldorf), Frachtstraße 30",
    "roepnamen": [
     "HUMMEL1"
    ]
@@ -2512,6 +2845,7 @@
    "locatie": "Dortmund",
    "naam": "Hummel3",
    "nummer": "HUB-NW-13/2",
+   "post": "Polizeihubschrauber Nordrhein-Westfalen (Dortmund), Flugpl. 10",
    "roepnamen": [
     "HUMMEL3"
    ]
@@ -2521,6 +2855,7 @@
    "locatie": "Dortmund",
    "naam": "Hummel2",
    "nummer": "HUB-NW-13/1",
+   "post": "Polizeihubschrauber Nordrhein-Westfalen (Dortmund), Flugpl. 10",
    "roepnamen": [
     "HUMMEL2"
    ]
@@ -2530,6 +2865,7 @@
    "locatie": "Düsseldorf",
    "naam": "Hummel4",
    "nummer": "HUB-NW-12/2",
+   "post": "Polizeihubschrauber Nordrhein-Westfalen (Düsseldorf), Frachtstraße 30",
    "roepnamen": [
     "HUMMEL4"
    ]
@@ -2539,6 +2875,7 @@
    "locatie": "Düsseldorf",
    "naam": "Hummel5",
    "nummer": "HUB-NW-12/3",
+   "post": "Polizeihubschrauber Nordrhein-Westfalen (Düsseldorf), Frachtstraße 30",
    "roepnamen": [
     "HUMMEL5"
    ]
@@ -2548,6 +2885,7 @@
    "locatie": "Düsseldorf",
    "naam": "Hummel6",
    "nummer": "HUB-NW-12/4",
+   "post": "Polizeihubschrauber Nordrhein-Westfalen (Düsseldorf), Frachtstraße 30",
    "roepnamen": [
     "HUMMEL6"
    ]
@@ -2557,6 +2895,7 @@
    "locatie": "Sande",
    "naam": "NHC47",
    "nummer": "HUB-NI-109/1",
+   "post": "Northern Helicopter (Sande), Flugplatz 2",
    "roepnamen": [
     "NHC47"
    ]
@@ -2566,6 +2905,7 @@
    "locatie": "Norden",
    "naam": "NHC44",
    "nummer": "HUB-NI-106/3",
+   "post": "Northern Helicopter (Norden), Westerlooger Strohweg 5",
    "roepnamen": [
     "NHC44"
    ]
@@ -2575,6 +2915,7 @@
    "locatie": "ADAC Schkeuditz",
    "naam": "Christoph 61",
    "nummer": "HUB-SN-77/1",
+   "post": "ADAC Schkeuditz, Kötschlitzer Str. 7",
    "roepnamen": [
     "CHX61"
    ]
@@ -2584,6 +2925,7 @@
    "locatie": "Hamburg",
    "naam": "LIB1",
    "nummer": "HUB-HH-4/1",
+   "post": "Polizeihubschrauber Hamburg (Hamburg), Flughafenstr. 1-3",
    "roepnamen": [
     "LIB1"
    ]
@@ -2593,6 +2935,7 @@
    "locatie": "Roth",
    "naam": "EDL4",
    "nummer": "HUB-BY-18/2",
+   "post": "Polizeihubschrauber Bayern (Roth), Fliegerhorst 1",
    "roepnamen": [
     "EDL4"
    ]
@@ -2602,6 +2945,7 @@
    "locatie": "Roth",
    "naam": "EDL5",
    "nummer": "HUB-BY-18/3",
+   "post": "Polizeihubschrauber Bayern (Roth), Fliegerhorst 1",
    "roepnamen": [
     "EDL5"
    ]
@@ -2611,6 +2955,7 @@
    "locatie": "München",
    "naam": "EDL6",
    "nummer": "HUB-BY-17/3",
+   "post": "Polizeihubschrauber Bayern (München), Wartungsallee 13",
    "roepnamen": [
     "EDL6"
    ]
@@ -2620,6 +2965,7 @@
    "locatie": "Roth",
    "naam": "EDL7",
    "nummer": "HUB-BY-18/4",
+   "post": "Polizeihubschrauber Bayern (Roth), Fliegerhorst 1",
    "roepnamen": [
     "EDL7"
    ]
@@ -2629,6 +2975,7 @@
    "locatie": "Hannover",
    "naam": "PPH91",
    "nummer": "HUB-NI-6/1",
+   "post": "Polizeihubschrauber Niedersachsen (Hannover), Flughafenstraße 4",
    "roepnamen": [
     "PPH91"
    ]
@@ -2638,6 +2985,7 @@
    "locatie": "Hannover",
    "naam": "PPH97",
    "nummer": "HUB-NI-6/3",
+   "post": "Polizeihubschrauber Niedersachsen (Hannover), Flughafenstraße 4",
    "roepnamen": [
     "PPH97"
    ]
@@ -2647,6 +2995,7 @@
    "locatie": "Hannover",
    "naam": "PPH98",
    "nummer": "HUB-NI-6/2",
+   "post": "Polizeihubschrauber Niedersachsen (Hannover), Flughafenstraße 4",
    "roepnamen": [
     "PPH98"
    ]
@@ -2656,6 +3005,7 @@
    "locatie": "ADAC Siegen",
    "naam": "Christoph 25",
    "nummer": "HUB-NW-45/1",
+   "post": "ADAC Siegen, Wichernstraße 40",
    "roepnamen": [
     "CHX25"
    ]
@@ -2665,6 +3015,7 @@
    "locatie": "Koblenz-Winningen",
    "naam": "SRP3",
    "nummer": "HUB-RP-8/1",
+   "post": "Polizeihubschrauber Reinland-Pfalz (Koblenz), Flugplatz 1",
    "roepnamen": [
     "SRP3"
    ]
@@ -2674,6 +3025,7 @@
    "locatie": "Koblenz-Winningen",
    "naam": "SRP4",
    "nummer": "HUB-RP-8/2",
+   "post": "Polizeihubschrauber Reinland-Pfalz (Koblenz), Flugplatz 1",
    "roepnamen": [
     "SRP4"
    ]
@@ -2683,6 +3035,7 @@
    "locatie": "DRF Magdeburg",
    "naam": "Christoph 36",
    "nummer": "HUB-ST-56/1",
+   "post": "DRF Magdeburg, Birkenallee 34",
    "roepnamen": [
     "CHX36"
    ]
@@ -2692,6 +3045,7 @@
    "locatie": "DRF Nordhausen",
    "naam": "Christoph 37",
    "nummer": "HUB-TH-57/1",
+   "post": "DRF Nordhausen, Dr.-Robert-Koch-Straße 39",
    "roepnamen": [
     "CHX37"
    ]
@@ -2701,6 +3055,7 @@
    "locatie": "DRF Berlin",
    "naam": "Christoph 31",
    "nummer": "HUB-BE-51/1",
+   "post": "DRF Berlin, Hindenburgdamm 30",
    "roepnamen": [
     "CHX31"
    ]
@@ -2710,6 +3065,7 @@
    "locatie": "DRF Bad Saarow",
    "naam": "Christoph 49",
    "nummer": "HUB-BB-69/1",
+   "post": "DRF Bad Saarow, Robert-Koch-Straße 1",
    "roepnamen": [
     "CHX49"
    ]
@@ -2719,6 +3075,7 @@
    "locatie": "DRF Angermünde",
    "naam": "Christoph 64",
    "nummer": "HUB-BB-80/1",
+   "post": "DRF Angermünde, Südring 12",
    "roepnamen": [
     "CHX64"
    ]
@@ -2728,6 +3085,7 @@
    "locatie": "DRF Dresden",
    "naam": "Christoph 38",
    "nummer": "HUB-SN-58/1",
+   "post": "DRF Dresden, Zum Windkanal 1",
    "roepnamen": [
     "CHX38"
    ]
@@ -2737,6 +3095,7 @@
    "locatie": "DRF Suhl",
    "naam": "Christoph 60",
    "nummer": "HUB-TH-76/1",
+   "post": "DRF Suhl, Albert-Schweitzer-Straße 2",
    "roepnamen": [
     "CHX60"
    ]
@@ -2746,6 +3105,7 @@
    "locatie": "DRF Göttingen",
    "naam": "Christoph 44",
    "nummer": "HUB-NI-64/1",
+   "post": "DRF Göttingen, Robert-Koch-Straße 40",
    "roepnamen": [
     "CHX44"
    ]
@@ -2755,6 +3115,7 @@
    "locatie": "Magdeburg",
    "naam": "PIK91",
    "nummer": "HUB-ST-10/1",
+   "post": "Polizeihubschrauber Sachsen-Anhalt (Magdeburg), Ottersleber Ch 87",
    "roepnamen": [
     "PIK91"
    ]
@@ -2764,6 +3125,7 @@
    "locatie": "Magdeburg",
    "naam": "PIK92",
    "nummer": "HUB-ST-10/2",
+   "post": "Polizeihubschrauber Sachsen-Anhalt (Magdeburg), Ottersleber Ch 87",
    "roepnamen": [
     "PIK92"
    ]
@@ -2773,6 +3135,7 @@
    "locatie": "ADAC Lünen",
    "naam": "Christoph 8",
    "nummer": "HUB-NW-28/1",
+   "post": "ADAC Lünen, Altstadtstraße 23",
    "roepnamen": [
     "CHX08",
     "CHX8"
@@ -2783,6 +3146,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO119",
    "nummer": "HUB-NW-96/10",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO119"
    ]
@@ -2792,6 +3156,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO353",
    "nummer": "HUB-NW-96/32",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO353"
    ]
@@ -2801,6 +3166,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO331",
    "nummer": "HUB-NW-96/29",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO331"
    ]
@@ -2810,6 +3176,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO332",
    "nummer": "HUB-NW-96/30",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO332"
    ]
@@ -2819,6 +3186,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO326",
    "nummer": "HUB-NW-96/27",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO326"
    ]
@@ -2828,6 +3196,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO303",
    "nummer": "HUB-NW-96/19",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO303"
    ]
@@ -2837,6 +3206,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO314",
    "nummer": "HUB-NW-96/23",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO314"
    ]
@@ -2846,6 +3216,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO107",
    "nummer": "HUB-NW-96/3",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO107"
    ]
@@ -2855,6 +3226,7 @@
    "locatie": "ADAC Fulda",
    "naam": "Christoph 28",
    "nummer": "HUB-HE-48/1",
+   "post": "ADAC Fulda, Pacelliallee 4",
    "roepnamen": [
     "CHX28"
    ]
@@ -2864,6 +3236,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO330",
    "nummer": "HUB-NW-96/28",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO330"
    ]
@@ -2873,6 +3246,7 @@
    "locatie": "Dresden",
    "naam": "PHS3",
    "nummer": "HUB-SN-9/3",
+   "post": "Polizeihubschrauber Sachsen (Dresden), Zur Wetterwarte 62",
    "roepnamen": [
     "PHS3"
    ]
@@ -2882,6 +3256,7 @@
    "locatie": "Dresden",
    "naam": "PHS2",
    "nummer": "HUB-SN-9/2",
+   "post": "Polizeihubschrauber Sachsen (Dresden), Zur Wetterwarte 62",
    "roepnamen": [
     "PHS2"
    ]
@@ -2891,6 +3266,7 @@
    "locatie": "Dresden",
    "naam": "PHS1",
    "nummer": "HUB-SN-9/1",
+   "post": "Polizeihubschrauber Sachsen (Dresden), Zur Wetterwarte 62",
    "roepnamen": [
     "PHS1"
    ]
@@ -2900,6 +3276,7 @@
    "locatie": "Dresden",
    "naam": "PHS4",
    "nummer": "HUB-SN-9/4",
+   "post": "Polizeihubschrauber Sachsen (Dresden), Zur Wetterwarte 62",
    "roepnamen": [
     "PHS4"
    ]
@@ -2909,6 +3286,7 @@
    "locatie": "ADAC Jena",
    "naam": "Christoph 70",
    "nummer": "HUB-TH-84/1",
+   "post": "ADAC Jena, Flugpl. 1",
    "roepnamen": [
     "CHX70"
    ]
@@ -2918,6 +3296,7 @@
    "locatie": "Erfurt",
    "naam": "HBT1",
    "nummer": "HUB-TH-11/1",
+   "post": "Polizeihubschrauber Thüringen (Erfurt), Kastanienweg 39",
    "roepnamen": [
     "HBT1"
    ]
@@ -2927,6 +3306,7 @@
    "locatie": "Erfurt",
    "naam": "HBT2",
    "nummer": "HUB-TH-11/2",
+   "post": "Polizeihubschrauber Thüringen (Erfurt), Kastanienweg 39",
    "roepnamen": [
     "HBT2"
    ]
@@ -2936,6 +3316,7 @@
    "locatie": "Hamburg",
    "naam": "LIB2",
    "nummer": "HUB-HH-4/2",
+   "post": "Polizeihubschrauber Hamburg (Hamburg), Flughafenstr. 1-3",
    "roepnamen": [
     "LIB2"
    ]
@@ -2945,6 +3326,7 @@
    "locatie": "ADAC Senftenberg",
    "naam": "Christoph 33",
    "nummer": "HUB-BB-53/1",
+   "post": "ADAC Senftenberg, Am Weinberg 11",
    "roepnamen": [
     "CHX33"
    ]
@@ -2954,6 +3336,7 @@
    "locatie": "BPO Gifhorn",
    "naam": "BPO613",
    "nummer": "HUB-NI-95/3",
+   "post": "BPO Gifhorn, Wilscher Weg 59",
    "roepnamen": [
     "BPO613"
    ]
@@ -2963,6 +3346,7 @@
    "locatie": "BPO Trollenhagen",
    "naam": "BPO861",
    "nummer": "HUB-MV-98/1",
+   "post": "BPO Trollenhagen, Flughafenstraße 10",
    "roepnamen": [
     "BPO861"
    ]
@@ -2972,6 +3356,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO860",
    "nummer": "HUB-SH-91/9",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "roepnamen": [
     "BPO860"
    ]
@@ -2981,6 +3366,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO307",
    "nummer": "HUB-NW-96/20",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO307"
    ]
@@ -2990,6 +3376,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO506",
    "nummer": "HUB-BB-92/2",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "roepnamen": [
     "BPO506"
    ]
@@ -2999,6 +3386,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO125",
    "nummer": "HUB-NW-96/13",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO125"
    ]
@@ -3008,6 +3396,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO115",
    "nummer": "HUB-NW-96/8",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO115"
    ]
@@ -3017,6 +3406,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO160",
    "nummer": "HUB-NW-96/16",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO160"
    ]
@@ -3026,6 +3416,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO837",
    "nummer": "HUB-SH-91/7",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "roepnamen": [
     "BPO837"
    ]
@@ -3035,6 +3426,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO260",
    "nummer": "HUB-BY-94/11",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "roepnamen": [
     "BPO260"
    ]
@@ -3044,6 +3436,7 @@
    "locatie": "BPO Chemnitz",
    "naam": "BPO562",
    "nummer": "HUB-SN-100/1",
+   "post": "BPO Chemnitz, Bornaer Str. 205",
    "roepnamen": [
     "BPO562"
    ]
@@ -3053,6 +3446,7 @@
    "locatie": "BPO Fuldatal",
    "naam": "BPO411",
    "nummer": "HUB-HE-93/4",
+   "post": "BPO Fuldatal, Niedervellmarsche Str. 50",
    "roepnamen": [
     "BPO411"
    ]
@@ -3062,6 +3456,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO217",
    "nummer": "HUB-BY-94/5",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "roepnamen": [
     "BPO217"
    ]
@@ -3071,6 +3466,7 @@
    "locatie": "BPO Fuldatal",
    "naam": "BPO407",
    "nummer": "HUB-HE-93/2",
+   "post": "BPO Fuldatal, Niedervellmarsche Str. 50",
    "roepnamen": [
     "BPO407"
    ]
@@ -3080,6 +3476,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO352",
    "nummer": "HUB-NW-96/31",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO352"
    ]
@@ -3089,6 +3486,7 @@
    "locatie": "BPO Halle ( Saale )",
    "naam": "BPO461",
    "nummer": "HUB-ST-97/1",
+   "post": "BPO Halle ( Saale ), Flugplatz 10",
    "roepnamen": [
     "BPO461"
    ]
@@ -3098,6 +3496,7 @@
    "locatie": "BPO Gifhorn",
    "naam": "BPO660",
    "nummer": "HUB-NI-95/4",
+   "post": "BPO Gifhorn, Wilscher Weg 59",
    "roepnamen": [
     "BPO660"
    ]
@@ -3107,6 +3506,7 @@
    "locatie": "BPO Fuldatal",
    "naam": "BPO460",
    "nummer": "HUB-HE-93/6",
+   "post": "BPO Fuldatal, Niedervellmarsche Str. 50",
    "roepnamen": [
     "BPO460"
    ]
@@ -3116,6 +3516,7 @@
    "locatie": "Ahrensfelde-Blumberg",
    "naam": "BPOBER",
    "nummer": "HUB-BB-19/1",
+   "post": "Polizeihubschrauber Berlin (Ahrensflede), Bundespolizeiallee 1",
    "roepnamen": [
     "BPOBER"
    ]
@@ -3125,6 +3526,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO812",
    "nummer": "HUB-SH-91/4",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "roepnamen": [
     "BPO812"
    ]
@@ -3134,6 +3536,7 @@
    "locatie": "BPO Ahrensfelde-Blumberg",
    "naam": "BPO504",
    "nummer": "HUB-BB-92/1",
+   "post": "BPO Ahrensfelde-Blumberg, Bundespolizeiallee 1",
    "roepnamen": [
     "BPO504"
    ]
@@ -3143,6 +3546,7 @@
    "locatie": "BPO Donaueschingen",
    "naam": "BPO262",
    "nummer": "HUB-BW-99/1",
+   "post": "BPO Donaueschingen, Dürrheimer Str. 80c",
    "roepnamen": [
     "BPO262"
    ]
@@ -3152,6 +3556,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO129",
    "nummer": "HUB-NW-96/15",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO129"
    ]
@@ -3161,6 +3566,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO243",
    "nummer": "HUB-BY-94/10",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "roepnamen": [
     "BPO243"
    ]
@@ -3170,6 +3576,7 @@
    "locatie": "ADAC Saarbrücken",
    "naam": "Christoph 16",
    "nummer": "HUB-SL-36/1",
+   "post": "ADAC Saarbrücken, Winterberg 4",
    "roepnamen": [
     "CHX16"
    ]
@@ -3179,6 +3586,7 @@
    "locatie": "ADAC Würselen",
    "naam": "Christoph 21",
    "nummer": "HUB-NW-41/1",
+   "post": "ADAC Würselen, Merzbrück 206a",
    "roepnamen": [
     "CHX21"
    ]
@@ -3188,6 +3596,7 @@
    "locatie": "ADAC Augsburg",
    "naam": "Christoph 40",
    "nummer": "HUB-BY-60/1",
+   "post": "ADAC Augsburg, Stenglinstraße 2",
    "roepnamen": [
     "CHX40"
    ]
@@ -3197,6 +3606,7 @@
    "locatie": "ADAC Ingolstadt",
    "naam": "Christoph 32",
    "nummer": "HUB-BY-52/1",
+   "post": "ADAC Ingolstadt, Levelingstraße 29",
    "roepnamen": [
     "CHX32"
    ]
@@ -3206,6 +3616,7 @@
    "locatie": "ADAC Zwickau",
    "naam": "Christoph 46",
    "nummer": "HUB-SN-66/1",
+   "post": "ADAC Zwickau, Karl-Keil-Straße 35",
    "roepnamen": [
     "CHX46"
    ]
@@ -3215,6 +3626,7 @@
    "locatie": "ADAC Ochsenfurt",
    "naam": "Christoph 18",
    "nummer": "HUB-BY-38/1",
+   "post": "ADAC Ochsenfurt, Am Greinberg 25",
    "roepnamen": [
     "CHX18"
    ]
@@ -3224,6 +3636,7 @@
    "locatie": "ADAC Straubing",
    "naam": "Christoph 15",
    "nummer": "HUB-BY-35/1",
+   "post": "ADAC Straubing, St.-Elisabeth-Straße 23",
    "roepnamen": [
     "CHX15"
    ]
@@ -3233,6 +3646,7 @@
    "locatie": "DRF Dortmund",
    "naam": "Christoph 83",
    "nummer": "HUB-NW-111/1",
+   "post": "DRF Dortmund, Flugpl. 11",
    "roepnamen": [
     "CHX83"
    ]
@@ -3242,6 +3656,7 @@
    "locatie": "ADAC Rheine",
    "naam": "Christoph 24",
    "nummer": "HUB-NW-44/1",
+   "post": "ADAC Rheine, Lindenstraße 19",
    "roepnamen": [
     "CHX24"
    ]
@@ -3251,6 +3666,7 @@
    "locatie": "DRF Nürnberg",
    "naam": "Christoph 27",
    "nummer": "HUB-BY-47/1",
+   "post": "DRF Nürnberg, Flughafenstraße 100",
    "roepnamen": [
     "CHX27"
    ]
@@ -3260,6 +3676,7 @@
    "locatie": "DRF Villingen-Schwenningen",
    "naam": "Christoph 11",
    "nummer": "HUB-BW-31/1",
+   "post": "DRF Villingen-Schwenningen, Klinikstraße 20",
    "roepnamen": [
     "CHX11"
    ]
@@ -3269,6 +3686,7 @@
    "locatie": "DRF Leonberg",
    "naam": "Christoph 41",
    "nummer": "HUB-BW-61/1",
+   "post": "DRF Leonberg, Rutesheimer Str. 50",
    "roepnamen": [
     "CHX41"
    ]
@@ -3278,6 +3696,7 @@
    "locatie": "DRF Greifswald",
    "naam": "Christoph 47",
    "nummer": "HUB-MV-67/1",
+   "post": "DRF Greifswald, Fleischmannstraße 1",
    "roepnamen": [
     "CHX47"
    ]
@@ -3287,6 +3706,7 @@
    "locatie": "DRF Freiburg",
    "naam": "Christoph 54",
    "nummer": "HUB-BW-74/1",
+   "post": "DRF Freiburg, Am Flughafen 7",
    "roepnamen": [
     "CHX54"
    ]
@@ -3296,6 +3716,7 @@
    "locatie": "DRF Halle (Saale)",
    "naam": "Christoph 85",
    "nummer": "HUB-ST-113/1",
+   "post": "DRF Halle (Saale), Flugplatz 10",
    "roepnamen": [
     "CHX85"
    ]
@@ -3305,6 +3726,7 @@
    "locatie": "DRF München",
    "naam": "Christoph 87",
    "nummer": "HUB-BY-115/1",
+   "post": "DRF München, Elisabeth-Stoeber-Straße 71",
    "roepnamen": [
     "CHX87"
    ]
@@ -3314,6 +3736,7 @@
    "locatie": "DRF Bautzen",
    "naam": "Christoph 62",
    "nummer": "HUB-SN-78/1",
+   "post": "DRF Bautzen, Bautzen Airbase, Weißenberger Str. 1",
    "roepnamen": [
     "CHX62"
    ]
@@ -3323,6 +3746,7 @@
    "locatie": "DRF Rendsburg",
    "naam": "Christoph 42",
    "nummer": "HUB-SH-62/1",
+   "post": "DRF Rendsburg, Schachtholm 1",
    "roepnamen": [
     "CHX42"
    ]
@@ -3332,6 +3756,7 @@
    "locatie": "DRF Berlin",
    "naam": "Christoph 82",
    "nummer": "HUB-BE-110/1",
+   "post": "DRF Berlin, Warener Str. 7",
    "roepnamen": [
     "CHX82"
    ]
@@ -3341,6 +3766,7 @@
    "locatie": "DRF Lahr",
    "naam": "(Christoph Ortenau)",
    "nummer": "HUB-BW-123/1",
+   "post": "DRF Lahr, Fritz-Rinderspacher-Straße 11",
    "roepnamen": []
   },
   "D-HXFO": {
@@ -3348,6 +3774,7 @@
    "locatie": "DRF Niebüll",
    "naam": "Christoph Europa 5",
    "nummer": "HUB-SH-72/1",
+   "post": "DRF Niebüll, Gather Landstraße 75",
    "roepnamen": [
     "CHXE5"
    ]
@@ -3357,6 +3784,7 @@
    "locatie": "DRF Berlin",
    "naam": "Christoph 100",
    "nummer": "HUB-BE-122/1",
+   "post": "DRF Berlin, Schwanebecker Ch 50",
    "roepnamen": [
     "CHX100"
    ]
@@ -3366,6 +3794,7 @@
    "locatie": "DRF Friedrichshafen",
    "naam": "Christoph 45",
    "nummer": "HUB-BW-65/1",
+   "post": "DRF Friedrichshafen, Röntgenstraße 2",
    "roepnamen": [
     "CHX45"
    ]
@@ -3375,6 +3804,7 @@
    "locatie": "DRF Regensburg",
    "naam": "Christoph 89",
    "nummer": "HUB-BY-117/1",
+   "post": "DRF Regensburg, Franz-Josef-Strauß-Allee 11",
    "roepnamen": [
     "CHX89"
    ]
@@ -3384,6 +3814,7 @@
    "locatie": "DRF Nürnberg",
    "naam": "Christoph 88",
    "nummer": "HUB-BY-116/1",
+   "post": "DRF Nürnberg, Flughafenstraße 100",
    "roepnamen": [
     "CHX88"
    ]
@@ -3393,6 +3824,7 @@
    "locatie": "DRF Hannover",
    "naam": "Christoph 86",
    "nummer": "HUB-NI-114/1",
+   "post": "DRF Hannover, Nordstraße 18",
    "roepnamen": [
     "CHX86"
    ]
@@ -3402,6 +3834,7 @@
    "locatie": "ADAC Murnau",
    "naam": "Christoph 74",
    "nummer": "HUB-BY-86/1",
+   "post": "ADAC Murnau, Professor-Küntscher-Straße 8",
    "roepnamen": [
     "CHX74"
    ]
@@ -3411,6 +3844,7 @@
    "locatie": "ADAC Ulm",
    "naam": "Christoph 22",
    "nummer": "HUB-BW-42/1",
+   "post": "ADAC Ulm, Oberer Eselsberg 40",
    "roepnamen": [
     "CHX22"
    ]
@@ -3420,6 +3854,7 @@
    "locatie": "ADAC Hohenlockstedt",
    "naam": "Christoph 67",
    "nummer": "HUB-SH-83/1",
+   "post": "ADAC Hohenlockstedt, Heeresfliegerstraße 16",
    "roepnamen": [
     "CHX67"
    ]
@@ -3429,6 +3864,7 @@
    "locatie": "ADAC Mainz",
    "naam": "Christoph 77",
    "nummer": "HUB-RP-1/1",
+   "post": "ADAC Mainz, Langenbeckstraße 1-3",
    "roepnamen": [
     "CHX77"
    ]
@@ -3438,6 +3874,7 @@
    "locatie": "ADAC Hamburg",
    "naam": "Christoph 50",
    "nummer": "HUB-HH-70/1",
+   "post": "ADAC Hamburg, Bergedorfer Str. 10",
    "roepnamen": [
     "CHX50"
    ]
@@ -3447,6 +3884,7 @@
    "locatie": "ADAC Imsweiler",
    "naam": "Christoph 66",
    "nummer": "HUB-RP-82/1",
+   "post": "ADAC Imsweiler, Im Molkenborn 1",
    "roepnamen": [
     "CHX66"
    ]
@@ -3456,6 +3894,7 @@
    "locatie": "ADAC Senftenberg",
    "naam": "Christoph 71",
    "nummer": "HUB-BB-85/1",
+   "post": "ADAC Senftenberg, Am Weinberg 11",
    "roepnamen": [
     "CHX71"
    ]
@@ -3465,6 +3904,7 @@
    "locatie": "ADAC Greven",
    "naam": "Christoph 76",
    "nummer": "HUB-NW-88/1",
+   "post": "ADAC Greven, Otto-Lilienthal-Str. 30",
    "roepnamen": [
     "CHX76"
    ]
@@ -3474,6 +3914,7 @@
    "locatie": "ADAC Sande",
    "naam": "Christoph 26",
    "nummer": "HUB-NI-46/1",
+   "post": "ADAC Sande, Am Gut Sanderbusch 1",
    "roepnamen": [
     "CHX26"
    ]
@@ -3483,6 +3924,7 @@
    "locatie": "ADAC München",
    "naam": "Christoph 1",
    "nummer": "HUB-BY-21/1",
+   "post": "ADAC München, Sanatoriumspl 2",
    "roepnamen": [
     "CHX01",
     "CHX1"
@@ -3493,6 +3935,7 @@
    "locatie": "BMI Duisburg",
    "naam": "Christoph 9",
    "nummer": "HUB-NW-29/1",
+   "post": "BMI Duisburg, Luftrettungszentrum Christoph 9",
    "roepnamen": [
     "CHX09",
     "CHX9"
@@ -3503,6 +3946,7 @@
    "locatie": "BPO Fuhlendorf",
    "naam": "BPO820",
    "nummer": "HUB-SH-91/6",
+   "post": "BPO Fuhlendorf, Bocksberg 2",
    "roepnamen": [
     "BPO820"
    ]
@@ -3512,6 +3956,7 @@
    "locatie": "BMI Kassel",
    "naam": "Christoph 7",
    "nummer": "HUB-HE-27/1",
+   "post": "BMI Kassel, Hansteinstraße 29",
    "roepnamen": [
     "CHX07",
     "CHX7"
@@ -3522,6 +3967,7 @@
    "locatie": "BMI Siblin-Ahrensbök",
    "naam": "Christoph 12",
    "nummer": "HUB-SH-32/1",
+   "post": "BMI Siblin-Ahrensbök, 23623 Ahrensbök-Siblin",
    "roepnamen": [
     "CHX12"
    ]
@@ -3531,6 +3977,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO106",
    "nummer": "HUB-NW-96/2",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO106"
    ]
@@ -3540,6 +3987,7 @@
    "locatie": "BMI Bielefeld",
    "naam": "Christoph 13",
    "nummer": "HUB-NW-33/1",
+   "post": "BMI Bielefeld, An d. Rosenhöhe 10",
    "roepnamen": [
     "CHX13"
    ]
@@ -3549,6 +3997,7 @@
    "locatie": "BPO Sank Augustin",
    "naam": "BPO120",
    "nummer": "HUB-NW-96/11",
+   "post": "BPO Sank Augustin, Bundesgrenzschutzstraße 100",
    "roepnamen": [
     "BPO120"
    ]
@@ -3558,6 +4007,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO234",
    "nummer": "HUB-BY-94/8",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "roepnamen": [
     "BPO234"
    ]
@@ -3567,6 +4017,7 @@
    "locatie": "BMI Güstrow",
    "naam": "Christoph 34",
    "nummer": "HUB-MV-54/1",
+   "post": "BMI Güstrow, Friedrich-Trendelenburg-Allee 1",
    "roepnamen": [
     "CHX34"
    ]
@@ -3576,6 +4027,7 @@
    "locatie": "BMI Brandenbrug",
    "naam": "Christoph 35",
    "nummer": "HUB-BB-55/1",
+   "post": "BMI Brandenbrug, Triglafweg 14",
    "roepnamen": [
     "CHX35"
    ]
@@ -3585,6 +4037,7 @@
    "locatie": "BMI Hamburg",
    "naam": "Christoph 29",
    "nummer": "HUB-HH-49/1",
+   "post": "BMI Hamburg, Lesserstraße 180",
    "roepnamen": [
     "CHX29"
    ]
@@ -3594,6 +4047,7 @@
    "locatie": "BMI Frankfurt am Main",
    "naam": "Christoph 2",
    "nummer": "HUB-HE-22/1",
+   "post": "BMI Frankfurt am Main, Friedberger Landstraße 430",
    "roepnamen": [
     "CHX02",
     "CHX2"
@@ -3604,6 +4058,7 @@
    "locatie": "Köln",
    "naam": "Christoph 3",
    "nummer": "HUB-NW-23/1",
+   "post": "BMI Köln, Heinrich-Steinmann-Straße 12",
    "roepnamen": [
     "CHX03",
     "CHX3"
@@ -3614,6 +4069,7 @@
    "locatie": "BPO Oberschliesßheim",
    "naam": "BPO204",
    "nummer": "HUB-BY-94/2",
+   "post": "BPO Oberschließheim, Jägerstraße 5a",
    "roepnamen": [
     "BPO204"
    ]
@@ -3623,6 +4079,7 @@
    "locatie": "Hannover",
    "naam": "Christoph 4",
    "nummer": "HUB-NI-24/1",
+   "post": "BMI Hannover, Carl-Neuberg-Straße 1",
    "roepnamen": [
     "CHX04",
     "CHX4"
@@ -3633,6 +4090,7 @@
    "locatie": "BMI Traunstein",
    "naam": "Christoph 14",
    "nummer": "HUB-BY-34/1",
+   "post": "BMI Traunstein, Cuno-Niggl-Straße 3",
    "roepnamen": [
     "CHX14"
    ]
@@ -3642,6 +4100,7 @@
    "locatie": "BMI Durach",
    "naam": "Christoph 17",
    "nummer": "HUB-BY-37/1",
+   "post": "BMI Durach, Bürgermeister-Batzer-Straße 30",
    "roepnamen": [
     "CHX17"
    ]

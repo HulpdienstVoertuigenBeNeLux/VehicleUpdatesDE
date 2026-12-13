@@ -55,17 +55,23 @@ def main():
         print("Niet alle sheets gelezen; helikopterlijst niet bijgewerkt.")
         return
     details, registraties = {}, {}
+    post = ""                                            # volledige naam van de locatie erboven (standplaats)
     for r in rijen:
-        if r["tab"] != TAB or r["soort"] != "voertuig":
+        if r["tab"] != TAB:
+            continue
+        if r["soort"] == "locatie":
+            post = r["locatie"]
+            continue
+        if r["soort"] != "voertuig":
             continue
         reg = re.sub(r"\s+", "", r["kenteken"]).upper()
         if reg and reg not in NIET:
             info = registraties.setdefault(reg, {"naam": r["roepnummer"], "roepnamen": [], "dienst": r["dienst"],
-                                                 "nummer": r["nummer"], "locatie": r["locatie"]})
+                                                 "nummer": r["nummer"], "locatie": r["locatie"], "post": post})
             info["roepnamen"] = sorted(set(info["roepnamen"]) | set(adsb(r["roepnummer"])))
         for cs in adsb(r["roepnummer"]):
             details.setdefault(cs, {"naam": r["roepnummer"], "reg": r["kenteken"], "dienst": r["dienst"],
-                                    "nummer": r["nummer"], "locatie": r["locatie"]})
+                                    "nummer": r["nummer"], "locatie": r["locatie"], "post": post})
     if len(details) < 20:                                 # tabblad leeg of kapot: oude lijst laten staan
         print(f"Maar {len(details)} roepnamen gevonden; helikopterlijst niet bijgewerkt.")
         return
