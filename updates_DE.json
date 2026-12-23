@@ -3,7 +3,50 @@
   "date": "2026-12-23",
   "added": [],
   "removed": [],
-  "changed": []
+  "changed": [
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Berlin",
+    "Description": "Florian Berlin Tieflader 3639/1: Licence Plate van 'Für die Radlader' naar '' aangepast",
+    "Time": "23-12-2026 19:00:08"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Berlin",
+    "Description": "Florian Berlin Tieflader 3639/1: Notes van '' naar 'Für die Radlader' aangepast",
+    "Time": "23-12-2026 19:00:08"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Berlin",
+    "Description": "Florian Berlin AB-Schaummittel-Werfer 6139/1: Licence Plate van 'Für schaum' naar '' aangepast",
+    "Time": "23-12-2026 19:00:08"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Berlin",
+    "Description": "Florian Berlin AB-Schaummittel-Werfer 6139/1: Notes van '' naar 'Für schaum' aangepast",
+    "Time": "23-12-2026 19:00:08"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Berlin",
+    "Description": "Florian Berlin Tieflader 6139/1: Licence Plate van 'Für die Teleskopstapler' naar '' aangepast",
+    "Time": "23-12-2026 19:00:08"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Berlin",
+    "Description": "Florian Berlin Tieflader 6139/1: Notes van '' naar 'Für die Teleskopstapler' aangepast",
+    "Time": "23-12-2026 19:00:08"
+   }
+  ]
  },
  {
   "date": "2026-12-22",
