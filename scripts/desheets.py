@@ -9,6 +9,7 @@ import csv
 import io
 import json
 import os
+import collections
 import re
 import time
 
@@ -36,8 +37,12 @@ KOPPEN = {
     "nummer": "nummer",
     "datatype": "soort", "data type": "soort",
 }
-# Kolom O (DataType) en P (Nummer) hebben niet overal een kop: dan de vaste plek
+# Soort (Locatie/Voertuig/-) en Nummer hebben niet overal een kop. Dan op inhoud zoeken, en anders de vaste plek van de
+# indeling: oud O/P (met kolom "Internal Notes"), nieuw sinds 27-12-2026 L/M (Internal Notes en de lege L-N weg).
 VASTE_KOLOM = {"soort": 14, "nummer": 15}
+VASTE_KOLOM_NIEUW = {"soort": 11, "nummer": 12}
+# Per (sheetnaam, tabblad) de gevonden kolomindexen (0-based), voor de rode opmaak in controles.py
+KOLOMMEN = {}
 
 NUMMER_RE = re.compile(r"^([A-Za-z]+-[A-Za-z]{2}-\d+)(?:/(\d+))?$")
 LOCATIE = {"locatie", "location"}
@@ -127,10 +132,34 @@ def kop_index(values):
                 m[veld] = j
         if len(m) > beste_hits:
             beste, beste_hits, beste_map = i, len(m), m
-    for veld, j in VASTE_KOLOM.items():
+    if beste >= 0:
+        for veld, j in inhoud_kolommen(values, beste).items():
+            beste_map.setdefault(veld, j)
+    vast = VASTE_KOLOM if "intern" in beste_map else VASTE_KOLOM_NIEUW
+    for veld, j in vast.items():
         beste_map.setdefault(veld, j)
     beste_map["locatie"] = 0                             # kolom A is altijd de locatie
     return beste, beste_map
+
+
+def inhoud_kolommen(values, kop):
+    """Kolom met de meeste DE-nummers (FW-HH-12) en die met de meeste Locatie/Voertuig/-, vanaf kolom I."""
+    nr, soort = collections.Counter(), collections.Counter()
+    for rij in values[kop + 1:kop + 500]:
+        for j in range(8, len(rij)):
+            v = str(rij[j] if rij[j] is not None else "").strip()
+            if not v:
+                continue
+            if NUMMER_RE.match(v):
+                nr[j] += 1
+            elif v == "-" or soort_van(v):
+                soort[j] += 1
+    uit = {}
+    if nr:
+        uit["nummer"] = nr.most_common(1)[0][0]
+    if soort:
+        uit["soort"] = soort.most_common(1)[0][0]
+    return uit
 
 
 def cel(rij, j):
@@ -163,6 +192,7 @@ def lees_alles(token=None):
             kop, idx = kop_index(values)
             if kop < 0:
                 continue
+            KOLOMMEN[(sc["naam"], titel)] = dict(idx)
             for nr, rij in enumerate(values, start=1):
                 if nr <= kop + 1:
                     continue

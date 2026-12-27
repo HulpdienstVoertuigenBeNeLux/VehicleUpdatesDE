@@ -1,7 +1,7 @@
 /**
  * Nummers voor de Duitse sheets (Megasheet_DE, Brandweer DE, Ambulance DE).
  *
- * Kolom O zegt wat een rij is, kolom P krijgt het nummer <dienst>-<deelstaat>-<locatie>[/<voertuig>]:
+ * De soort-kolom (O, in de nieuwe indeling L) zegt wat een rij is, de nummerkolom (P, nieuw M) krijgt het nummer <dienst>-<deelstaat>-<locatie>[/<voertuig>]:
  *   Locatie / Location  ->  THW-HH-12      FW-HH-12      RD-BE-3
  *   Voertuig / Vehicle  ->  THW-HH-12/4    FW-HH-12/4    RD-BE-3/1
  *   -  of leeg          ->  geen nummer
@@ -25,10 +25,9 @@
  * Broncode: VehicleUpdatesDE/appsscript/duitsland-nummers.gs
  */
 
-var KOLOM_COORD = 11;   // K: coördinaten "lat, lng"
-var KOLOM_ID = 12;      // L: oude POST-/VEH-ID's (alleen als startpunt)
-var KOLOM_SOORT = 15;   // O
-var KOLOM_NUMMER = 16;  // P
+// Kolommen verschillen per indeling: oud K coördinaten, L oude POST-/VEH-ID's, O soort, P nummer; nieuw (sinds 27-12-2026,
+// Internal Notes en de lege L-N weg) J coördinaten, L soort, M nummer. Per tabblad bepaald door kolommen(): eerst op
+// kopnaam, dan op inhoud, en anders op de indeling (staat er een kolom "Internal Notes", dan de oude).
 var KOP_NUMMER = 'Nummer';
 var OVERSLAAN = ['logSheet', 'Abkürzungen'];
 var LOCATIE = ['locatie', 'location'];
@@ -86,7 +85,8 @@ function bijEdit(e) {
   if (!e || !e.range) return;
   var sheet = e.range.getSheet();
   if (OVERSLAAN.indexOf(sheet.getName()) !== -1) return;
-  if (e.range.getColumn() === KOLOM_NUMMER && e.range.getNumColumns() === 1) return;
+  if (e.range.getNumColumns() === 1 && [13, 16].indexOf(e.range.getColumn()) !== -1 &&
+      String(e.range.getSheet().getRange(1, e.range.getColumn(), 6, 1).getValues().join('|')).indexOf(KOP_NUMMER) !== -1) return;
   var lock = LockService.getDocumentLock();
   if (!lock.tryLock(20000)) return;
   try { verwerk([sheet], true); } finally { lock.releaseLock(); }
@@ -113,6 +113,30 @@ function samenvatting(resultaten) {
     return s;
   });
   return regels.length ? regels.join('\n') : 'Alles heeft al een nummer.';
+}
+
+function kolommen(waarden, kop) {
+  var k = waarden[kop].map(function (c) { return String(c).trim().toLowerCase(); });
+  var vind = function (namen) { for (var j = 0; j < k.length; j++) if (namen.indexOf(k[j]) !== -1) return j + 1; return 0; };
+  var oud = vind(['internal notes', 'interne opmerking']) > 0;
+  var tel = function (test) {
+    var n = {};
+    for (var r = kop + 1; r < Math.min(waarden.length, kop + 500); r++) {
+      for (var j = 8; j < waarden[r].length; j++) {
+        var v = String(waarden[r][j]).trim();
+        if (v && test(v)) n[j + 1] = (n[j + 1] || 0) + 1;
+      }
+    }
+    var best = 0, bn = 0;
+    for (var c in n) if (n[c] > bn) { bn = n[c]; best = Number(c); }
+    return best;
+  };
+  return {
+    nummer: vind([KOP_NUMMER.toLowerCase()]) || tel(function (v) { return /^[A-Za-z]+-[A-Za-z]{2}-\d+(\/\d+)?$/.test(v); }) || (oud ? 16 : 13),
+    soort: vind(['datatype', 'data type']) || tel(function (v) { return v === '-' || soortVan(v) !== ''; }) || (oud ? 15 : 12),
+    coord: vind(['coördinates', 'coordinates', 'coördinaten']) || (oud ? 11 : 10),
+    id: tel(function (v) { return /^(POST|VEH)-/.test(v); }) || (oud ? 12 : 0)
+  };
 }
 
 function soortVan(waarde) {
@@ -182,25 +206,26 @@ function deelstaatVan(coord) {
 function leesTab(sheet) {
   var lastRow = sheet.getLastRow();
   if (lastRow < 2) return null;
-  var breedte = Math.min(KOLOM_NUMMER, sheet.getMaxColumns());
+  var breedte = Math.min(26, sheet.getMaxColumns());
   var waarden = sheet.getRange(1, 1, lastRow, breedte).getValues();
   var kop = -1;
   for (var i = 0; i < Math.min(waarden.length, 6); i++) {
     if (waarden[i].some(function (c) { var t = String(c).trim(); return t === 'Location' || t === 'Photobook'; })) { kop = i; break; }
   }
   if (kop === -1) return null;
-  var cel = function (r, k) { var v = r.length >= k ? r[k - 1] : ''; return String(v === null || v === undefined ? '' : v).trim(); };
+  var K = kolommen(waarden, kop);
+  var cel = function (r, k) { var v = k && r.length >= k ? r[k - 1] : ''; return String(v === null || v === undefined ? '' : v).trim(); };
   var rijen = [];
   for (var r = kop + 1; r < waarden.length; r++) {
     rijen.push({
       rij: r + 1,
-      soort: soortVan(cel(waarden[r], KOLOM_SOORT)),
-      p: cel(waarden[r], KOLOM_NUMMER),
-      l: cel(waarden[r], KOLOM_ID),
-      coord: cel(waarden[r], KOLOM_COORD)
+      soort: soortVan(cel(waarden[r], K.soort)),
+      p: cel(waarden[r], K.nummer),
+      l: cel(waarden[r], K.id),
+      coord: cel(waarden[r], K.coord)
     });
   }
-  return { sheet: sheet, kop: kop, rijen: rijen };
+  return { sheet: sheet, kop: kop, rijen: rijen, K: K };
 }
 
 // Nummert de opgegeven tabbladen. schrijf=false: alleen tellen wat er zou veranderen.
@@ -263,7 +288,7 @@ function verwerkTab(sheet, code, opslag, schrijf, resultaten, zetStap) {
           zetStap('deelstaat bepalen (rij ' + x.rij + ')');
           staat = vasteStaat || deelstaatVan(x.coord);
           zetStap('nummeren');
-          if (!staat) return overslaan(x.coord ? 'coördinaten liggen niet in Duitsland' : 'geen coördinaten in kolom K');
+          if (!staat) return overslaan(x.coord ? 'coördinaten liggen niet in Duitsland' : 'geen coördinaten');
           if (oud !== null && !bezet[staat + '-' + oud] && !gezien[staat + '-' + oud]) n = oud;
         }
         var a = st(staat);
@@ -296,10 +321,11 @@ function verwerkTab(sheet, code, opslag, schrijf, resultaten, zetStap) {
     if (schrijf && nieuw > 0) {
       zetStap('schrijven');
       var sheet = t.sheet;
-      if (sheet.getMaxColumns() < KOLOM_NUMMER) sheet.insertColumnsAfter(sheet.getMaxColumns(), KOLOM_NUMMER - sheet.getMaxColumns());
-      if (!String(sheet.getRange(t.kop + 1, KOLOM_NUMMER).getValue()).trim()) sheet.getRange(t.kop + 1, KOLOM_NUMMER).setValue(KOP_NUMMER);
+      var NR = t.K.nummer;
+      if (sheet.getMaxColumns() < NR) sheet.insertColumnsAfter(sheet.getMaxColumns(), NR - sheet.getMaxColumns());
+      if (!String(sheet.getRange(t.kop + 1, NR).getValue()).trim()) sheet.getRange(t.kop + 1, NR).setValue(KOP_NUMMER);
       // Platte tekst, anders maakt Sheets van 12/3 een datum
-      var bereik = sheet.getRange(t.kop + 2, KOLOM_NUMMER, nieuwP.length, 1);
+      var bereik = sheet.getRange(t.kop + 2, NR, nieuwP.length, 1);
       bereik.setNumberFormat('@');
       bereik.setValues(nieuwP);
     }
