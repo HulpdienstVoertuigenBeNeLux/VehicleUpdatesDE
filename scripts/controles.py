@@ -16,6 +16,7 @@ Webhook: DISCORD_WEBHOOK_URL_DE_CONTROLES, anders DISCORD_WEBHOOK_URL_DE.
 Handmatig weekoverzicht: CONTROLES_WEEKOVERZICHT=nu.
 """
 import collections
+import re
 import datetime
 import os
 import sys
