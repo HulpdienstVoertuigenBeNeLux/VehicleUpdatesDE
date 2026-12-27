@@ -18,7 +18,6 @@ Handmatig weekoverzicht: CONTROLES_WEEKOVERZICHT=nu.
 import collections
 import datetime
 import os
-import re
 import sys
 import time
 
