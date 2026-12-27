@@ -18,7 +18,6 @@ Handmatig weekoverzicht: CONTROLES_WEEKOVERZICHT=nu.
 import collections
 import datetime
 import os
-import re
 import sys
 import time
 
@@ -138,9 +137,13 @@ def controleer(rijen, diensten, uitz=None):
 RED = {"red": 0.96, "green": 0.6, "blue": 0.6}
 
 
-def regels(start):
-    return [f'=AND(OR($A{start}<>"",$B{start}<>"",$D{start}<>""),TRIM($O{start})="")',
-            f'=AND(TRIM($O{start})="-",TRIM($J{start})<>"")']
+def letter(j):
+    return chr(65 + j)
+
+
+def regels(start, soort="O", foto="J"):
+    return [f'=AND(OR($A{start}<>"",$B{start}<>"",$D{start}<>""),TRIM(${soort}{start})="")',
+            f'=AND(TRIM(${soort}{start})="-",TRIM(${foto}{start})<>"")']
 
 
 def nf(f):
@@ -154,7 +157,8 @@ def eigen_regel(cf):
     f = str(vals[0].get("userEnteredValue", "")) if vals else ""
     bg = (rule.get("format") or {}).get("backgroundColor") or {}
     cols = {(rg.get("startColumnIndex"), rg.get("endColumnIndex")) for rg in cf.get("ranges", [])}
-    return ("TRIM($O" in f and cols == {(COL_O, COL_O + 1)}
+    # Kolom O (oude indeling) of een andere enkele soort-kolom (nieuwe indeling: L)
+    return (re.search(r"TRIM\(\$[A-Z]\d", f) is not None and len(cols) == 1 and all(e is not None and s is not None and e - s == 1 for s, e in cols)
             and abs(bg.get("red", 0) - RED["red"]) < 0.01 and abs(bg.get("green", 0) - RED["green"]) < 0.01)
 
 
@@ -170,9 +174,11 @@ def zet_opmaak(token):
         except Exception as e:
             print(f"  Opmaak {sc['naam']}: {e}")
             continue
-        want = regels(sc["start_row"])
         todo, weg = [], []
         for t in tabs:
+            k = ds.KOLOMMEN.get((sc["naam"], t["titel"]), {})
+            col = k.get("soort", COL_O)
+            want = regels(sc["start_row"], letter(col), letter(k.get("foto", 9)))
             have = set()
             for idx, cf in enumerate(t["opmaak"]):
                 vals = ((cf.get("booleanRule") or {}).get("condition") or {}).get("values") or []
@@ -181,16 +187,16 @@ def zet_opmaak(token):
                     weg.append((t["id"], idx))           # oude versie of dubbel: weg
                 else:
                     have.add(f)
-            todo += [(t["id"], f) for f in want if nf(f) not in have]
+            todo += [(t["id"], f, col) for f in want if nf(f) not in have]
         if not todo and not weg:
             continue
         dels = [{"deleteConditionalFormatRule": {"sheetId": tid, "index": i}}
                 for tid, i in sorted(weg, key=lambda x: (x[0], -x[1]))]
         for sep in (";", ","):                           # formules volgen de taal van de sheet
             reqs = dels + [{"addConditionalFormatRule": {"index": 0, "rule": {
-                "ranges": [{"sheetId": tid, "startRowIndex": sc["start_row"] - 1, "startColumnIndex": COL_O, "endColumnIndex": COL_O + 1}],
+                "ranges": [{"sheetId": tid, "startRowIndex": sc["start_row"] - 1, "startColumnIndex": col, "endColumnIndex": col + 1}],
                 "booleanRule": {"condition": {"type": "CUSTOM_FORMULA", "values": [{"userEnteredValue": f.replace(",", sep)}]},
-                                "format": {"backgroundColor": RED}}}}} for tid, f in todo]
+                                "format": {"backgroundColor": RED}}}}} for tid, f, col in todo]
             r = requests.post(ds.SHEETS_API + sid + ":batchUpdate", headers={"Authorization": f"Bearer {token}"},
                               json={"requests": reqs}, timeout=90)
             if r.ok:

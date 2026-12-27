@@ -10,7 +10,14 @@ Duitsland staat in drie Google Sheets:
 | Brandweer DE | één tabblad per deelstaat (HH, BE, ...) | FW |
 | Ambulance DE | één tabblad per deelstaat (HH, BE, ...) | RD |
 
-## Nummers (kolom O en P)
+## Nummers (kolom O en P, in de nieuwe indeling L en M)
+
+> **Nieuwe indeling (27-12-2026):** A Locatie · B Callsign · C Vehicle Type Code · D Vehicle Type · E Licence Plate · F Notes ·
+> G Emergency Service · H Region · I Photobook · J Coördinates · K leeg · L Locatie/voertuig/- · M Nummer.
+> Alle scripts (en de website) zoeken de kolommen per tabblad zelf: op kopnaam, dan op inhoud, en anders op de indeling
+> (met kolom "Internal Notes" = oud: O/P). Oude en nieuwe tabbladen mogen dus door elkaar bestaan.
+> Na het omzetten: het Apps Script hieronder opnieuw plakken in alle drie de sheets (anders schrijft het nummers in P).
+
 
 Kolom O zegt wat een rij is (`Locatie`/`Location`, `Voertuig`/`Vehicle`, of `-`). Kolom P krijgt het nummer:
 
