@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-29",
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ {
   "date": "2026-12-28",
   "added": [],
   "removed": [],
@@ -1303,19 +1309,5 @@
   "added": [],
   "removed": [],
   "changed": []
- },
- {
-  "date": "2026-11-27",
-  "added": [],
-  "removed": [],
-  "changed": [
-   {
-    "Land": "DE",
-    "Hulpdienst": "Leitstelle",
-    "Regio": "Hamburg",
-    "Description": ": TypeVoertuig van 'Wendenstraße 251, 20537 Hamburg, Duitsland' naar 'Bruno-Georges-Platz 1, 22297 Hamburg-Nord, Duitsland' aangepast",
-    "Time": "27-11-2026 15:04:19"
-   }
-  ]
  }
 ]
