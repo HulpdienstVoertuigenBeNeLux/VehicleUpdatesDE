@@ -1,9 +1,4967 @@
 [
  {
   "date": "2026-12-30",
-  "added": [],
+  "added": [
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Locatie (SH) Feuerwehrschule Stadt Bremen, Niedersachsendamm 78-82 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/18-01 GW-L toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/19-01 MTF toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/19-02 MTF toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/19-03 MTF toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/19-04 MTF toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/19-05 MTF toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/33-01 DLK 23/12 toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/33-02 DLK 23/12 toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/43-01 HLF 20/16 toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/43-02 HLF 20/16 toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/44-01 LF 8/6 toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/52-01 RW 2 toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/72-01 KdoW toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/72-02 KdoW toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/72-03 KdoW toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/73-01 FwA-L toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/88-01 FwA-RTB toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/88-02 FwA-RTB toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian bremen 09/69-30 Stapler toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/65-01 WLF toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/65-02 WLF toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/69-01 FwA-L toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/69-02 FwA-L toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/69-04 AB-L toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/69-07 AB-BT toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/69-14 AB-MULDE toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/69-22 AB-MULDE toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "unbekannt AB-ÖSK toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 09/83-01 RTW toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Locatie (SH) Fortbildungsinstitut Rettungsdienst Bremen, Stresemannstraße 10 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/08-01 ORGL toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/08-02 ORGL toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/10-01 KdoW toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/10-02 KdoW toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/10-03 KdoW toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/18-01 ÄLR toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/19-01 MZF toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/74-01 GW-L toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/76-02 First Responder toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/83-10 RTW toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10-83-SIM RTW toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 11/19-01 MZF toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Schulen",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 11/19-02 MZF toegevoegd aan (SH) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Bahnrettung",
+    "Regio": "Bremen",
+    "Description": "Locatie (BR) BSAG Bremen, Flughafendamm 12 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Bahnrettung",
+    "Regio": "Bremen",
+    "Description": "Unfallhilfsdienst Emil 10 MTW-BAHN toegevoegd aan (BR) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Bahnrettung",
+    "Regio": "Bremen",
+    "Description": "Unfallhilfsdienst Emil 11 MTW-BAHN toegevoegd aan (BR) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Bahnrettung",
+    "Regio": "Bremen",
+    "Description": "Unfallhilfsdienst Emil 12 MTW-BAHN toegevoegd aan (BR) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Bahnrettung",
+    "Regio": "Bremen",
+    "Description": "Unfallhilfsdienst Emil 13 MTW-BAHN toegevoegd aan (BR) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Bahnrettung",
+    "Regio": "Bremen",
+    "Description": "Turmwagen GW-BAHN toegevoegd aan (BR) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Bahnrettung",
+    "Regio": "Bremen",
+    "Description": "Führungsfahrzeuge KdoW-BAHN toegevoegd aan (BR) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Bundespolizei",
+    "Regio": "Bremerhaven",
+    "Description": "Locatie Bundespolizei Bremerhaven, Senator-Borttscheller-Straße 1 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Bundespolizei",
+    "Regio": "Bremen",
+    "Description": "Locatie Bundespolizei Bremen, Theodor-Heuss-Allee 6 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Bundespolizei",
+    "Regio": "Bremen",
+    "Description": "Locatie Bundespolizei Bremen-Flughaven, Terminal 1, Flughafenallee 21 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Kampfmittelbeseitigungsdienst",
+    "Regio": "Bremen",
+    "Description": "Locatie (KMRD) Kampfmittelräumdienst Bremen, Niedersachsendamm 78/80 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Bremen-Mahndorf, Mahndorfer Bahnhof 4 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 21/19-01 MTF toegevoegd aan (FF) Bremen-Mahndorf",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 21/19-02 MTF toegevoegd aan (FF) Bremen-Mahndorf",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 21/44-01 LF 10 toegevoegd aan (FF) Bremen-Mahndorf",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 21/44-02 LF 16/12 toegevoegd aan (FF) Bremen-Mahndorf",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 21/49-02 FwA-SW toegevoegd aan (FF) Bremen-Mahndorf",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Osterholz, Osterholzer Möhlendamm 21 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 22/19-01 MTF toegevoegd aan (FF) Stadt Bremen-Osterholz",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 22/43-01 HLF 20/16 toegevoegd aan (FF) Stadt Bremen-Osterholz",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 22/44-01 LF KatS toegevoegd aan (FF) Stadt Bremen-Osterholz",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 22/72-01 Kdow toegevoegd aan (FF) Stadt Bremen-Osterholz",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 22/73-01 FwA-SLM toegevoegd aan (FF) Stadt Bremen-Osterholz",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 22/88-01 RTB toegevoegd aan (FF) Stadt Bremen-Osterholz",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Oberneuland, Mühlenfeldstraße 16 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 23/19-01 MTF toegevoegd aan (FF) Stadt Bremen-Oberneuland",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 23/44-01 LF 10 toegevoegd aan (FF) Stadt Bremen-Oberneuland",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 23/44-02 LF KatS toegevoegd aan (FF) Stadt Bremen-Oberneuland",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 23/59-01 GW-DUK toegevoegd aan (FF) Stadt Bremen-Oberneuland",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 23/49-01 FwA-TS toegevoegd aan (FF) Stadt Bremen-Oberneuland",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 23/73-01 FwA-Hochwasserschutz toegevoegd aan (FF) Stadt Bremen-Oberneuland",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 23/73-02 FwA-Hochwasserschutz toegevoegd aan (FF) Stadt Bremen-Oberneuland",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Bremen-Timmersloh, Timmersloher Landstr. 15 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 24/24-01 TLF 20/40 toegevoegd aan (FF) Bremen-Timmersloh",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 24/44-01 LF 10/6 toegevoegd aan (FF) Bremen-Timmersloh",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Borgfeld, Hamfhofsweg 30 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 25/44-01 LF 10/6 toegevoegd aan (FF) Stadt Bremen-Borgfeld",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 25/50-01 MZF-KEF toegevoegd aan (FF) Stadt Bremen-Borgfeld",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Bremen-Lehesterdeich , Am Lehester Deich 143 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/12-01 ELW 2 toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/19-01 MTF toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/19-02 MTF toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/43-01 HLF 16/16 toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/43-02 HLF 16/16 toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/44-01 LF 20 KatS toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/65-01 WLF toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/69-01 AB-Sand toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/69-08 AB-Kraftstoff toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/69-23 AB-WFS toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/49-01 FwA-SW toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/73-01 FwA-L toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/73-02 FwA-Kühl toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/73-03 FwA-Strom toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 26/88-01 RTB toegevoegd aan (FF) Bremen-Lehesterdeich",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Arsten, In der Laake 17 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 41/19-01 MTF toegevoegd aan (FF) Stadt Bremen-Arsten",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 41/44-01 LF 10 toegevoegd aan (FF) Stadt Bremen-Arsten",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 41/44-02 LF 10/6 toegevoegd aan (FF) Stadt Bremen-Arsten",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 41/88-01 RTB toegevoegd aan (FF) Stadt Bremen-Arsten",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Neustadt, Seesenthom 4 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/14-01 ABC-ERK toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/14-02 ABC-ERK toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/19-01 MTW toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/24-01 TLF 24/50 toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/43-01 HLF 16/16 toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/43-02 HLF 16/16 toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/44-02 LF KatS toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/50-01 MZF-KEF toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/57-01 GW-DekonP toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/59-01 GW-Verpflegung toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/59-03 FwA-Verpflegung toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/59-04 FwA-Küche toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/59-06 FwA-Verpflegung toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/65-01 WLF toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/69-05 AB-DekonF toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/69-09 AB-Betreuung toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/69-13 AB-Schlauch toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/69-15 AB-Mulde toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/69-29 Stapler toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/69-33 Stapler toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/73-01 FwA-FKH toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/73-03 FwA-NEA toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/73-04 FwA-SLM toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/74-01 GW-Verpflegung toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 42/88-01 RTB toegevoegd aan (FF) Stadt Bremen-Neustadt",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Huchting, Obervielander Straße 26 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 43/19-01 MTW toegevoegd aan (FF) Stadt Bremen-Huchting",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 43/44-01 LF 10 toegevoegd aan (FF) Stadt Bremen-Huchting",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 43/44-02 LF 20 KatS toegevoegd aan (FF) Stadt Bremen-Huchting",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 43/52-01 RW toegevoegd aan (FF) Stadt Bremen-Huchting",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 43/65-01 WLF-KRAN toegevoegd aan (FF) Stadt Bremen-Huchting",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 43/69-02 AB-Mulde toegevoegd aan (FF) Stadt Bremen-Huchting",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 43/69-12 AB-Rüst toegevoegd aan (FF) Stadt Bremen-Huchting",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 43/69-28 Teleskoplader toegevoegd aan (FF) Stadt Bremen-Huchting",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 43/69-31 WLF-KRAN toegevoegd aan (FF) Stadt Bremen-Huchting",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 43/73-01 FwA-L toegevoegd aan (FF) Stadt Bremen-Huchting",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 43/73-02 Anh-NEA 50 toegevoegd aan (FF) Stadt Bremen-Huchting",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 43/88-01 RTB toegevoegd aan (FF) Stadt Bremen-Huchting",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Strom, Stromer Landstr. 20 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 44/44-01 LF 10/6 toegevoegd aan (FF) Stadt Bremen-Strom",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 44/44-02 LF 8/6 toegevoegd aan (FF) Stadt Bremen-Strom",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 44/59-01 GW-Energie toegevoegd aan (FF) Stadt Bremen-Strom",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 44/59-02 FwA LiMA 60 toegevoegd aan (FF) Stadt Bremen-Strom",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Seehausen, Hasenbürener Landstraße 65 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 45/19-01 MTF toegevoegd aan (FF) Stadt Bremen-Seehausen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 45/44-01 LF 10 toegevoegd aan (FF) Stadt Bremen-Seehausen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 45/44-02 LF 10 toegevoegd aan (FF) Stadt Bremen-Seehausen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 45/73-01 FwA-LUF 60 toegevoegd aan (FF) Stadt Bremen-Seehausen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 45/73-02 FwA-JF toegevoegd aan (FF) Stadt Bremen-Seehausen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 45/88-01 RTB toegevoegd aan (FF) Stadt Bremen-Seehausen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 45/99-01 First Responder toegevoegd aan (FF) Stadt Bremen-Seehausen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Blockland, Niederblockland 32a toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 51/19-01 MTF toegevoegd aan (FF) Stadt Bremen-Blockland",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 51/44-01 LF 10/6 toegevoegd aan (FF) Stadt Bremen-Blockland",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 51/45-01 LF 16 toegevoegd aan (FF) Stadt Bremen-Blockland",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 51/88-01 RTB toegevoegd aan (FF) Stadt Bremen-Blockland",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Grambkermoor, Am Burger See 14c toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 52/44-01 LF 10 toegevoegd aan (FF) Stadt Bremen-Grambkermoor",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 52/50-01 MZF-KEF toegevoegd aan (FF) Stadt Bremen-Grambkermoor",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 52/49-01 FwA-SW toegevoegd aan (FF) Stadt Bremen-Grambkermoor",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Lesumbrok, Lesumbroker Landstraße 152 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 53/44-01 LF 10/6 toegevoegd aan (FF) Stadt Bremen-Lesumbrok",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 53/59-02 GW-Verpflegung toegevoegd aan (FF) Stadt Bremen-Lesumbrok",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 53/73-01 FwA-FKH toegevoegd aan (FF) Stadt Bremen-Lesumbrok",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 53/74-01 BtLKW toegevoegd aan (FF) Stadt Bremen-Lesumbrok",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Burgdamm, Burgdammer Ring 68 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 61/19-01 MTF toegevoegd aan (FF) Stadt Bremen-Burgdamm",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 61/43-01 HLF 16/16 toegevoegd aan (FF) Stadt Bremen-Burgdamm",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 61/44-01 LF 10 toegevoegd aan (FF) Stadt Bremen-Burgdamm",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 61/88-01 RTB toegevoegd aan (FF) Stadt Bremen-Burgdamm",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 61/73-01 FwA-SLM toegevoegd aan (FF) Stadt Bremen-Burgdamm",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Schönebeck, Auf dem Krümpel 1 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 63/19-01 MTF toegevoegd aan (FF) Stadt Bremen-Schönebeck",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 63/44-01 LF 10 toegevoegd aan (FF) Stadt Bremen-Schönebeck",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 63/44-02 LF KatS toegevoegd aan (FF) Stadt Bremen-Schönebeck",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 63/65-01 WLF toegevoegd aan (FF) Stadt Bremen-Schönebeck",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 63/69-10 AB-BAU toegevoegd aan (FF) Stadt Bremen-Schönebeck",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 63/69-20 AB-SCH toegevoegd aan (FF) Stadt Bremen-Schönebeck",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 63/69-26 AB-WFS toegevoegd aan (FF) Stadt Bremen-Schönebeck",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 63/73-01 FwA-JF toegevoegd aan (FF) Stadt Bremen-Schönebeck",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Vegesack, Weserstraße 33 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 64/19-01 MTF toegevoegd aan (FF) Stadt Bremen-Vegesack",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 64/44-01 LF 10 toegevoegd aan (FF) Stadt Bremen-Vegesack",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 64/44-02 LF KatS toegevoegd aan (FF) Stadt Bremen-Vegesack",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 64/73-01 FwA-SLM toegevoegd aan (FF) Stadt Bremen-Vegesack",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 64/73-02 FwA-Hochwasserschutz toegevoegd aan (FF) Stadt Bremen-Vegesack",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Farge, Farger Straße 134 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 66/19-01 MTF toegevoegd aan (FF) Stadt Bremen-Farge",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 66/44-01 LF 10 toegevoegd aan (FF) Stadt Bremen-Farge",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 66/44-02 LF 10/6 toegevoegd aan (FF) Stadt Bremen-Farge",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 66/49-01 FwA-WW toegevoegd aan (FF) Stadt Bremen-Farge",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 66/73-01 FwA-SLM toegevoegd aan (FF) Stadt Bremen-Farge",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 66/88-01 RTB toegevoegd aan (FF) Stadt Bremen-Farge",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 66/99-01 First Responder toegevoegd aan (FF) Stadt Bremen-Farge",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Locatie (FF) Stadt Bremerhaven-Weddewarden, Morgensternstraße 2 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 04/17-01 MTW toegevoegd aan (FF) Stadt Bremerhaven-Weddewarden",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 04/44-01 LF KatS toegevoegd aan (FF) Stadt Bremerhaven-Weddewarden",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 04/48-01 HLF 24/20 toegevoegd aan (FF) Stadt Bremerhaven-Weddewarden",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Anhänger FwA-JF toegevoegd aan (FF) Stadt Bremerhaven-Weddewarden",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Locatie (FF) Stadt Bremerhaven-Lehe, Auestraße 18-20 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 05/17-01 MTW toegevoegd aan (FF) Stadt Bremerhaven-Lehe",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 05/44-01 LF KatS toegevoegd aan (FF) Stadt Bremerhaven-Lehe",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 05/48-01 HLF 24/20 toegevoegd aan (FF) Stadt Bremerhaven-Lehe",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 05/62-01 SW 2000 toegevoegd aan (FF) Stadt Bremerhaven-Lehe",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Anhänger FwA-JF toegevoegd aan (FF) Stadt Bremerhaven-Lehe",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Locatie (FF) Stadt Bremerhaven-Wulsdorf, Bohmsiel 17 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 06/15-01 GW-Drohne toegevoegd aan (FF) Stadt Bremerhaven-Wulsdorf",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 06/17-01 MTW toegevoegd aan (FF) Stadt Bremerhaven-Wulsdorf",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 06/42-01 MLF toegevoegd aan (FF) Stadt Bremerhaven-Wulsdorf",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 06/48-01 HLF 20 toegevoegd aan (FF) Stadt Bremerhaven-Wulsdorf",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 06/63-01 GW-L toegevoegd aan (FF) Stadt Bremerhaven-Wulsdorf",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 06/65-01 WLF toegevoegd aan (FF) Stadt Bremerhaven-Wulsdorf",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr",
+    "Regio": "Bremerhaven",
+    "Description": "Anhänger FwA-JF toegevoegd aan (FF) Stadt Bremerhaven-Wulsdorf",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (FRW) Stadt Bremen, Am Wandrahm 24 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/11-01 ELW 1 toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/11-02 ELW 1 toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/11-03 ELW 1 toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/11-05 ELW 1 toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/11-06 ELW 1 toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/17-01 MZF toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/19-01 MTF toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/33-01 DLK 23 toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/43-01 HLF 20 toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/43-02 HLF 20 toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/56-01 GW-A toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/56-02 GW-A toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/58-01 GW-W toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/58-02 GW-W toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/72-01 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/72-02 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/72-04 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/72-05 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/72-06 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/72-07 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/72-08 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/72-09 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/72-10 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/72-11 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/72-12 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/72-13 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/88-01 RTB toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/83-01 RTW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01/83-10 RTW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 01-83/30 ITW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/82-01 NEF toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/82-02 NEF toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/83-01 RTW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 10/83-02 RTW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (FRW) Stadt Bremen-Ost, Bennigsenstraße 16 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/24-01 TLF 4000 toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/33-01 DLK 23 toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/43-01 HLF 20 toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/72-01 KdoW toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/88-02 RTB toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/80-01 GW-Rett toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/83-01 RTW toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/83-02 RTW toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/83-03 RTW toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/83-10 RTW toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/83-05 RTW toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/83-20 S-RTW toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/92-01 NEF toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 02/92-02 NEF toegevoegd aan (FRW) Stadt Bremen-Ost",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (FRW) Stadt Bremen, Osterholzer Heerstraße 75 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 03/33-01 DLK 23 toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 03/43-01 HLF 20 toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 03/72-01 MZF toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 03/88-01 RTB toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 03/83-01 RTW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (FRW) Stadt Bremen, Woltmershauser Allee 1 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 04/18-01 GW-L toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 04/18-02 GW-BT toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 04/18-04 GW-L toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 04/33-01 DLK 23 toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 04/43-01 HLF 20 toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 04/49-01 FwA-Schlauch toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 04/72-01 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 04/72-02 KdoW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 04/88-01 RTB toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 04/80-01 GW-Rett toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 04/83-01 RTW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 04/83-10 RTW toegevoegd aan (FRW) Stadt Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (FRW) Stadt Bremen-West, Gottlieb-Daimler-Straße 8 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/11-03 ELW 1 toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/14-01 ELW-CBRN toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/18-01 GW-Löschmittel toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/33-01 DLK 23 toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/43-01 HLF 20 toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/43-02 HLF 20 toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/54-01 GW-UWS toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/65-01 WLF-KRAN toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/65-02 WLF toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/69-03 AB-SLM toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/69-11 AB-Nachschub-Gefahrgut toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/69-16 AB-Nachschub toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/69-20 AB-SLM toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/69-21 AB-UWS toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/69-25 AB-Mulde toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/69-96 AB-ÖSK toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/72-01 KdoW toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/29-01 FwA-PLF toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/88-01 RTB toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Kater Bremen 80/59-01 GW-L1 toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/80-01 GW-Rett toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/83-01 RTW toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/83-10 RTW toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 05/83-30 ITW toegevoegd aan (FRW) Stadt Bremen-West",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (FRW) Stadt Bremen-Nord, Aumunder Feldstraße 41 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 06/24-01 TLF 4000 toegevoegd aan (FRW) Stadt Bremen-Nord",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 06/33-01 DLK 23 toegevoegd aan (FRW) Stadt Bremen-Nord",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 06/43-01 HLF 20 toegevoegd aan (FRW) Stadt Bremen-Nord",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 06/72-01 KdoW toegevoegd aan (FRW) Stadt Bremen-Nord",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 06/88-01 RTB toegevoegd aan (FRW) Stadt Bremen-Nord",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 06/59-01 GW-L toegevoegd aan (FRW) Stadt Bremen-Nord",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 06/59-02 GW-SLM toegevoegd aan (FRW) Stadt Bremen-Nord",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 06/59-03 GW-SLM toegevoegd aan (FRW) Stadt Bremen-Nord",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 06/72-02 KdoW toegevoegd aan (FRW) Stadt Bremen-Nord",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 06/72-03 KdoW toegevoegd aan (FRW) Stadt Bremen-Nord",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 06/83-01 RTW toegevoegd aan (FRW) Stadt Bremen-Nord",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 06/83-02 RTW toegevoegd aan (FRW) Stadt Bremen-Nord",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 06/83-10 RTW toegevoegd aan (FRW) Stadt Bremen-Nord",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (FF) Stadt Bremen-Blumenthal, Heidbleek 8 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 65/19-01 MTF toegevoegd aan (FF) Stadt Bremen-Blumenthal",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 65/19-02 MTF toegevoegd aan (FF) Stadt Bremen-Blumenthal",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 65/24-01 TLF 20/40 toegevoegd aan (FF) Stadt Bremen-Blumenthal",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 65/43-01 HLF 16/16 toegevoegd aan (FF) Stadt Bremen-Blumenthal",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 65/44-01 LF KatS toegevoegd aan (FF) Stadt Bremen-Blumenthal",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 65/57-01 GW-DekonP toegevoegd aan (FF) Stadt Bremen-Blumenthal",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 65/73-01 FwA-FKH toegevoegd aan (FF) Stadt Bremen-Blumenthal",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Locatie (FRW) Stadt Bremerhaven, Zur Hexenbrücke 12 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/10-01 KdoW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/10-02 KdoW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/10-03 KdoW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/10-04 KdoW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/10-05 KdoW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/10-06 KdoW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/10-07 KdoW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/10-08 KdoW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/11-01 ELW 1 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/11-02 ELW 1 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/11-03 ELW 1 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/17-01 MTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/17-02 MTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/17-04 MTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/26-01 TLF 24/50 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/30-01 DLK 23 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/30-02 DLK 23 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/30-03 DLK 23 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/30-00 DLK 23 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/30-00 DLK 23 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/48-01 HLF 24/20 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/48-02 HLF 24/20 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/48-03 HLF 24/20 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/48-04 HLF 24/20 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/48-05 HLF 24/20 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/50-01 GW-TECH toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/53-01 FKW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/57-01 GW-W toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/59-01 GW HöRG toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/63-02 GW-L1 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/66-01 WLF toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/66-02 WLF toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/67-01 WLF-Kran toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/68-01 GW-L1 toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/68-02 GW-L toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/73-01 GW-U toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/78-01 FwA-RTB toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Kater Bremerhaven 01/71-01 ABC-ERK toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Kater Bremerhaven 01/72-01 GW-DekonP toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Anhänger FWA-RTB toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Anhänger FWA-RTB toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-G toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-Rettung toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-Rüst toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-Schiffsbrandbekämpfung toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-Rüst toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-A toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-SCH toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-SCH toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-L toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-MULDE toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-MULDE toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-WTANK toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-JF toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/82-01 NEF toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/82-02 NEF toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/82-03 NEF toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/82-04 NEF toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/83-01 RTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/83-02 RTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/83-03 RTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/83-04 RTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/83-05 RTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/83-06 RTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/83-07 RTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/83-08 RTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/83-09 RTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/83-00 RTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/83-00 RTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Florian Bremerhaven 01/83-00 RTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Akkon Bremerhaven 50/94-01 KTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Akkon Bremerhaven 50/96-01 GW-San toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Johannes Bremerhaven 60/74-01 BT-LKW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Johannes Bremerhaven 60/94-01 KTW toegevoegd aan (FRW) Stadt Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (WF) Mercedes-Benz Bremen, Mercedesstraße 1 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Daimler 67/10-01 KdoW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Daimler 67/10-02 KdoW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Daimler 67/11-01 ELW 1 toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Daimler 67/36-01 TM 51 toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Daimler 67/43-01 HLF 20 toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Daimler 67/43-02 HLF 20 toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Daimler 67/48-01 VLF toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Daimler 67/50-01 LKW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Daimler 67/65-01 WLF-KRAN toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Daimler 67/83-01 RTW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Daimler 67/83-02 RTW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Teleskoplader Teleskoplader toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Abrollbehälter AB-MULDE toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Abrollbehälter AB-MULDE toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Anhänger FwA-L toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (WF) Flughafen Bremen, Flughafenallee 20 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-10/01 KdoW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-11/01 ELW 1 toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-19/01 MTW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-19/02 MTW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-27/01 FLF toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-27/02 FLF toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-27/03 FLF toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-27/04 FLF toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-39/01 RTF toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-43/01 HLF 20 toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-65/01 WLF toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 49/87-01 G-RTW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 49/94-01 KTW-B toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-69-01 AB-G toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-69-02 AB-L toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-69-03 AB-L toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-69-04 AB-L toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-69-05 AB-L toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Flughafen 49-69-06 AB-Rüst toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Teleskoplader Teleskoplader toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Anhänger FwA-MANV toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (WF) Airbus Bremen, Airbus Allee 1 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Airbus 68/44-01 LF 20 toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Airbus 68/48-01 HLF 20 toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Airbus 68/72-01 MZF toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Airbus 68/83-01 RTW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Anhänger FwA-STROM toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Anhänger FwA-STROM toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Locatie (WF) Arcelormittal Bremen, Hauptstraße toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 69/11-01 ELW 1 toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 69/18-01 LKW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 69/18-02 GW-L toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 69/19-01 MTW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 69/19-02 GW-TECH toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 69/19-03 GW-TECH toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 69/43-01 HLF 20 toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 69/43-02 HLF 20 toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 69/56-01 GW-A toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 69/83-01 RTW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 69/83-02 RTW toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Anhänger FwA-TS toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Anhänger FwA-SCH toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Anhänger FwA-CO2 toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Anhänger FwA-CO2 toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Anhänger FwA-PLF toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Anhänger FwA-PLF toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Werkfeuerwehr",
+    "Regio": "Bremen",
+    "Description": "Anhänger FwA-STROM toegevoegd aan (WF) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) Medicum Am Kbo Bremen, Züricher Straße 40a toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 03/83-01 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 03/83-02 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 03/83-03 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 30/82-01 NEF toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) Bremen, Osterstraße 1c toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 90/83-01 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 90/83-02 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 90/93-01 KTW-B toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) DRK St. Joseph Stift Bremen, Georg-Gröning-Straße 57 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 91/83-01 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 91/83-02 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 91/93-01 KTW-B toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) ASB Bremen, Edisonstr. 3 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 92/83-01 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 92/83-02 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 92/93-01 KTW-B toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) ASB Bremen-Hemelingen, Hemelinger Hafendamm 22 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 93/83-01 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 93/83-02 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) Malteser Bremen-Huchting, Zum Huchtinger Bahnhof toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 94/83-01 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 94/83-02 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 94/83-05 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) DRK Bremen-Lesum, Charlotte-Wolff-Allee 9 a toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 96/83-01 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 96/83-02 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 96/93-01 KTW-B toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 96/76-01 NEF toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 96/91-01 NEF toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) DRK Bremen-Gröpelingen, Pastorenweg 104 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 99/83-01 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 99/83-02 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 99/83-03 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 99/83-05 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 99/92-01 NEF toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) Akut Ambulanz Bremen, Am Mohrenshof 6b toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW 67 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW 73 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW 146 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW 194 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW 231 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW 232 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW 316 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW 475 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW 476 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW 477 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW 478 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW 596 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW 598 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "RTW 548 RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "S-RTW 512 S-RTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) Sinus Amublance Bremen, Am Mohrenshof 8d toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW GB-324 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW GB-357 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW GB-436 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW GB-463 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW GB-543 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW GB-553 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW GB-635 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW GB-647 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "KTW GB-899 KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "unbekannt KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "unbekannt KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "unbekannt KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "unbekannt KTW toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) NEF Bremen-Mitte, St. Jürgen Str. 1 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 20/82-01 NEF toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) NEF Bremen-Süd, Senator-Weßling-Str. 1 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 40/82-01 NEF toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) NEF Bremen-West, Gröpelinger Heerstraße 406 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 50/82-01 NEF toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Locatie (RW) NEF Bremen-Nord, Hammersbecker Straße 228 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 60/82-01 NEF toegevoegd aan (RW) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Locatie (RW) Mediteam & Docdrive Bremerhaven, Schiffdorfer Chaussee 73 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 1 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 2 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 3 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 4 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 5 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 6 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 7 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 8 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 9 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 10 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 11 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 12 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 13 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW-B 1 KTW-B toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW-B 2 KTW-B toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW-B 3 KTW-B toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW-B 4 KTW-B toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW-B 5 KTW-B toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW-B 6 KTW-B toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Locatie (RW) Promedica Bremerhaven, Bogenstraße 8 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 1 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 2 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 3 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "Locatie (RW) Lorenz + König Bremerhaven, Elbestraße 103 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 1 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Rettungswache",
+    "Regio": "Bremerhaven",
+    "Description": "KTW 2 KTW toegevoegd aan (RW) Bremerhaven",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Locatie (SEG/KatS) ASB Bremen-Ost, In der Vahr 61-63 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/72-04 MTF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/72-05 MTF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/72-06 MTF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/83-04 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/89-02 KTW-B toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Anhänger AN-L toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Anhänger AN-L toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Locatie (SEG/KatS) ASB Bremen-Hausnotruf, Bremerhavener Str. 155 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/10-01 KdoW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/10-02 KdoW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/12-01 ELW 1 toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/18-01 GW-L toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/59-01 GW-SAN toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/59-02 GW-SAN toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/72-01 MZF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/72-02 MZF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/72-03 MTF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/82-01 NEF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/83-01 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/83-02 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/83-03 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/83-05 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/83-06 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/85-01 KTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/86-01 KTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/86-02 KTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/86-03 KTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Sama Bremen 81/89-01 KTW-B toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Locatie (SEG/KatS) DRK Bremen-Habenhausen, Fritz-Thiele-Straße 14 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/10-01 KdoW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/19-01 MTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/19-02 MTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/59-01 GW-BT toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/59-02 GW-BT toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/73-03 AN-TeSi toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/74-01 BT-LKW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/74-02 BT-LKW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Anhänger AN-BT toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 98/83-01 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 98/83-02 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 98/76-01 NEF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 98/91-01 NEF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Locatie (SEG/KatS) Stadt Bremen, Arsterdamm 116 a toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/19-01 MTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/19-02 MTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/59-01 GW-BT toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/59-02 GW-BT toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/59-03 GW-BT toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/72-01 PKW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/72-03 MTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/72-05 MTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 84/73-03 AN-TeSi toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/10-02 KdoW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/10-01 MZF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/11-01 ELW 1 toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/19-01 MTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/19-02 MTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/59-01 GW-SAN toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/72-01 MZF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/83-02 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/83-03 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/83-04 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/85-01 KTW-B toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/85-02 KTW-B toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/85-03 KTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/86-01 KTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/89-01 KTW-B toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/89-02 KTW-B toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Rotkreuz Bremen 85/89-03 KTW-B toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Locatie (SEG/KatS) Johanniter Bremen-Habenhausen, Julius-Bamberger-Straße 11 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/12-01 FwA-EL toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/19-01 MZF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/19-02 MZF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/19-03 MZF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/59-01 GW-SAN toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/59-02 GW-TeSi toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/59-03 GW-SAN toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/73-01 Anh-FKH toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/74-01 BT-LKW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/74-02 GW-L toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/80-01 AN-UHS toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/83-01 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/83-02 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/85-01 KTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/85-02 KTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Akkon Bremen 87/85-03 KTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 95/93-01 KTW-B toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 95/93-02 KTW-B toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Locatie (SEG/KatS) Malteser Bremen, Winkelstraße 30 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremen",
+    "Description": "Johannes Bremen 12/89-03 KTW-B toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Locatie (SEG/KatS) Johanniter Bremerhaven, Altonaer Straße 11a toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Akkon Bremerhaven 50/11-01 ELW 1 toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Akkon Bremerhaven 50/17-01 MTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Akkon Bremerhaven 50/19-01 MTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Akkon Bremerhaven 50/63-01 GW-L toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Akkon Bremerhaven 50/85-01 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Akkon Bremerhaven 50/85-02 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Akkon Bremerhaven 50/92-01 KTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Akkon Bremerhaven 50/93-01 KTW-B toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Akkon Bremerhaven 50/96-01 GW-SAN toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Anhänger Anh-NEA 50 toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Locatie (SEG/KatS) DRK Bremerhaven, Fritz-Erler-Straße 10 toegevoegd",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/10-1 KdoW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/10-2 KdoW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/10-3 KdoW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/10-4 KdoW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/11-1 ELW 1 toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/16-1 BT-Kombi toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/17-1 MTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/17-2 MTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/17-3 MTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/17-4 GW-BT toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/59-1 GW-L toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/59-2 GW-L toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/65-1 WLF toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/85-1 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/85-2 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/85-3 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/85-4 RTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/92-2 KTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/92-3 KTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/93-1 KTW-B toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/94-1 KTW toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Rotkreuz Bremerhaven 45/96-1 GW-SAN toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Anhänger AN-SAN toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Anhänger AN-SAN toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Anhänger AN-BT toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-BT toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-BT toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-BT toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "SEG/KatS",
+    "Regio": "Bremerhaven",
+    "Description": "Abrollbehälter AB-TWA toegevoegd aan (SEG/KatS) Bremen",
+    "Time": "30-12-2026 18:50:03"
+   }
+  ],
   "removed": [],
-  "changed": []
+  "changed": [
+   {
+    "Land": "DE",
+    "Hulpdienst": "Wasserrettung",
+    "Regio": "Bremerhaven",
+    "Description": "'ONBEKEND' omgenummerd naar 'Adler Bremerhaven 77/78-7'",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Wasserrettung",
+    "Regio": "Bremerhaven",
+    "Description": "'ONBEKEND' omgenummerd naar 'Adler Bremerhaven 77/78-8'",
+    "Time": "30-12-2026 18:50:03"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Wasserrettung",
+    "Regio": "Bremerhaven",
+    "Description": "'ONBEKEND' omgenummerd naar 'Adler Bremerhaven 77/78-9'",
+    "Time": "30-12-2026 18:50:03"
+   }
+  ]
  },
  {
   "date": "2026-12-29",
