@@ -15807,6 +15807,19 @@
   "type": "Anhänger Feldkochherd",
   "waar": "Brandweer DE / HB"
  },
+ "FW-HB-36/8": {
+  "afkorting": "RTW",
+  "bijzonderheden": "ASB",
+  "dienst": "Feuerwehr und Rettungswache",
+  "extra": "",
+  "kenteken": "",
+  "locatie": "(FF) Stadt Bremen-Blumenthal",
+  "regio": "Bremen",
+  "roepnummer": "Florian Bremen 97/83-01",
+  "soort": "voertuig",
+  "type": "Rettungstransportwagen",
+  "waar": "Brandweer DE / HB"
+ },
  "FW-HB-37": {
   "afkorting": "",
   "bijzonderheden": "",
@@ -35439,7 +35452,7 @@
  },
  "KMRD-HH-1/1": {
   "afkorting": "GW-L",
-  "bijzonderheden": "Für das Kampfmittelräumen",
+  "bijzonderheden": "",
   "dienst": "Kampfmittelbeseitigungsdienst",
   "extra": "",
   "kenteken": "",
@@ -35452,7 +35465,7 @@
  },
  "KMRD-HH-1/10": {
   "afkorting": "GW-TAU",
-  "bijzonderheden": "Für das Kampfmittelräumen",
+  "bijzonderheden": "",
   "dienst": "Kampfmittelbeseitigungsdienst",
   "extra": "",
   "kenteken": "",
@@ -35465,7 +35478,7 @@
  },
  "KMRD-HH-1/11": {
   "afkorting": "AB-L",
-  "bijzonderheden": "Für das Kampfmittelräumen",
+  "bijzonderheden": "",
   "dienst": "Kampfmittelbeseitigungsdienst",
   "extra": "",
   "kenteken": "",
@@ -35478,7 +35491,7 @@
  },
  "KMRD-HH-1/12": {
   "afkorting": "AN-L",
-  "bijzonderheden": "Für das Kampfmittelräumen",
+  "bijzonderheden": "",
   "dienst": "Kampfmittelbeseitigungsdienst",
   "extra": "",
   "kenteken": "",
@@ -35491,7 +35504,7 @@
  },
  "KMRD-HH-1/2": {
   "afkorting": "GW-L",
-  "bijzonderheden": "Für das Kampfmittelräumen",
+  "bijzonderheden": "",
   "dienst": "Kampfmittelbeseitigungsdienst",
   "extra": "",
   "kenteken": "",
@@ -35504,7 +35517,7 @@
  },
  "KMRD-HH-1/3": {
   "afkorting": "GW-L",
-  "bijzonderheden": "Für das Kampfmittelräumen",
+  "bijzonderheden": "",
   "dienst": "Kampfmittelbeseitigungsdienst",
   "extra": "",
   "kenteken": "",
@@ -35517,7 +35530,7 @@
  },
  "KMRD-HH-1/4": {
   "afkorting": "GW-L",
-  "bijzonderheden": "Für das Kampfmittelräumen",
+  "bijzonderheden": "",
   "dienst": "Kampfmittelbeseitigungsdienst",
   "extra": "",
   "kenteken": "",
@@ -35530,7 +35543,7 @@
  },
  "KMRD-HH-1/5": {
   "afkorting": "GW-L",
-  "bijzonderheden": "Für das Kampfmittelräumen",
+  "bijzonderheden": "",
   "dienst": "Kampfmittelbeseitigungsdienst",
   "extra": "",
   "kenteken": "",
@@ -35543,7 +35556,7 @@
  },
  "KMRD-HH-1/6": {
   "afkorting": "GW-L",
-  "bijzonderheden": "Für das Kampfmittelräumen",
+  "bijzonderheden": "",
   "dienst": "Kampfmittelbeseitigungsdienst",
   "extra": "",
   "kenteken": "",
@@ -35556,7 +35569,7 @@
  },
  "KMRD-HH-1/7": {
   "afkorting": "GW-L",
-  "bijzonderheden": "Für das Kampfmittelräumen",
+  "bijzonderheden": "",
   "dienst": "Kampfmittelbeseitigungsdienst",
   "extra": "",
   "kenteken": "",
@@ -35569,7 +35582,7 @@
  },
  "KMRD-HH-1/8": {
   "afkorting": "GW-L",
-  "bijzonderheden": "Für das Kampfmittelräumen",
+  "bijzonderheden": "",
   "dienst": "Kampfmittelbeseitigungsdienst",
   "extra": "",
   "kenteken": "",
@@ -35582,7 +35595,7 @@
  },
  "KMRD-HH-1/9": {
   "afkorting": "GW-L",
-  "bijzonderheden": "Für das Kampfmittelräumen",
+  "bijzonderheden": "",
   "dienst": "Kampfmittelbeseitigungsdienst",
   "extra": "",
   "kenteken": "",

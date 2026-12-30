@@ -1,5 +1,104 @@
 [
  {
+  "date": "2026-12-31",
+  "added": [
+   {
+    "Land": "DE",
+    "Hulpdienst": "Feuerwehr und Rettungswache",
+    "Regio": "Bremen",
+    "Description": "Florian Bremen 97/83-01 RTW toegevoegd aan (FF) Stadt Bremen-Blumenthal",
+    "Time": "31-12-2026 00:50:00"
+   }
+  ],
+  "removed": [],
+  "changed": [
+   {
+    "Land": "DE",
+    "Hulpdienst": "Kampfmittelbeseitigungsdienst",
+    "Regio": "Hamburg",
+    "Description": "Florian Hamburg 045 GW-KRD 1: Notes van 'Für das Kampfmittelräumen' naar '' aangepast",
+    "Time": "31-12-2026 00:50:00"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Kampfmittelbeseitigungsdienst",
+    "Regio": "Hamburg",
+    "Description": "Florian Hamburg 045 GW-KRD 2: Notes van 'Für das Kampfmittelräumen' naar '' aangepast",
+    "Time": "31-12-2026 00:50:00"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Kampfmittelbeseitigungsdienst",
+    "Regio": "Hamburg",
+    "Description": "Florian Hamburg 045 GW-KRD 3: Notes van 'Für das Kampfmittelräumen' naar '' aangepast",
+    "Time": "31-12-2026 00:50:00"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Kampfmittelbeseitigungsdienst",
+    "Regio": "Hamburg",
+    "Description": "Florian Hamburg 045 GW-KRD 4: Notes van 'Für das Kampfmittelräumen' naar '' aangepast",
+    "Time": "31-12-2026 00:50:00"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Kampfmittelbeseitigungsdienst",
+    "Regio": "Hamburg",
+    "Description": "Florian Hamburg 045 GW-KRD 5: Notes van 'Für das Kampfmittelräumen' naar '' aangepast",
+    "Time": "31-12-2026 00:50:00"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Kampfmittelbeseitigungsdienst",
+    "Regio": "Hamburg",
+    "Description": "Florian Hamburg 045 GW-KRD 6: Notes van 'Für das Kampfmittelräumen' naar '' aangepast",
+    "Time": "31-12-2026 00:50:00"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Kampfmittelbeseitigungsdienst",
+    "Regio": "Hamburg",
+    "Description": "Florian Hamburg 045 GW-KRD 7: Notes van 'Für das Kampfmittelräumen' naar '' aangepast",
+    "Time": "31-12-2026 00:50:00"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Kampfmittelbeseitigungsdienst",
+    "Regio": "Hamburg",
+    "Description": "Florian Hamburg 045 GW-KRD 8: Notes van 'Für das Kampfmittelräumen' naar '' aangepast",
+    "Time": "31-12-2026 00:50:00"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Kampfmittelbeseitigungsdienst",
+    "Regio": "Hamburg",
+    "Description": "Florian Hamburg 045 GW-KRD 9: Notes van 'Für das Kampfmittelräumen' naar '' aangepast",
+    "Time": "31-12-2026 00:50:00"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Kampfmittelbeseitigungsdienst",
+    "Regio": "Hamburg",
+    "Description": "Florian Hamburg 045 GW-KRD/Taucher: Notes van 'Für das Kampfmittelräumen' naar '' aangepast",
+    "Time": "31-12-2026 00:50:00"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Kampfmittelbeseitigungsdienst",
+    "Regio": "Hamburg",
+    "Description": "Abrollbehälter: Notes van 'Für das Kampfmittelräumen' naar '' aangepast",
+    "Time": "31-12-2026 00:50:00"
+   },
+   {
+    "Land": "DE",
+    "Hulpdienst": "Kampfmittelbeseitigungsdienst",
+    "Regio": "Hamburg",
+    "Description": "Anhänger: Notes van 'Für das Kampfmittelräumen' naar '' aangepast",
+    "Time": "31-12-2026 00:50:00"
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "added": [
    {
@@ -6258,12 +6357,6 @@
  },
  {
   "date": "2026-11-30",
-  "added": [],
-  "removed": [],
-  "changed": []
- },
- {
-  "date": "2026-11-29",
   "added": [],
   "removed": [],
   "changed": []
