@@ -20,7 +20,8 @@
  * - Megasheet_DE: bestaande ID's in kolom L (POST-026, VEH-003-POST-026) zijn het startpunt.
  *
  * Installeren: Extensies > Apps Script, dit bestand plakken, opslaan, dan één keer de functie `installeer` uitvoeren
- * (vraagt toestemming). Daarna werkt het bij elke wijziging en elke 15 minuten, en staat er een menu "HVBNL".
+ * (vraagt toestemming), of in de sheet HVBNL > Installeren. Alleen plakken is niet genoeg: zonder installeer gebeurt er
+ * niets. Controleren: HVBNL > Status automatisch nummeren. Daarna werkt het bij elke wijziging en elke 15 minuten, en staat er een menu "HVBNL".
  * Eerst kijken zonder te wijzigen: voer `menuControle` uit.
  * Broncode: VehicleUpdatesDE/appsscript/duitsland-nummers.gs
  */
@@ -42,15 +43,28 @@ var SHEET_CODES = { 'Megasheet_DE': null, 'Brandweer DE': 'FW', 'Ambulance DE': 
 // Megasheet_DE: tabblad -> dienstcode. Een nieuw tabblad zonder code krijgt geen nummers (wordt gemeld).
 var TAB_CODES = {
   'Polizei': 'POL', 'BPOL': 'BPOL', 'Wasserrettung': 'WR', 'THW': 'THW', 'Bergrettung': 'BR', 'KMRD': 'KMRD',
-  'Krankenhaus': 'KH', 'Küstenwache': 'KW', 'Hubschraubers': 'HUB', 'Leitstellen': 'LS', 'Bahnrettung': 'BAR',
-  'Schulen': 'SCH'
+  'Krankenhaus': 'KH', 'Küstenwache': 'KW', 'Hubschraubers': 'HUB', 'Leitstellen': 'LS', 'Leitstelle': 'LS',
+  'Bahnrettung': 'BAR', 'Schulen': 'SCH'
 };
+// Brandweer DE / Ambulance DE: tabbladnamen die niet de officiële deelstaatcode zijn
+var STAAT_ALIAS = { 'NRW': 'NW' };
 
 function onOpen() {
   SpreadsheetApp.getUi().createMenu('HVBNL')
     .addItem('Nummers bijwerken', 'menuBijwerken')
     .addItem('Controle (niets wijzigen)', 'menuControle')
+    .addSeparator()
+    .addItem('Installeren (automatisch nummeren aanzetten)', 'installeer')
+    .addItem('Status automatisch nummeren', 'menuStatus')
     .addToUi();
+}
+
+// Laat zien of de triggers bestaan (zonder triggers gebeurt er niets bij wijzigen en niet elke 15 minuten)
+function menuStatus() {
+  var t = ScriptApp.getProjectTriggers().map(function (x) { return x.getHandlerFunction(); });
+  var ok = t.indexOf('bijEdit') !== -1 && t.indexOf('nummersAlles') !== -1;
+  melding(ok ? 'Automatisch nummeren staat aan (bij wijzigen + elke 15 minuten).'
+             : 'Automatisch nummeren staat UIT. Kies HVBNL > Installeren.');
 }
 
 function installeer() {
@@ -252,7 +266,7 @@ function verwerkTab(sheet, code, opslag, schrijf, resultaten, zetStap) {
     var tab = t.sheet.getName();
     var dienst = code !== null ? code : TAB_CODES[tab];
     if (!dienst) { resultaten.push({ tab: tab, nieuw: 0, conflicten: ['geen code voor dit tabblad in TAB_CODES'] }); return; }
-    var vasteStaat = code !== null ? tab : null;   // Brandweer DE / Ambulance DE: tabblad = deelstaat
+    var vasteStaat = code !== null ? (STAAT_ALIAS[tab] || tab) : null;   // Brandweer DE / Ambulance DE: tabblad = deelstaat
     if (vasteStaat && DEELSTATEN.indexOf(vasteStaat) === -1) { resultaten.push({ tab: tab, nieuw: 0, conflicten: ['tabbladnaam is geen deelstaatcode'] }); return; }
 
     var sleutel = 'nummers|' + tab;
