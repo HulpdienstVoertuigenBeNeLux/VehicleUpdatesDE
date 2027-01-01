@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01",
+  "added": [],
+  "removed": [],
+  "changed": []
+ },
+ {
   "date": "2026-12-31",
   "added": [
    {
@@ -6351,12 +6357,6 @@
  },
  {
   "date": "2026-12-01",
-  "added": [],
-  "removed": [],
-  "changed": []
- },
- {
-  "date": "2026-11-30",
   "added": [],
   "removed": [],
   "changed": []
